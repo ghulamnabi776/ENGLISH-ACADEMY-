@@ -1,5 +1,6 @@
 import type { DokkaiPassage } from "../types/studio";
 import { createStory, DOKKAI_GENRES } from "./dokkaiStoryBuilder";
+import { RARE_C2_C3_PASSAGES } from "./dokkaiStoriesRareC3";
 import { ANIME_SCENES } from "./scenes";
 
 export { DOKKAI_GENRES };
@@ -1131,39 +1132,42 @@ export const DOKKAI_PASSAGES: DokkaiPassage[] = [
             sd: "انسان هزارين سالن کان ٻاهرين وسيلن تي يادگيري محفوظ ڪندو آيو آهي، جنهن کي نفسيات جا ماهر 'ڪاگنيٽو آف لوڊنگ' چون ٿا.",
           },
           {
-            jp: "What distinguishes algorithmic search, however, is its frictionless immediacy: because answers materialize within milliseconds, users frequently mistake fluent access for personal mastery.",
+            jp: "What distinguishes algorithmic search, however, is its frictionless immediacy: because answers materialize within milliseconds, users frequently mistake evanescent access for erudite personal mastery, allowing convenient retrieval to obfuscate genuine ignorance.",
             romaji: "Novel risk: instant access creates an illusion of internal knowledge.",
             en: "Speedy retrieval tricks users into overestimating what they actually know.",
-            ur: "تاہم الگورتھمک سرچ کی منفرد بات اس کی فوری دستیابی ہے؛ چونکہ جوابات ملی سیکنڈز میں مل جاتے ہیں اس لیے صارفین اکثر آسان رسائی کو ذاتی مہارت سمجھ بیٹھتے ہیں۔",
-            sd: "تاهم سرچ انجڻين جي خاص ڳالهه انهن جي تيز رفتاري آهي؛ جواب پل ۾ ملڻ سبب ماڻهو سهولت کي پنهنجي ذاتي مهارت سمجهي ويهن ٿا.",
+            ur: "تاہم الگورتھمک سرچ کی منفرد بات اس کی فوری دستیابی ہے؛ چونکہ جوابات ملی سیکنڈز میں مل جاتے ہیں اس لیے صارفین اکثر عارضی رسائی کو گہری ذاتی مہارت سمجھ بیٹھتے ہیں جو حقیقی لاعلمی پر پردہ ڈال دیتی ہے۔",
+            sd: "تاهم سرچ انجڻين جي خاص ڳالهه انهن جي تيز رفتاري آهي؛ جواب پل ۾ ملڻ سبب ماڻهو عارضي سهولت کي پنهنجي گهري علمي مهارت سمجهي ويهن ٿا.",
           },
         ],
         vocabNotes: [
           { word: "metacognition", reading: "/ˌmɛtəkɒɡˈnɪʃən/", meaning: "awareness and evaluation of one's own thinking" },
-          { word: "frictionless", reading: "/ˈfrɪkʃənləs/", meaning: "operating effortlessly with minimal delay" },
+          { word: "evanescent", reading: "/ˌɛvəˈnɛsənt/", meaning: "fading quickly from sight or memory like mist" },
+          { word: "obfuscate", reading: "/ˈɒbfʌskeɪt/", meaning: "deliberately or subtly obscure clear awareness or truth" },
         ],
       },
       {
         heading: "Paragraph B · Desirable Difficulty in Synthesis",
         sentences: [
           {
-            jp: "Laboratory trials confirm that participants permitted to look up trivia subsequently rated their unaided general knowledge substantially higher—even on unrelated topics.",
+            jp: "Laboratory trials confirm that participants permitted to look up trivia subsequently rated their unaided general knowledge substantially higher—even on recondite topics far afield.",
             romaji: "Experimental finding: inflated confidence spills over to unrelated domains.",
             en: "Using search inflates self-assessed intelligence beyond searched subjects.",
-            ur: "لیبارٹری تجربات تصدیق کرتے ہیں کہ جن شرکاء کو معلومات تلاش کرنے کی اجازت دی گئی انہوں نے غیر متعلقہ موضوعات پر بھی اپنے ذاتی علم کو نمایاں طور پر زیادہ قرار دیا۔",
-            sd: "ليبارٽري تجربن مان ظاهر ٿيو ته جن ماڻهن کي ڳولا جي اجازت هئي، تن غير لاڳاپيل موضوعن بابت به پنهنجي ڄاڻ جو اندازو وڌائي پيش ڪيو.",
+            ur: "لیبارٹری تجربات تصدیق کرتے ہیں کہ جن شرکاء کو معلومات تلاش کرنے کی اجازت دی گئی انہوں نے دور از کار اور دقیق موضوعات پر بھی اپنے ذاتی علم کو نمایاں طور پر زیادہ قرار دیا۔",
+            sd: "ليبارٽري تجربن مان ظاهر ٿيو ته جن ماڻهن کي ڳولا جي اجازت هئي، تن غير لاڳاپيل ۽ ڏکين موضوعن بابت به پنهنجي ڄاڻ جو اندازو وڌائي پيش ڪيو.",
           },
           {
-            jp: "While offloading routine dates frees working memory for creative synthesis, genuine expertise still requires 'desirable difficulty'—the mental effort of reconstructing concepts without digital scaffolding.",
+            jp: "While offloading quotidian dates frees working memory for creative synthesis, perspicacious mastery still requires 'desirable difficulty'—the mental effort of reconstructing concepts without digital scaffolding.",
             romaji: "Balanced conclusion: offload trivia, preserve effortful synthesis.",
             en: "Deep expertise still depends on unassisted mental reconstruction.",
-            ur: "اگرچہ معمولی تاریخیں بیرونی ذرائع پر چھوڑنے سے تخلیقی سوچ کے لیے گنجائش بنتی ہے، تاہم حقیقی مہارت اب بھی بغیر ڈیجیٹل سہارے کے تصورات کی ذہنی تعمیرِ نو کا تقاضا کرتی ہے۔",
-            sd: "جيتوڻيڪ عام معلومات ٻاهر رکڻ سان تخليقي سوچ لاءِ جاءِ ٺهي ٿي، پر حقيقي مهارت لاءِ بنا ڊجيٽل مدد جي ذهني محنت اڃا به ضروري آهي.",
+            ur: "اگرچہ روزمرہ تاریخیں بیرونی ذرائع پر چھوڑنے سے تخلیقی سوچ کے لیے گنجائش بنتی ہے، تاہم تیز فہم مہارت اب بھی بغیر ڈیجیٹل سہارے کے تصورات کی ذہنی تعمیرِ نو کا تقاضا کرتی ہے۔",
+            sd: "جيتوڻيڪ روزاني معلومات ٻاهر رکڻ سان تخليقي سوچ لاءِ جاءِ ٺهي ٿي، پر بصيرت واري مهارت لاءِ بنا ڊجيٽل مدد جي ذهني محنت اڃا به ضروري آهي.",
           },
         ],
         vocabNotes: [
+          { word: "recondite", reading: "/ˈrɛkəndaɪt/", meaning: "little known, abstruse, and obscure to ordinary audiences" },
+          { word: "quotidian", reading: "/kwoʊˈtɪd.i.ən/", meaning: "ordinary, daily, and recurring routinely" },
+          { word: "perspicacious", reading: "/ˌpɜːrspɪˈkeɪʃəs/", meaning: "having keen mental penetration and sharp discernment" },
           { word: "synthesis", reading: "/ˈsɪnθəsɪs/", meaning: "combining distinct ideas into a coherent whole" },
-          { word: "scaffolding", reading: "/ˈskæfəldɪŋ/", meaning: "temporary external support aiding performance" },
         ],
       },
     ],
@@ -1326,46 +1330,50 @@ export const DOKKAI_PASSAGES: DokkaiPassage[] = [
         heading: "Paragraph A · Interference Over Chemical Dye",
         sentences: [
           {
-            jp: "Unlike conventional paints that achieve hue by absorbing selected wavelengths through chemical chromophores, the iridescent blue of Morpho butterfly scales arises entirely from microscopic chitin ridges.",
+            jp: "Unlike conventional paints that achieve hue by absorbing selected wavelengths through chemical chromophores, the iridescent blue of Morpho butterfly scales arises from a concatenation of microscopic chitin lattices that remain impervious to ultraviolet degradation.",
             romaji: "Distinction: chemical absorption vs. structural light interference.",
             en: "Butterfly wing color stems from nanoscale geometry rather than pigment molecules.",
-            ur: "روایتی رنگوں کے برعکس جو کیمیائی اجزاء کے ذریعے روشنی کی مخصوص لہریں جذب کر کے رنگ پیدا کرتے ہیں، مورفو تتلی کے پروں کا چمکدار نیلا رنگ مکمل طور پر خوردبینی چٹین ابھاروں سے پیدا ہوتا ہے۔",
-            sd: "روايتي رنگن جي ابتڙ جيڪي ڪيميائي مادن ذريعي روشني جذب ڪري رنگ ٺاهين ٿا، مورفو تتليءَ جي پرن جو چمڪندڙ نيرو رنگ مائڪرو اسڪوپڪ بناوٽ سبب پيدا ٿئي ٿو.",
+            ur: "روایتی رنگوں کے برعکس جو کیمیائی اجزاء کے ذریعے روشنی جذب کر کے رنگ پیدا کرتے ہیں، مورفو تتلی کے پروں کا چمکدار نیلا رنگ خوردبینی جالیوں کے سلسلے سے پیدا ہوتا ہے جو الٹرا وائلٹ شعاعوں سے متاثر نہیں ہوتا۔",
+            sd: "روايتي رنگن جي ابتڙ مورفو تتليءَ جي پرن جو چمڪندڙ نيرو رنگ مائڪرو اسڪوپڪ ڄارين جي سلسلي مان پيدا ٿئي ٿو جيڪو اس جي شعاعن کان متاثر نٿو ٿئي.",
           },
           {
-            jp: "Because constructive light interference depends strictly on geometric spacing rather than molecular bonds prone to ultraviolet degradation, structural coloration remains immune to solar bleaching for centuries.",
+            jp: "Because constructive light interference depends strictly on geometric spacing rather than fugacious molecular bonds prone to solar bleaching, structural coloration endures without losing effulgent brilliance for centuries.",
             romaji: "Durability: geometry resists UV photobleaching.",
             en: "Structural colors do not fade under prolonged ultraviolet exposure.",
-            ur: "چونکہ تعمیری روشنی کی مداخلت الٹرا وائلٹ شعاعوں سے ٹوٹنے والے کیمیائی بندھنوں کے بجائے خالصتاً ہندسی فاصلے پر منحصر ہے، اس لیے ساختی رنگ صدیوں تک دھوپ میں مدھم نہیں ہوتا۔",
-            sd: "ڇاڪاڻ ته روشنيءَ جي هي تداخل ڪيميائي بانڊن بدران جاميٽري فاصلي تي ٻڌل هوندي آهي، تنهنڪري اهڙو رنگ صدين تائين اس ۾ به ڦڪو نٿو ٿئي.",
+            ur: "چونکہ تعمیری روشنی کی مداخلت جلد مٹنے والے کیمیائی بندھنوں کے بجائے خالصتاً ہندسی فاصلے پر منحصر ہے، اس لیے ساختی رنگ صدیوں تک اپنی تابناک چمک برقرار رکھتا ہے۔",
+            sd: "ڇاڪاڻ ته هي تداخل جلد ختم ٿيندڙ ڪيميائي بانڊن بدران جاميٽري فاصلي تي ٻڌل آهي، تنهنڪري هي رنگ صدين تائين پنهنجي چمڪ برقرار رکي ٿو.",
           },
         ],
         vocabNotes: [
           { word: "iridescent", reading: "/ˌɪrɪˈdɛsənt/", meaning: "showing luminous colors that shift with viewing angle" },
           { word: "chromophore", reading: "/ˈkroʊməfɔːr/", meaning: "chemical group responsible for absorbing color in dyes" },
+          { word: "concatenation", reading: "/kɒnˌkæt.əˈneɪ.ʃən/", meaning: "linked chain or structured series of interconnected elements" },
+          { word: "impervious", reading: "/ɪmˈpɜːrviəs/", meaning: "unable to be penetrated, altered, or harmed" },
+          { word: "effulgent", reading: "/ɪˈfʌl.dʒənt/", meaning: "shining forth with dazzling radiant brilliance" },
         ],
       },
       {
         heading: "Paragraph B · Industrial Scalability Hurdles",
         sentences: [
           {
-            jp: "Harnessing this principle, materials scientists have fabricated ultra-thin photonic coatings that eliminate toxic cadmium and lead pigments while trimming aircraft paint weight by up to ninety percent.",
+            jp: "Harnessing this principle, materials scientists have fabricated ultra-thin diaphanous photonic coatings that eliminate pernicious cadmium and lead pigments while trimming aircraft paint weight by up to ninety percent.",
             romaji: "Benefits: zero heavy-metal toxins + 90% weight reduction.",
             en: "Photonic films remove toxic metals and sharply cut aviation weight.",
-            ur: "اس اصول کو بروئے کار لاتے ہوئے مٹیریل سائنس دانوں نے ایسی باریک فوٹونک تہیں تیار کی ہیں جو زہریلے کیڈمیئم اور سیسے کے رنگوں کا خاتمہ کرتے ہوئے طیاروں کے پینٹ کا وزن نوے فیصد تک کم کر دیتی ہیں۔",
-            sd: "هن اصول کي استعمال ڪندي سائنسدانن اهڙا نفيس فوٽونڪ تهه تيار ڪيا آهن جيڪي زهريلن ڌاتن کي ختم ڪري جهازن جي رنگ جو وزن ٩٠ سيڪڙو تائين گهٽائين ٿا.",
+            ur: "اس اصول کو بروئے کار لاتے ہوئے مٹیریل سائنس دانوں نے ایسی باریک شفاف فوٹونک تہیں تیار کی ہیں جو مہلک کیڈمیئم اور سیسے کے رنگوں کا خاتمہ کرتے ہوئے طیاروں کے پینٹ کا وزن نوے فیصد تک کم کر دیتی ہیں۔",
+            sd: "هن اصول کي استعمال ڪندي سائنسدانن اهڙا نفيس شفاف فوٽونڪ تهه تيار ڪيا آهن جيڪي زهريلن ڌاتن کي ختم ڪري جهازن جي رنگ جو وزن ٩٠ سيڪڙو تائين گهٽائين ٿا.",
           },
           {
-            jp: "Nevertheless, replicating sub-micron tolerances uniformly across curved industrial surfaces at commercially viable speeds remains the decisive bottleneck separating laboratory prototypes from mass deployment.",
+            jp: "Nevertheless, replicating sub-micron tolerances uniformly across curved industrial surfaces at commercially viable speeds remains the recalcitrant bottleneck separating laboratory prototypes from mass deployment.",
             romaji: "Bottleneck ('Nevertheless'): rapid uniform nano-fabrication on curved shapes.",
             en: "Scaling precision nanostructures across curved industrial panels remains difficult.",
-            ur: "تاہم خم دار صنعتی سطحوں پر تجارتی رفتار کے ساتھ سب مائیکرون پیمائش کو یکساں طور پر دہرانا اب بھی لیبارٹری نمونوں اور بڑے پیمانے پر استعمال کے درمیان سب سے بڑی رکاوٹ ہے۔",
-            sd: "تاهم مڙيل صنعتي مٿاڇرن تي تجارتي رفتار سان هڪجهڙي نفيس بناوٽ تيار ڪرڻ اڃا به وڏي پيماني تي استعمال لاءِ مکيه رڪاوٽ آهي.",
+            ur: "تاہم خم دار صنعتی سطحوں پر تجارتی رفتار کے ساتھ سب مائیکرون پیمائش کو یکساں طور پر دہرانا اب بھی لیبارٹری نمونوں اور بڑے پیمانے پر استعمال کے درمیان سب سے ضدی رکاوٹ ہے۔",
+            sd: "تاهم مڙيل صنعتي مٿاڇرن تي تجارتي رفتار سان هڪجهڙي نفيس بناوٽ تيار ڪرڻ اڃا به وڏي پيماني تي استعمال لاءِ ضدي رڪاوٽ آهي.",
           },
         ],
         vocabNotes: [
-          { word: "fabricate", reading: "/ˈfæbrɪkeɪt/", meaning: "manufacture or construct precisely" },
-          { word: "bottleneck", reading: "/ˈbɒtəlnɛk/", meaning: "point of congestion slowing an entire process" },
+          { word: "diaphanous", reading: "/daɪˈæf.ə.nəs/", meaning: "delicate, ultra-thin, and light-transmitting" },
+          { word: "pernicious", reading: "/pərˈnɪʃəs/", meaning: "having a subtly harmful or destructive effect" },
+          { word: "recalcitrant", reading: "/rɪˈkælsɪtrənt/", meaning: "stubbornly resisting control, simplification, or solution" },
         ],
       },
     ],
@@ -1512,6 +1520,8 @@ export const DOKKAI_PASSAGES: DokkaiPassage[] = [
       },
     ],
   }),
+
+  ...RARE_C2_C3_PASSAGES,
 
   // ===================== IELTS READING WORKBOOK UNITS (sourceBook: "SKM_N4") =====================
   createStory({

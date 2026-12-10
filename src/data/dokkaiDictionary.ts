@@ -4,6 +4,7 @@ import { CORE_2000_VOCAB } from "./core2000Vocab";
 import { DOKKAI_EXTRA_WORD_MEANINGS } from "./dokkaiExtraMeanings";
 import type { DokkaiKanjiInfo } from "./dokkaiKanjiBank";
 import { DOKKAI_SINDHI_MEANINGS } from "./dokkaiSindhiMeanings";
+import { RARE_C2_C3_LEXICON } from "./rareLexiconSeed";
 
 export interface PassageDictEntry {
   word: string;
@@ -240,8 +241,8 @@ for (const [rank, word, ipaPosCefr, meaning] of CORE_2000_VOCAB) {
   };
 }
 
-// 2. Overlay curated IELTS lexicon (fills IPA, Urdu/Sindhi, and function words)
-for (const item of IELTS_CORE_LEXICON) {
+// 2. Overlay curated IELTS & rare C2-C3 lexicon (fills IPA, Urdu/Sindhi, and function words)
+for (const item of [...IELTS_CORE_LEXICON, ...RARE_C2_C3_LEXICON]) {
   const key = item.w.toLowerCase();
   const existing = ENGLISH_DICT_MAP.get(key);
   const merged: ParsedCoreRecord = {

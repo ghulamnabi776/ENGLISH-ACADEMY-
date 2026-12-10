@@ -6,6 +6,9 @@ import { ENGLISH_GRAMMAR_B1_B2_EXTRA } from "./englishGrammarB1B2Extra";
 import { ENGLISH_GRAMMAR_C1_C3 } from "./englishGrammarC1C3";
 import { ENGLISH_GRAMMAR_C1_C3_EXTRA } from "./englishGrammarC1C3Extra";
 import { ENGLISH_GRAMMAR_COMPENDIUM } from "./englishGrammarCompendium";
+import { ENGLISH_GRAMMAR_COMPLETE_PART1 } from "./englishGrammarCompletePart1";
+import { ENGLISH_GRAMMAR_COMPLETE_PART2 } from "./englishGrammarCompletePart2";
+import { ENGLISH_GRAMMAR_COMPLETE_PART3 } from "./englishGrammarCompletePart3";
 
 const LEVEL_RANK: Record<string, number> = {
   A1: 1,
@@ -25,6 +28,9 @@ const COMBINED_RAW: EnrichedGrammarRule[] = [
   ...ENGLISH_GRAMMAR_C1_C3,
   ...ENGLISH_GRAMMAR_C1_C3_EXTRA,
   ...ENGLISH_GRAMMAR_COMPENDIUM,
+  ...ENGLISH_GRAMMAR_COMPLETE_PART1,
+  ...ENGLISH_GRAMMAR_COMPLETE_PART2,
+  ...ENGLISH_GRAMMAR_COMPLETE_PART3,
 ].sort((a, b) => {
   const ra = LEVEL_RANK[a.level] ?? 99;
   const rb = LEVEL_RANK[b.level] ?? 99;
