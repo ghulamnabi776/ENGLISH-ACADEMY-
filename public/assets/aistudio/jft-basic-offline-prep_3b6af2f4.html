@@ -1,0 +1,2973 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>IELTS Mock Test Preparation Portal</title>
+<style>
+  :root {
+    --bg: #05261E;
+    --bg-deep: #021510;
+    --bg-glow:
+      radial-gradient(circle at 14% 12%, rgba(47, 184, 138, 0.24) 0%, transparent 42%),
+      radial-gradient(circle at 86% 24%, rgba(213, 168, 139, 0.17) 0%, transparent 38%),
+      radial-gradient(circle at 24% 78%, rgba(213, 168, 139, 0.12) 0%, transparent 44%),
+      radial-gradient(circle at 82% 86%, rgba(47, 184, 138, 0.18) 0%, transparent 44%),
+      linear-gradient(160deg, #073227 0%, #05261E 52%, #021611 100%);
+    --card: rgba(10, 60, 47, 0.42);
+    --card-top: rgba(24, 96, 76, 0.44);
+    --card-bottom: rgba(4, 31, 24, 0.56);
+    --card-recessed: rgba(3, 25, 19, 0.54);
+    --track-bg: rgba(2, 20, 15, 0.62);
+    --surface: #06251D;
+    --border: rgba(255, 244, 234, 0.34);
+    --border-strong: rgba(255, 244, 234, 0.62);
+    --prism-border: linear-gradient(135deg, rgba(255, 255, 255, 0.62) 0%, rgba(232, 195, 170, 0.45) 36%, rgba(56, 211, 159, 0.44) 72%, rgba(255, 248, 240, 0.58) 100%);
+    --prism-border-gold: linear-gradient(135deg, rgba(255, 252, 248, 0.88) 0%, rgba(240, 204, 180, 0.65) 45%, rgba(56, 211, 159, 0.42) 80%, rgba(255, 248, 240, 0.82) 100%);
+    --text: #F2EAE1;
+    --heading: #FCF7F2;
+    --muted: rgba(236, 220, 206, 0.78);
+    --gold: #D5A88B;
+    --gold-bright: #EAC7B0;
+    --gold-deep: #A67355;
+    --gold-grad: linear-gradient(158deg, rgba(246, 215, 192, 0.96) 0%, rgba(213, 158, 124, 0.90) 48%, rgba(164, 108, 76, 0.94) 100%);
+    --gold-pill: linear-gradient(180deg, #F5D5BE 0%, #D49B78 48%, #AE7250 100%);
+    --ink-on-gold: #07211A;
+    --emerald: #38D39F;
+    --emerald-bg: rgba(47, 184, 138, 0.22);
+    --red: #F27979;
+    --red-bg: rgba(239, 107, 107, 0.22);
+    --header-bg: rgba(4, 30, 23, 0.62);
+    --glass-rim:
+      inset 0 2px 3px rgba(255, 255, 255, 0.48),
+      inset 0 8px 18px rgba(255, 255, 255, 0.10),
+      inset 2px 0 6px rgba(232, 195, 170, 0.22),
+      inset -2px 0 6px rgba(56, 211, 159, 0.20),
+      inset 0 -3px 7px rgba(232, 195, 170, 0.24),
+      inset 0 -1px 2px rgba(56, 211, 159, 0.34);
+    --glass-rim-btn:
+      inset 0 2px 2px rgba(255, 255, 255, 0.56),
+      inset 0 -3px 6px rgba(232, 195, 170, 0.26),
+      inset 0 -1px 2px rgba(56, 211, 159, 0.36);
+    --shadow:
+      0 22px 42px -12px rgba(0, 0, 0, 0.68),
+      -8px 14px 26px -10px rgba(232, 195, 170, 0.26),
+      8px 14px 26px -10px rgba(56, 211, 159, 0.22),
+      0 2px 8px rgba(0, 0, 0, 0.36);
+    --shadow-sm:
+      0 12px 24px -6px rgba(0, 0, 0, 0.50),
+      -5px 8px 16px -6px rgba(232, 195, 170, 0.24),
+      5px 8px 16px -6px rgba(56, 211, 159, 0.20);
+    --shadow-gold:
+      0 18px 34px -10px rgba(0, 0, 0, 0.56),
+      -6px 14px 26px -8px rgba(240, 204, 180, 0.42),
+      6px 14px 26px -8px rgba(56, 211, 159, 0.22),
+      inset 0 2px 3px rgba(255, 252, 248, 0.86),
+      inset 0 -4px 8px rgba(255, 224, 198, 0.46),
+      inset 0 -1px 3px rgba(96, 46, 20, 0.28);
+    --gold-glow:
+      0 0 26px rgba(232, 195, 170, 0.42),
+      0 14px 28px -8px rgba(0, 0, 0, 0.58),
+      -6px 12px 24px -8px rgba(232, 195, 170, 0.30),
+      6px 12px 24px -8px rgba(56, 211, 159, 0.24);
+    --shadow-recessed:
+      inset 0 3px 8px rgba(0, 0, 0, 0.60),
+      inset 0 -1.5px 3px rgba(232, 195, 170, 0.24),
+      0 4px 14px -6px rgba(0, 0, 0, 0.40);
+    --card-bevel: var(--glass-rim);
+    --glass-inset: var(--glass-rim);
+    --code-bg: rgba(213, 168, 139, 0.18);
+    --code-text: #EAC7B0;
+    --warn-bg: rgba(213, 168, 139, 0.18);
+    --warn-border: rgba(232, 195, 170, 0.48);
+    --warn-text: #F7E2CE;
+    --disabled-bg: rgba(255, 255, 255, 0.08);
+    --disabled-text: rgba(233, 223, 213, 0.42);
+  }
+  body.light {
+    --bg: #E5EAE4;
+    --bg-deep: #D8DFD7;
+    --bg-glow:
+      radial-gradient(circle at 16% 12%, rgba(255, 255, 255, 0.95) 0%, transparent 45%),
+      radial-gradient(circle at 86% 22%, rgba(213, 168, 139, 0.24) 0%, transparent 42%),
+      radial-gradient(circle at 20% 78%, rgba(47, 184, 138, 0.16) 0%, transparent 44%),
+      radial-gradient(circle at 82% 88%, rgba(213, 168, 139, 0.20) 0%, transparent 44%),
+      linear-gradient(160deg, #F4F7F3 0%, #E4EAE3 55%, #D7DFD6 100%);
+    --card: rgba(255, 255, 255, 0.56);
+    --card-top: rgba(255, 255, 255, 0.78);
+    --card-bottom: rgba(236, 242, 237, 0.42);
+    --card-recessed: rgba(228, 234, 228, 0.64);
+    --track-bg: rgba(210, 218, 211, 0.66);
+    --surface: #F7F8F5;
+    --border: rgba(255, 255, 255, 0.90);
+    --border-strong: rgba(184, 131, 99, 0.56);
+    --prism-border: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(213, 168, 139, 0.52) 38%, rgba(47, 184, 138, 0.48) 72%, rgba(255, 255, 255, 0.96) 100%);
+    --prism-border-gold: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(232, 195, 170, 0.75) 46%, rgba(47, 184, 138, 0.42) 80%, rgba(255, 255, 255, 0.95) 100%);
+    --text: #163028;
+    --heading: #06241B;
+    --muted: #4C635A;
+    --gold: #9E6B4D;
+    --gold-bright: #B88363;
+    --gold-deep: #7D5037;
+    --header-bg: rgba(244, 247, 244, 0.66);
+    --glass-rim:
+      inset 0 2px 3px rgba(255, 255, 255, 0.98),
+      inset 0 8px 18px rgba(255, 255, 255, 0.42),
+      inset 2px 0 6px rgba(213, 168, 139, 0.28),
+      inset -2px 0 6px rgba(47, 184, 138, 0.24),
+      inset 0 -3px 7px rgba(213, 168, 139, 0.28),
+      inset 0 -1px 2px rgba(47, 184, 138, 0.34);
+    --glass-rim-btn:
+      inset 0 2px 2px rgba(255, 255, 255, 0.98),
+      inset 0 -3px 6px rgba(213, 168, 139, 0.26),
+      inset 0 -1px 2px rgba(47, 184, 138, 0.32);
+    --shadow:
+      0 22px 42px -12px rgba(7, 38, 29, 0.20),
+      -8px 14px 26px -10px rgba(184, 131, 99, 0.28),
+      8px 14px 26px -10px rgba(47, 184, 138, 0.24),
+      0 2px 8px rgba(7, 38, 29, 0.08);
+    --shadow-sm:
+      0 10px 22px -6px rgba(7, 38, 29, 0.16),
+      -5px 8px 16px -6px rgba(184, 131, 99, 0.24),
+      5px 8px 16px -6px rgba(47, 184, 138, 0.20);
+    --shadow-gold:
+      0 18px 34px -10px rgba(7, 38, 29, 0.22),
+      -6px 14px 26px -8px rgba(184, 131, 99, 0.42),
+      6px 14px 26px -8px rgba(47, 184, 138, 0.22),
+      inset 0 2px 3px rgba(255, 255, 255, 0.92),
+      inset 0 -4px 8px rgba(255, 232, 214, 0.56),
+      inset 0 -1px 3px rgba(96, 46, 20, 0.22);
+    --gold-glow:
+      0 0 26px rgba(184, 131, 99, 0.38),
+      0 14px 28px -8px rgba(7, 38, 29, 0.22),
+      -6px 12px 24px -8px rgba(184, 131, 99, 0.28),
+      6px 12px 24px -8px rgba(47, 184, 138, 0.22);
+    --shadow-recessed:
+      inset 0 3px 7px rgba(7, 38, 29, 0.18),
+      inset 0 -1.5px 3px rgba(255, 255, 255, 0.92),
+      0 4px 12px -6px rgba(7, 38, 29, 0.10);
+    --card-bevel: var(--glass-rim);
+    --glass-inset: var(--glass-rim);
+    --code-bg: rgba(166, 115, 85, 0.14);
+    --code-text: #7D5037;
+    --warn-bg: rgba(213, 168, 139, 0.24);
+    --warn-border: rgba(184, 131, 99, 0.44);
+    --warn-text: #6E442C;
+    --disabled-bg: rgba(7, 38, 29, 0.10);
+    --disabled-text: #7A8680;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: var(--bg);
+    background-image: var(--bg-glow);
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.5;
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--header-bg);
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 10px 28px -14px rgba(0, 0, 0, 0.45);
+  }
+  .header-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .header-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .header-right {
+    display: flex;
+    align-items: center;
+  }
+  .left-nav-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* Crystal Squircle Icon Buttons + Single Larger Undo Button */
+  .menu-btn,
+  .undo-btn,
+  .theme-square-btn,
+  .logo-badge {
+    position: relative;
+    overflow: hidden;
+  }
+  .menu-btn::before,
+  .undo-btn::before,
+  .theme-square-btn::before,
+  .logo-badge::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    right: 4px;
+    height: 46%;
+    border-radius: 10px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.56) 0%, rgba(255, 255, 255, 0.06) 100%);
+    pointer-events: none;
+  }
+  .menu-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(160deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    color: var(--gold-bright);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+    transition: box-shadow 0.16s ease, transform 0.15s ease;
+  }
+  body.light .menu-btn { color: var(--heading); }
+  .menu-btn:hover {
+    box-shadow: var(--gold-glow), var(--glass-rim-btn);
+    transform: translateY(-1px);
+  }
+  .undo-btn {
+    width: 42px;
+    height: 30px;
+    border-radius: 12px;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(160deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    color: var(--gold-bright);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+    transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.14s ease;
+  }
+  body.light .undo-btn { color: var(--heading); }
+  .undo-btn:hover:not(:disabled) {
+    background:
+      var(--gold-pill) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    box-shadow: var(--gold-glow);
+    transform: translateY(-1px);
+  }
+  .undo-btn:disabled {
+    opacity: 0.36;
+    box-shadow: var(--glass-rim-btn);
+    cursor: not-allowed;
+  }
+  .chrome-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 10px;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(160deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    color: var(--gold-bright);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+    transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.14s ease;
+  }
+  body.light .chrome-btn { color: var(--heading); }
+  .chrome-btn:hover:not(:disabled) {
+    background: var(--gold-pill) padding-box, var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    box-shadow: var(--gold-glow);
+  }
+  .brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: none;
+    border: none;
+    padding: 2px 0;
+    margin-top: 1px;
+    cursor: pointer;
+    text-align: left;
+  }
+  .logo-badge {
+    width: 39px;
+    height: 39px;
+    border-radius: 14px;
+    background: linear-gradient(155deg, #D5A384 0%, #8A583D 100%);
+    color: #FFF7F0;
+    border: 1px solid rgba(255, 240, 228, 0.48);
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-sm), inset 0 2px 2px rgba(255, 244, 234, 0.60), inset 0 -2px 4px rgba(0, 0, 0, 0.28);
+    flex-shrink: 0;
+  }
+  .brand-wordmark {
+    display: inline-flex;
+    align-items: baseline;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .brand-main { color: var(--heading); }
+  .brand-accent { color: var(--gold-bright); }
+  body.light .brand-accent { color: var(--gold-deep); }
+  .brand-sub {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .theme-square-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    border: 1.5px solid transparent;
+    background:
+      var(--gold-pill) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: var(--shadow-gold);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .theme-square-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--gold-glow), inset 0 2px 3px rgba(255, 250, 245, 0.82);
+  }
+
+  /* Glossy Liquid-Glass Capsule Pills */
+  .pill-gold {
+    position: relative;
+    overflow: hidden;
+    background:
+      var(--gold-pill) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    border: 1.5px solid transparent;
+    border-radius: 999px;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: var(--shadow-gold);
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .pill-gold::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 10px;
+    right: 10px;
+    height: 46%;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.68) 0%, rgba(255, 255, 255, 0.12) 65%, transparent 100%);
+    pointer-events: none;
+  }
+  .pill-gold:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--gold-glow), inset 0 2px 3px rgba(255, 250, 245, 0.84);
+  }
+  .pill-dark {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(160deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(18px) saturate(160%);
+    color: var(--gold-bright);
+    border: 1.5px solid transparent;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  body.light .pill-dark { color: var(--heading); }
+  .pill-dark:hover { box-shadow: var(--gold-glow), var(--glass-rim-btn); transform: translateY(-1px); }
+  .pill-dark.active {
+    background:
+      var(--gold-pill) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    font-weight: 700;
+    box-shadow: var(--shadow-gold);
+  }
+
+  /* Editorial Hero Heading */
+  .hero-editorial {
+    text-align: center;
+    padding: 6px 8px 10px;
+  }
+  .hero-serif {
+    margin: 0 auto 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(30px, 5.8vw, 44px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    color: var(--heading);
+  }
+  .hero-serif > span { display: block; }
+  .hero-italic-wrap {
+    display: inline-block !important;
+    position: relative;
+    color: var(--gold-bright);
+  }
+  body.light .hero-italic-wrap { color: var(--gold-deep); }
+  .hero-italic-wrap em {
+    font-style: italic;
+    font-weight: 700;
+  }
+  .hero-underline {
+    display: block;
+    width: 100%;
+    height: 10px;
+    margin-top: -2px;
+    color: var(--gold-bright);
+    opacity: 0.92;
+  }
+  body.light .hero-underline { color: var(--gold-deep); }
+  .hero-lead {
+    margin: 0 auto;
+    max-width: 470px;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+
+  /* Sidebar Drawer (Frosted Crystal Pane) */
+  .sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: rgba(2, 14, 11, 0.64);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease;
+  }
+  .sidebar-backdrop.open { opacity: 1; pointer-events: auto; }
+  .sidebar-drawer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: auto;
+    bottom: 0;
+    width: 300px;
+    max-width: 85vw;
+    z-index: 70;
+    background: linear-gradient(165deg, rgba(8, 52, 41, 0.88) 0%, rgba(3, 24, 18, 0.94) 100%);
+    backdrop-filter: blur(24px) saturate(145%);
+    -webkit-backdrop-filter: blur(24px) saturate(145%);
+    border-right: 1px solid var(--border);
+    box-shadow: 20px 0 48px -10px rgba(0, 0, 0, 0.62), inset -1px 0 2px rgba(255, 248, 240, 0.24);
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    transform: translateX(-100%);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    overflow-y: auto;
+  }
+  body.light .sidebar-drawer {
+    background: linear-gradient(165deg, rgba(255, 255, 255, 0.90) 0%, rgba(235, 240, 234, 0.94) 100%);
+  }
+  .sidebar-drawer.open { transform: translateX(0); }
+  .sidebar-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 14px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid var(--border);
+  }
+  .sidebar-head .chrome-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .sidebar-link {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    text-align: left;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 15px;
+    border-radius: 999px;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(165deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(18px) saturate(150%);
+    color: var(--text);
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+    transition: box-shadow 0.15s ease, transform 0.14s ease;
+  }
+  .sidebar-link::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 12px;
+    right: 12px;
+    height: 44%;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, transparent 100%);
+    pointer-events: none;
+  }
+  .sidebar-link:hover {
+    box-shadow: var(--gold-glow), var(--glass-rim-btn);
+    transform: translateX(2px);
+  }
+  .sidebar-link.active {
+    background:
+      var(--gold-pill) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    font-weight: 700;
+    box-shadow: var(--shadow-gold);
+  }
+  .sidebar-link.active::before {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.64) 0%, transparent 100%);
+  }
+  .sidebar-badge {
+    font-family: ui-monospace, monospace;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(213, 168, 139, 0.18);
+    color: var(--gold-bright);
+    border: 1px solid var(--border);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.30);
+  }
+  body.light .sidebar-badge { color: var(--gold-deep); }
+  .sidebar-link.active .sidebar-badge {
+    background: rgba(5, 38, 30, 0.18);
+    border-color: transparent;
+    color: var(--ink-on-gold);
+    box-shadow: none;
+  }
+
+  main {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 26px 18px 68px;
+  }
+
+  .section-divider-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 4px 2px 12px;
+  }
+
+  /* Liquid-Crystal Rose-Gold Hero Cards (IMG_0433 Gel + Prismatic Glass Bevel) */
+  .metal-card {
+    position: relative;
+    overflow: hidden;
+    background:
+      var(--gold-grad) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    border: 1.5px solid transparent;
+    border-radius: 26px;
+    padding: 20px 22px;
+    box-shadow: var(--shadow-gold);
+    backdrop-filter: blur(22px) saturate(165%);
+    -webkit-backdrop-filter: blur(22px) saturate(165%);
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .metal-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(125% 75% at 18% 0%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.18) 34%, transparent 62%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .metal-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+      radial-gradient(circle at 8% 92%, rgba(255, 246, 232, 0.44) 0%, transparent 42%),
+      radial-gradient(circle at 92% 88%, rgba(56, 211, 159, 0.24) 0%, transparent 44%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .metal-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--gold-glow), inset 0 2px 3px rgba(255, 252, 248, 0.88), inset 0 -4px 8px rgba(255, 224, 198, 0.50);
+  }
+  .metal-row {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .metal-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+  }
+  .metal-icon-box {
+    position: relative;
+    overflow: hidden;
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    background: linear-gradient(160deg, rgba(255, 252, 248, 0.48) 0%, rgba(7, 42, 33, 0.12) 100%);
+    border: 1.5px solid rgba(255, 252, 248, 0.68);
+    color: #09211A;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 8px 18px -4px rgba(0, 0, 0, 0.24), inset 0 2px 2px rgba(255, 255, 255, 0.82), inset 0 -2px 5px rgba(255, 236, 216, 0.45);
+  }
+  .metal-eyebrow {
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(9, 33, 26, 0.72);
+    margin-bottom: 3px;
+  }
+  .metal-title {
+    margin: 0 0 3px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: #09211A;
+  }
+  .metal-sub {
+    margin: 0;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: rgba(9, 33, 26, 0.84);
+    line-height: 1.4;
+  }
+  .circle-emerald {
+    position: relative;
+    overflow: hidden;
+    width: 42px;
+    height: 42px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #105A47 0%, #05221B 100%);
+    color: #F3D3BD;
+    border: 1.5px solid rgba(255, 244, 234, 0.48);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: ui-monospace, monospace;
+    font-size: 13px;
+    font-weight: 800;
+    flex-shrink: 0;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.36), inset 0 2px 2px rgba(255, 248, 240, 0.48), inset 0 -2px 5px rgba(56, 211, 159, 0.32);
+  }
+  .circle-emerald::before,
+  .circle-gold-arrow::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 6px;
+    right: 6px;
+    height: 44%;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.46) 0%, transparent 100%);
+    pointer-events: none;
+  }
+  .circle-gold-arrow {
+    position: relative;
+    overflow: hidden;
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background:
+      var(--gold-pill) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    border: 1.5px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 13px;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm), inset 0 2px 2px rgba(255, 252, 248, 0.85), inset 0 -2px 4px rgba(255, 224, 198, 0.45);
+  }
+
+  /* Crystal Prismatic Glass Stacks & Cards (IMG_0433 Optical Refraction) */
+  .home-stack, .page-wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .sections-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .forest-tile {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(156deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(24px) saturate(165%);
+    -webkit-backdrop-filter: blur(24px) saturate(165%);
+    border: 1.5px solid transparent;
+    border-radius: 26px;
+    padding: 18px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    box-shadow: var(--shadow), var(--glass-rim);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .forest-tile::before,
+  .section-detail-card::before,
+  .mistakes-tile::before,
+  .card::before,
+  .modal-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(130% 80% at 16% 0%, rgba(255, 255, 255, 0.30) 0%, rgba(255, 255, 255, 0.08) 36%, transparent 62%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  body.light .forest-tile::before,
+  body.light .section-detail-card::before,
+  body.light .mistakes-tile::before,
+  body.light .card::before,
+  body.light .modal-box::before {
+    background: radial-gradient(130% 80% at 16% 0%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.28) 38%, transparent 64%);
+  }
+  .forest-tile::after,
+  .section-detail-card::after,
+  .mistakes-tile::after,
+  .card::after,
+  .modal-box::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+      radial-gradient(circle at 7% 92%, rgba(232, 195, 170, 0.28) 0%, transparent 40%),
+      radial-gradient(circle at 93% 88%, rgba(56, 211, 159, 0.24) 0%, transparent 42%),
+      radial-gradient(circle at 90% 10%, rgba(255, 255, 255, 0.12) 0%, transparent 32%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .forest-tile > *,
+  .section-detail-card > *,
+  .mistakes-tile > *,
+  .card > *,
+  .modal-box > * {
+    position: relative;
+    z-index: 1;
+  }
+  .forest-tile:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--gold-glow), var(--glass-rim);
+  }
+  .tile-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+  }
+  .tile-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+  .tile-icon {
+    position: relative;
+    overflow: hidden;
+    width: 46px;
+    height: 46px;
+    border-radius: 15px;
+    background:
+      linear-gradient(160deg, rgba(255, 255, 255, 0.22) 0%, rgba(213, 168, 139, 0.08) 100%) padding-box,
+      var(--prism-border) border-box;
+    border: 1.5px solid transparent;
+    color: var(--gold-bright);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+  }
+  .tile-icon::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    right: 4px;
+    height: 46%;
+    border-radius: 10px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.44) 0%, transparent 100%);
+    pointer-events: none;
+  }
+  body.light .tile-icon {
+    color: var(--gold-deep);
+    background:
+      linear-gradient(160deg, rgba(255, 255, 255, 0.92) 0%, rgba(213, 168, 139, 0.16) 100%) padding-box,
+      var(--prism-border) border-box;
+  }
+  .tile-badge {
+    position: relative;
+    overflow: hidden;
+    font-family: ui-monospace, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--gold-bright);
+    padding: 5px 12px;
+    border-radius: 999px;
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(213, 168, 139, 0.08) 100%) padding-box,
+      var(--prism-border) border-box;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    box-shadow: 0 5px 12px -3px rgba(0, 0, 0, 0.30), inset 0 1.5px 1px rgba(255, 255, 255, 0.40);
+  }
+  body.light .tile-badge {
+    color: var(--gold-deep);
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(213, 168, 139, 0.18) 100%) padding-box,
+      var(--prism-border) border-box;
+  }
+  .tile-title {
+    margin: 0 0 3px;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--heading);
+    letter-spacing: -0.01em;
+  }
+  .tile-jp {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+  .tile-sub {
+    margin: 0;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.42;
+  }
+
+  /* Mock Lobby & Active CBT Mock Section Cards / Stepper */
+  .mock-hero-card {
+    position: relative;
+    overflow: hidden;
+    background:
+      var(--gold-grad) padding-box,
+      var(--prism-border-gold) border-box;
+    color: #09211A;
+    border: 1.5px solid transparent;
+    border-radius: 26px;
+    padding: 24px;
+    box-shadow: var(--shadow-gold);
+    backdrop-filter: blur(22px) saturate(165%);
+    -webkit-backdrop-filter: blur(22px) saturate(165%);
+  }
+  .mock-hero-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(125% 75% at 18% 0%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.18) 34%, transparent 62%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .mock-hero-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+      radial-gradient(circle at 8% 92%, rgba(255, 246, 232, 0.42) 0%, transparent 42%),
+      radial-gradient(circle at 92% 88%, rgba(56, 211, 159, 0.24) 0%, transparent 44%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .mock-hero-card > * { position: relative; z-index: 1; }
+  .mock-hero-title {
+    margin: 2px 0 4px;
+    font-size: 22px;
+    color: #072019;
+    letter-spacing: -0.015em;
+  }
+  .mock-stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 16px 0 18px;
+  }
+  @media (max-width: 540px) {
+    .mock-stats-row { grid-template-columns: 1fr; }
+  }
+  .mock-stat-pill {
+    position: relative;
+    overflow: hidden;
+    background: rgba(255, 248, 240, 0.34);
+    border: 1.5px solid rgba(255, 252, 248, 0.56);
+    border-radius: 16px;
+    padding: 11px 14px;
+    box-shadow: 0 8px 18px -6px rgba(0, 0, 0, 0.20), inset 0 2px 2px rgba(255, 255, 255, 0.68), inset 0 -2px 4px rgba(255, 230, 206, 0.38);
+  }
+  .mock-stat-k {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: rgba(9, 33, 26, 0.72);
+  }
+  .mock-stat-v {
+    font-family: ui-monospace, monospace;
+    font-size: 15px;
+    font-weight: 800;
+    color: #072019;
+    margin-top: 2px;
+  }
+  .btn-dark-pill {
+    background: linear-gradient(180deg, #105A47 0%, #05231B 100%);
+    color: #F4D5BF;
+    border: 1.5px solid rgba(255, 244, 234, 0.48);
+    padding: 11px 22px;
+    border-radius: 999px;
+    box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.46), inset 0 2px 2px rgba(255, 248, 240, 0.44), inset 0 -3px 6px rgba(56, 211, 159, 0.28);
+  }
+  .btn-dark-pill:hover:not(:disabled) {
+    box-shadow: var(--gold-glow);
+  }
+  .btn-soft-tint {
+    background: rgba(255, 248, 240, 0.38);
+    color: #072019;
+    border: 1.5px solid rgba(255, 252, 248, 0.64);
+    border-radius: 999px;
+    box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.18), inset 0 2px 2px rgba(255, 255, 255, 0.74);
+  }
+
+  .section-detail-card {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(156deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(24px) saturate(165%);
+    -webkit-backdrop-filter: blur(24px) saturate(165%);
+    border: 1.5px solid transparent;
+    border-radius: 26px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    box-shadow: var(--shadow), var(--glass-rim);
+  }
+  .rule-chip {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid var(--border);
+    color: var(--gold-bright);
+    box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.22), inset 0 1.5px 1px rgba(255, 255, 255, 0.32);
+  }
+  body.light .rule-chip { color: var(--gold-deep); background: rgba(255, 255, 255, 0.78); }
+
+  /* Recessed Crystal Track + Glossy Capsule Stepper */
+  .cbt-stepper {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    padding: 6px;
+    border-radius: 20px;
+    background: var(--track-bg);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-recessed);
+    margin-bottom: 14px;
+  }
+  @media (max-width: 640px) {
+    .cbt-stepper { grid-template-columns: repeat(2, minmax(0, 1fr)); border-radius: 18px; }
+  }
+  .cbt-step {
+    position: relative;
+    overflow: hidden;
+    padding: 8px 10px;
+    border-radius: 14px;
+    border: 1px solid transparent;
+    background: transparent;
+    font-size: 11.5px;
+    line-height: 1.3;
+    color: var(--muted);
+  }
+  .cbt-step.active {
+    background:
+      var(--gold-pill) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    border: 1.5px solid transparent;
+    font-weight: 700;
+    box-shadow: var(--shadow-sm), inset 0 2px 2px rgba(255, 252, 248, 0.80);
+  }
+  .cbt-step.locked {
+    border-color: rgba(56, 211, 159, 0.45);
+    background: var(--emerald-bg);
+    color: var(--emerald);
+    font-weight: 600;
+  }
+  .cbt-stage-list {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .cbt-stage-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 9px 12px;
+    border-radius: 14px;
+    background: var(--card-recessed);
+    border: 1px solid var(--border);
+    font-size: 12px;
+    box-shadow: var(--glass-rim-btn);
+  }
+  .cbt-stage-row.active {
+    border-color: var(--gold-bright);
+    background: rgba(213, 168, 139, 0.22);
+    box-shadow: var(--shadow-sm), inset 0 1.5px 1px rgba(255, 255, 255, 0.34);
+  }
+  .cbt-stage-row.locked {
+    opacity: 0.78;
+    border-color: rgba(47, 184, 138, 0.35);
+  }
+
+  /* Dedicated Mistakes Bank Crystal Card */
+  .mistakes-tile {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(156deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(24px) saturate(165%);
+    -webkit-backdrop-filter: blur(24px) saturate(165%);
+    border: 1.5px solid transparent;
+    border-radius: 26px;
+    padding: 18px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    box-shadow: var(--shadow), var(--glass-rim);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .mistakes-tile:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--gold-glow), var(--glass-rim);
+  }
+
+  /* Generic Crystal Cards, Glossy Capsule Buttons & Session UI */
+  .card {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(156deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(24px) saturate(165%);
+    -webkit-backdrop-filter: blur(24px) saturate(165%);
+    border: 1.5px solid transparent;
+    border-radius: 26px;
+    padding: 22px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow), var(--glass-rim);
+  }
+  .sec-sub { font-size: 12.5px; color: var(--muted); margin: 0; }
+  .btn {
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border-radius: 999px;
+    padding: 10px 19px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 1.5px solid transparent;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 10px;
+    right: 10px;
+    height: 45%;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.08) 70%, transparent 100%);
+    pointer-events: none;
+  }
+  .btn:hover:not(:disabled) { transform: translateY(-1px); }
+  .btn-navy, .btn-emerald {
+    background:
+      var(--gold-pill) padding-box,
+      var(--prism-border-gold) border-box;
+    color: var(--ink-on-gold);
+    box-shadow: var(--shadow-gold);
+  }
+  .btn-navy:hover:not(:disabled), .btn-emerald:hover:not(:disabled) {
+    box-shadow: var(--gold-glow), inset 0 2px 3px rgba(255, 252, 248, 0.86);
+  }
+  .btn-outline {
+    background:
+      linear-gradient(160deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(18px) saturate(160%);
+    color: var(--gold-bright);
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+  }
+  .btn-outline::before {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.28) 0%, transparent 100%);
+  }
+  body.light .btn-outline { color: var(--heading); }
+  .btn-outline:hover:not(:disabled) {
+    box-shadow: var(--gold-glow), var(--glass-rim-btn);
+  }
+  .btn:disabled {
+    background: var(--disabled-bg) !important;
+    color: var(--disabled-text) !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    cursor: not-allowed;
+    transform: none !important;
+  }
+  .btn:disabled::before { display: none; }
+  .desk-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 290px;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 900px) { .desk-grid { grid-template-columns: 1fr; } }
+  .sidebar-sticky { position: sticky; top: 82px; }
+  .nav-dots {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 7px;
+    margin-top: 10px;
+  }
+  .nav-dot {
+    height: 35px;
+    border-radius: 11px;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(165deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    color: var(--text);
+    font-family: ui-monospace, monospace;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 12px -3px rgba(0, 0, 0, 0.34), var(--glass-rim-btn);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+  .nav-dot.current {
+    box-shadow: 0 0 0 2px var(--gold-bright), var(--gold-glow);
+  }
+  .nav-dot.ok { background: var(--emerald-bg); color: var(--emerald); border-color: var(--emerald); }
+  .nav-dot.bad { background: var(--red-bg); color: var(--red); border-color: var(--red); }
+  .nav-dot.picked { background: rgba(213, 168, 139, 0.26); color: var(--gold-bright); border-color: var(--gold); }
+  body.light .nav-dot.picked { color: var(--gold-deep); }
+  .bar-row { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; margin-bottom: 7px; color: var(--muted); }
+  .bar-track {
+    height: 10px;
+    background: var(--track-bg);
+    border-radius: 999px;
+    overflow: hidden;
+    box-shadow: var(--shadow-recessed);
+    padding: 1.5px;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--gold-pill);
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.65);
+  }
+  .passage {
+    background: var(--card-recessed);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 14px 16px;
+    font-size: 13.5px;
+    color: var(--text);
+    margin-top: 10px;
+    box-shadow: var(--shadow-recessed);
+  }
+  .q-stem { font-size: 18px; font-weight: 700; margin: 14px 0 18px; color: var(--heading); line-height: 1.45; }
+  .opt-btn {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 16px;
+    margin-bottom: 11px;
+    border-radius: 999px;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(165deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(18px) saturate(160%);
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+    transition: box-shadow 0.15s ease, transform 0.14s ease;
+  }
+  .opt-btn::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 16px;
+    right: 16px;
+    height: 42%;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, transparent 100%);
+    pointer-events: none;
+  }
+  .opt-btn:hover {
+    box-shadow: var(--gold-glow), var(--glass-rim-btn);
+    transform: translateY(-1px);
+  }
+  .opt-key {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: rgba(213, 168, 139, 0.16);
+    border: 1px solid var(--border);
+    color: var(--gold-bright);
+    font-family: ui-monospace, monospace;
+    font-size: 12px;
+    font-weight: 700;
+    margin-right: 10px;
+    flex-shrink: 0;
+    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.25);
+  }
+  body.light .opt-key { color: var(--gold-deep); }
+  .opt-btn.selected {
+    background: rgba(213, 168, 139, 0.26);
+    border-color: var(--gold-bright);
+    box-shadow: var(--gold-glow), var(--glass-rim-btn);
+  }
+  .opt-btn.selected .opt-key { background: var(--gold-pill); color: var(--ink-on-gold); border-color: transparent; }
+  .opt-btn.correct {
+    background: var(--emerald-bg);
+    border-color: var(--emerald);
+    font-weight: 700;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+  }
+  .opt-btn.correct .opt-key { background: var(--emerald); color: #05261E; border-color: transparent; }
+  .opt-btn.wrong {
+    background: var(--red-bg);
+    border-color: var(--red);
+    font-weight: 600;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+  }
+  .opt-btn.wrong .opt-key { background: var(--red); color: #FFFFFF; border-color: transparent; }
+  .exp-box {
+    background: var(--card-recessed);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 14px 16px;
+    font-size: 13.5px;
+    color: var(--text);
+    margin-top: 14px;
+    box-shadow: var(--shadow-sm), var(--glass-rim);
+  }
+  .wrong-item { border-top: 1px solid var(--border); padding: 12px 0; }
+  .row-between { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .stat-strip { display: flex; gap: 18px; flex-wrap: wrap; margin: 8px 0; }
+  .stat-val { font-family: ui-monospace, monospace; font-size: 20px; font-weight: 800; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--border); color: var(--text); }
+  th { color: var(--gold); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; }
+  code { background: var(--code-bg); color: var(--code-text); padding: 2px 6px; border-radius: 6px; }
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: rgba(2, 14, 11, 0.72);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-box {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(156deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(26px) saturate(165%);
+    -webkit-backdrop-filter: blur(26px) saturate(165%);
+    border-radius: 28px;
+    border: 1.5px solid transparent;
+    max-width: 420px;
+    width: 100%;
+    padding: 24px;
+    color: var(--text);
+    box-shadow: var(--shadow), var(--glass-rim);
+  }
+  .size-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0; }
+  .size-btn {
+    position: relative;
+    overflow: hidden;
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(160deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(18px) saturate(160%);
+    color: var(--text);
+    border-radius: 18px;
+    padding: 14px 8px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+    transition: transform 0.14s ease, box-shadow 0.14s ease;
+  }
+  .size-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--gold-glow), var(--glass-rim-btn);
+  }
+  .size-btn.std {
+    background:
+      linear-gradient(160deg, rgba(232, 195, 170, 0.34) 0%, rgba(184, 131, 99, 0.22) 100%) padding-box,
+      var(--prism-border-gold) border-box;
+  }
+  .size-num { display: block; font-family: ui-monospace, monospace; font-size: 22px; font-weight: 800; color: var(--heading); }
+  .size-sub { display: block; font-size: 11px; font-weight: 700; color: var(--gold); margin-top: 2px; }
+  .notice-warn {
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    color: var(--warn-text);
+    border-radius: 999px;
+    padding: 11px 18px;
+    font-size: 12.5px;
+    font-weight: 500;
+    margin: 12px 0;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+  }
+  .pill-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .pill-btn {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(160deg, var(--card-top) 0%, var(--card-bottom) 100%) padding-box,
+      var(--prism-border) border-box;
+    backdrop-filter: blur(18px) saturate(160%);
+    color: var(--text);
+    border: 1.5px solid transparent;
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm), var(--glass-rim-btn);
+    transition: transform 0.14s ease, box-shadow 0.14s ease;
+  }
+  .pill-btn:hover { box-shadow: var(--gold-glow), var(--glass-rim-btn); transform: translateY(-1px); }
+  .fact-row { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 13px; line-height: 1.5; }
+  .fact-row:last-child { border-bottom: none; }
+  .fact-row strong { color: var(--gold-bright); }
+  body.light .fact-row strong { color: var(--heading); }
+  .fact-badge {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    margin-bottom: 4px;
+  }
+  @media print {
+    header, .sidebar-backdrop, .sidebar-drawer, .no-print { display: none !important; }
+    body, body.light { background: #FFFFFF !important; color: #111827 !important; }
+    main { max-width: 100% !important; padding: 0 !important; }
+    .card {
+      background: #FFFFFF !important;
+      color: #111827 !important;
+      box-shadow: none !important;
+      border: 1px solid #CBD5E1 !important;
+      break-inside: avoid;
+      margin-bottom: 12px !important;
+      padding: 12px !important;
+    }
+    .card::before, .card::after { display: none !important; }
+    .fact-row, th, td, .sec-sub { color: #1F2937 !important; }
+    h2, h3, strong { color: #000000 !important; }
+    code { background: #F1F5F9 !important; color: #065F46 !important; }
+  }
+</style>
+</head>
+<body>
+<div id="sidebar-backdrop" class="sidebar-backdrop" onclick="closeSidebar()"></div>
+<aside id="sidebar-drawer" class="sidebar-drawer" aria-label="Sidebar menu">
+  <div class="sidebar-head">
+    <div>
+      <span class="brand-sub">IELTS Band 4.0–9.0 · A1–C3</span>
+      <strong style="font-size:15px;letter-spacing:0.08em;text-transform:uppercase;color:var(--heading)">IELTS Mock Menu</strong>
+    </div>
+    <button class="chrome-btn" onclick="closeSidebar()" title="Close menu" aria-label="Close sidebar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+  <button id="side-home" class="sidebar-link active" onclick="goHome()"><span>4 Core IELTS Sections</span></button>
+  <button id="side-mock" class="sidebar-link" onclick="openMockLobby()"><span>Full 50-Q IELTS Mock</span></button>
+  <button id="side-mistakes" class="sidebar-link" onclick="openMistakesPage()"><span>Mistakes Bank</span><span id="side-mistakes-badge" class="sidebar-badge">0</span></button>
+  <button id="side-notes" class="sidebar-link" onclick="openNotes()"><span>IELTS Syllabus &amp; Band Notes</span></button>
+  <a id="side-download" class="sidebar-link" href="/download" download="ielts-mock-test-offline.html" onclick="return downloadOfflineHtml(event)"><span>Download Offline HTML</span><span class="sidebar-badge">.html</span></a>
+</aside>
+<header>
+  <div class="header-inner">
+    <div class="header-left">
+      <div class="left-nav-stack">
+        <button class="menu-btn" onclick="openSidebar()" title="Open navigation sidebar" aria-label="Open navigation sidebar">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+        <button id="hist-back" class="undo-btn" onclick="goBackHistory()" title="Undo / Back" aria-label="Undo / Go back" disabled>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></svg>
+        </button>
+      </div>
+      <button class="brand-lockup" onclick="goHome()">
+        <span class="logo-badge">En</span>
+        <span class="brand-wordmark">
+          <span class="brand-main">IELTS</span><span class="brand-accent">Mock</span>
+        </span>
+      </button>
+    </div>
+    <div class="header-right">
+      <button id="theme-toggle-btn" class="theme-square-btn" onclick="toggleTheme()" title="Toggle dark/light mode" aria-label="Toggle color theme"></button>
+    </div>
+  </div>
+</header>
+<main id="app"></main>
+<script id="jft-data" type="application/json">{"sections":[{"id":"script-vocab","title":"Vocabulary & Collocations","jpTitle":"LEXICAL RESOURCE · A1–C3","weightage":25,"mockCount":13,"subtopics":["Academic Lexis","Collocations & Idioms","Contextual Meaning","Word Usage & Register"],"description":"Tests precision in academic vocabulary, natural verb-noun collocations, workplace terminology, and contextual nuance across CEFR A1–C3.","focusNote":"IELTS Part 1 (13 questions). Watch for exact collocations (mitigate risks, conduct research), formal vs. informal register, and prefixes/suffixes."},{"id":"conversation-expression","title":"Grammar & Sentence Structure","jpTitle":"GRAMMATICAL RANGE · A1–C3","weightage":25,"mockCount":12,"subtopics":["Grammar & Cohesion","Complex Structures (B1–C3)"],"description":"Evaluates tense consistency, conditionals, passive voice, relative clauses, inversion, and cohesive linkers required for IELTS Band 6.5–9.0.","focusNote":"IELTS Part 2 (12 questions). Check subject-verb agreement with collective/uncountable nouns, mixed conditionals, and concessive linkers (despite vs. although)."},{"id":"listening","title":"Listening Comprehension","jpTitle":"IELTS LISTENING · PARTS 1–4","weightage":25,"mockCount":13,"subtopics":["Campus & Everyday Dialogues","Academic Lectures & Briefings"],"description":"Measures comprehension of spoken English in campus consultations, bookings, workplace briefings, and university academic lectures.","focusNote":"IELTS Part 3 (13 questions). In strict mock mode, listening questions are sequential and audio plays up to 2 times. Watch for speaker self-corrections and distractors."},{"id":"reading","title":"Reading Comprehension","jpTitle":"IELTS READING · PASSAGES","weightage":25,"mockCount":12,"subtopics":["Information & Detail Scanning","Academic Passages & Inference"],"description":"Tests skimming, scanning, True/False/Not Given logic, paraphrase recognition, and inference across notices and academic texts.","focusNote":"IELTS Part 4 (12 questions). Match ideas by paraphrase rather than identical keywords, and distinguish FALSE (contradicts text) from NOT GIVEN (unmentioned)."}],"grammarQuickRef":[{"pattern":"Despite + Noun / V-ing","meaning":"Concession without a clause","example":"Despite the heavy rainfall, the outdoor exhibition proceeded on schedule."},{"pattern":"Although + Subject + Verb","meaning":"Concession introducing a clause","example":"Although funding was limited, the research team achieved measurable gains."},{"pattern":"Not only + Aux + S + V","meaning":"Negative inversion for C1–C3 emphasis","example":"Not only did solar output rise, but storage costs also fell sharply."},{"pattern":"Had + S + V3, S + would have + V3","meaning":"Inverted Third Conditional","example":"Had the committee intervened earlier, the shortage would have been avoided."},{"pattern":"It is high time + S + Past Simple","meaning":"Urgent recommendation (subjunctive)","example":"It is high time municipalities modernized aging water infrastructure."},{"pattern":"The + comparative, the + comparative","meaning":"Proportional correlation","example":"The more transparent the policy, the stronger the public trust becomes."},{"pattern":"Were + S + to + Infinitive","meaning":"Formal Second Conditional inversion","example":"Were the proposal to pass, commuter wait times would drop by a third."},{"pattern":"Used to + V1 vs. Be used to + V-ing","meaning":"Past habit vs. present familiarity","example":"Engineers are used to calibrating sensors before dawn."},{"pattern":"By the time + Present/Past, Future/Past Perfect","meaning":"Completion before a reference time","example":"By the time delegates arrived, the draft resolution had been circulated."},{"pattern":"With a view to + V-ing","meaning":"Formal statement of purpose","example":"The pilot scheme was launched with a view to curbing urban congestion."}],"mcqs":[{"id":"sv-al-1","section":"script-vocab","subtopic":"Academic Lexis","sourceTag":"IELTS Band 7.0+ · Academic Lexis","question":"To reduce flood risks in coastal neighborhoods, municipal planners proposed measures to _____ the impact of rising tides.","options":["mitigate","hesitate","fabricate","escalate"],"correctIndex":0,"explanation":"\"Mitigate\" means to make something less severe, harmful, or painful—a core IELTS environmental collocation (\"mitigate the impact\").","explanationRomaji":"Band Tip: \"Mitigate\" pairs naturally with risk, impact, harm, and effects. اردو: نقصان یا اثر کو کم کرنا۔"},{"id":"sv-al-2","section":"script-vocab","subtopic":"Academic Lexis","sourceTag":"IELTS Band 7.5+ · Academic Lexis","question":"Although early prototypes failed under extreme heat, the revised alloy proved remarkably _____ during laboratory stress tests.","options":["resilient","redundant","ambiguous","frivolous"],"correctIndex":0,"explanation":"\"Resilient\" means able to withstand or recover quickly from difficult conditions.","explanationRomaji":"Band Tip: Redundant = unnecessary; Ambiguous = unclear; Frivolous = not serious. اردو: مضبوط / سخت حالات برداشت کرنے والا۔"},{"id":"sv-al-3","section":"script-vocab","subtopic":"Academic Lexis","sourceTag":"IELTS Band 7.0+ · Research Register","question":"The longitudinal study revealed a strong _____ between daily reading habits and academic vocabulary growth.","options":["correlation","contradiction","consequence","deviation"],"correctIndex":0,"explanation":"\"Correlation\" describes a mutual statistical relationship or connection between two variables.","explanationRomaji":"Band Tip: In IELTS Writing Task 1 & Reading, \"a strong correlation between X and Y\" is standard. اردو: باہمی تعلق۔"},{"id":"sv-al-4","section":"script-vocab","subtopic":"Academic Lexis","sourceTag":"IELTS Band 8.0 · Academic Lexis","question":"Because the historical manuscript lacked a clear signature, scholars remained divided over its _____.","options":["authenticity","proximity","scarcity","versatility"],"correctIndex":0,"explanation":"\"Authenticity\" refers to the quality of being genuine or real, especially regarding historical artifacts.","explanationRomaji":"Band Tip: Proximity = closeness; Scarcity = shortage; Versatility = adaptability. اردو: اصلیت / مستند ہونا۔"},{"id":"sv-al-5","section":"script-vocab","subtopic":"Academic Lexis","sourceTag":"IELTS Band 6.5 · Environment","question":"Overuse of chemical fertilizers can gradually _____ soil nutrients, leaving farmland less productive.","options":["deplete","augment","endorse","compile"],"correctIndex":0,"explanation":"\"Deplete\" means to use up the supply or resources of something over time.","explanationRomaji":"Band Tip: Augment = increase; Endorse = publicly support; Compile = gather together. اردو: کم یا ختم کر دینا۔"},{"id":"sv-ci-1","section":"script-vocab","subtopic":"Collocations & Idioms","sourceTag":"IELTS Lexis · Collocation","question":"Before launching the national health survey, the institute will _____ a pilot study across three cities.","options":["conduct","make","invent","arrive"],"correctIndex":0,"explanation":"In academic English, you \"conduct\" (or \"carry out\") a study, survey, or experiment—never \"make a study\".","explanationRomaji":"Band Tip: Key collocations: conduct research / a survey / an interview / an investigation. اردو: تحقیق یا سروے کرنا۔"},{"id":"sv-ci-2","section":"script-vocab","subtopic":"Collocations & Idioms","sourceTag":"IELTS Lexis · Collocation","question":"The new rapid transit line is expected to _____ traffic congestion along the central business corridor.","options":["alleviate","complicate","deteriorate","provoke"],"correctIndex":0,"explanation":"\"Alleviate congestion / poverty / symptoms\" means to make a severe problem less intense.","explanationRomaji":"Band Tip: \"Alleviate\" is a high-scoring synonym for \"reduce\" when describing problems or pain. اردو: تکلیف یا بھیڑ کم کرنا۔"},{"id":"sv-ci-3","section":"script-vocab","subtopic":"Collocations & Idioms","sourceTag":"IELTS Lexis · Collocation","question":"Universities must _____ a balance between theoretical instruction and practical workplace training.","options":["strike","hit","throw","push"],"correctIndex":0,"explanation":"\"Strike a balance between A and B\" is a fixed, high-band academic collocation.","explanationRomaji":"Band Tip: Memorize fixed pairs like \"strike a balance\", \"pose a threat\", and \"reach a consensus\". اردو: توازن قائم کرنا۔"},{"id":"sv-ci-4","section":"script-vocab","subtopic":"Collocations & Idioms","sourceTag":"IELTS Workplace · Collocation","question":"Rising energy prices could _____ a significant threat to small manufacturing firms this winter.","options":["pose","do","stand","earn"],"correctIndex":0,"explanation":"The standard English verb collocation with \"threat\" or \"challenge\" is \"pose a threat / challenge\".","explanationRomaji":"Band Tip: \"Pose a threat / risk / challenge\" is widely tested in IELTS Reading & Writing. اردو: خطرہ پیدا کرنا۔"},{"id":"sv-ci-5","section":"script-vocab","subtopic":"Collocations & Idioms","sourceTag":"IELTS Speaking & Reading · Idiom","question":"At first the software migration seemed daunting, yet after two training sessions the staff found it _____.","options":["manageable","irreversible","obsolete","negligent"],"correctIndex":0,"explanation":"\"Manageable\" contrasts naturally with \"daunting\" (intimidating), meaning easy enough to handle.","explanationRomaji":"Band Tip: Obsolete = outdated; Irreversible = cannot be undone; Negligent = careless. اردو: سنبھالنے کے قابل۔"},{"id":"sv-cm-1","section":"script-vocab","subtopic":"Contextual Meaning","sourceTag":"IELTS Context · CEFR B2–C1","question":"In the sentence \"Public enthusiasm for electric ferries has been lukewarm at best,\" what does \"lukewarm\" mean?","options":["Mildly unenthusiastic","Overwhelmingly passionate","Hostile and violent","Completely illegal"],"correctIndex":0,"explanation":"Figuratively, \"lukewarm\" means showing little enthusiasm or weak support.","explanationRomaji":"Band Tip: IELTS Reading often asks for the contextual meaning of figurative adjectives. اردو: ٹھنڈا / بے دلی والا ردعمل۔"},{"id":"sv-cm-2","section":"script-vocab","subtopic":"Contextual Meaning","sourceTag":"IELTS Context · CEFR B2","question":"What is the closest meaning of \"ubiquitous\" in \"Smartphones have become ubiquitous in modern classrooms\"?","options":["Present everywhere","Strictly prohibited","Extremely expensive","Technically outdated"],"correctIndex":0,"explanation":"\"Ubiquitous\" means seeming to be everywhere at once (omnipresent).","explanationRomaji":"Band Tip: Useful C1 word for IELTS Writing Task 2 technology essays. اردو: ہر جگہ موجود۔"},{"id":"sv-cm-3","section":"script-vocab","subtopic":"Contextual Meaning","sourceTag":"IELTS Context · CEFR B1–B2","question":"If a museum policy states that \"flash photography is strictly prohibited,\" visitors must _____.","options":["not use a camera flash","pay an extra photo fee","submit photos to reception","wait until closing time"],"correctIndex":0,"explanation":"\"Strictly prohibited\" means completely forbidden / not allowed.","explanationRomaji":"Band Tip: Synonyms in IELTS General Reading notices: prohibited = forbidden = not permitted. اردو: سختی سے منع۔"},{"id":"sv-cm-4","section":"script-vocab","subtopic":"Contextual Meaning","sourceTag":"IELTS Context · CEFR C1","question":"Which word best replaces \"tentative\" in \"The archaeologists offered a tentative date for the pottery fragment\"?","options":["provisional","permanent","unanimous","excessive"],"correctIndex":0,"explanation":"\"Tentative\" means not certain or fixed; \"provisional\" carries the exact same cautious academic meaning.","explanationRomaji":"Band Tip: Hedge words like tentative, provisional, and preliminary are frequent in Academic Reading. اردو: عارضی / غیر حتمی۔"},{"id":"sv-cm-5","section":"script-vocab","subtopic":"Contextual Meaning","sourceTag":"IELTS Context · CEFR B2","question":"In \"The company decided to subsidize commuter rail passes for junior staff,\" \"subsidize\" means to _____.","options":["pay part of the cost","cancel entirely","inspect for fraud","delay by one quarter"],"correctIndex":0,"explanation":"\"Subsidize\" means to support financially by paying a portion of the price.","explanationRomaji":"Band Tip: Noun form: \"subsidy\" (common in economics & government spending passages). اردو: مالی رعایت یا امداد دینا۔"},{"id":"sv-wu-1","section":"script-vocab","subtopic":"Word Usage & Register","sourceTag":"IELTS Register · Formal Writing","question":"Choose the most formal option for an IELTS academic report: \"Urban air quality _____ noticeably after the congestion charge took effect.\"","options":["improved","got way better","fixed itself up","turned cool"],"correctIndex":0,"explanation":"Academic IELTS writing requires precise single verbs (\"improved\") rather than conversational phrasal/slang expressions (\"got way better\").","explanationRomaji":"Band Tip: Avoid informal intensifiers like \"way\", \"lots of\", or \"pretty good\" in academic tasks. اردو: بہتر ہوا۔"},{"id":"sv-wu-2","section":"script-vocab","subtopic":"Word Usage & Register","sourceTag":"IELTS Precision · Easily Confused Words","question":"The new zoning regulations will _____ small shopkeepers along Harbor Street immediately.","options":["affect","effect","effort","afford"],"correctIndex":0,"explanation":"\"Affect\" (verb) means to influence or impact. \"Effect\" is normally a noun (\"have an effect on\").","explanationRomaji":"Band Tip: Affect = Action (Verb); Effect = End result (Noun). اردو: اثر انداز ہونا۔"},{"id":"sv-wu-3","section":"script-vocab","subtopic":"Word Usage & Register","sourceTag":"IELTS Precision · Prepositions","question":"All laboratory interns must comply _____ safety protocols whenever handling chemical solvents.","options":["with","to","for","at"],"correctIndex":0,"explanation":"The verb \"comply\" always takes the preposition \"with\" (comply with rules / regulations).","explanationRomaji":"Band Tip: Note the contrast: \"comply with\", \"adhere to\", \"conform to\". اردو: قواعد کی پابندی کرنا۔"},{"id":"sv-wu-4","section":"script-vocab","subtopic":"Word Usage & Register","sourceTag":"IELTS Precision · Nouns","question":"Although the keynote speaker gave useful _____, several attendees still requested a written checklist.","options":["advice","advices","an advice","many advice"],"correctIndex":0,"explanation":"\"Advice\" (like \"information\", \"equipment\", and \"research\") is uncountable in English and never takes plural \"-s\".","explanationRomaji":"Band Tip: Use \"a piece of advice\" or \"useful advice\", never \"advices\". اردو: مشورہ (واحد/غیر معدود اسم)۔"},{"id":"sv-wu-5","section":"script-vocab","subtopic":"Word Usage & Register","sourceTag":"IELTS Band 7.5 · Register","question":"Due to unforeseen supply-chain delays, the annual conference has been _____ until mid-October.","options":["postponed","postponed off","canceled forward","retired"],"correctIndex":0,"explanation":"\"Postpone\" (reschedule to a later date) requires no extra preposition (\"postpone until...\").","explanationRomaji":"Band Tip: \"Put off\" is informal; \"postpone\" or \"defer\" fits formal announcements. اردو: ملتوی کرنا۔"},{"id":"ce-gc-1","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · B1–B2 Linkers","question":"_____ the heavy snowfall overnight, commuter trains operated at full capacity by 7:00 a.m.","options":["Despite","Although","However","Even"],"correctIndex":0,"explanation":"\"Despite\" is a preposition followed by a noun phrase (\"the heavy snowfall\"). \"Although\" requires a full subject + verb clause.","explanationRomaji":"Rule: Despite + Noun / V-ing; Although + Subject + Verb. اردو: باوجود اس کے کہ۔"},{"id":"ce-gc-2","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Subject-Verb Agreement","question":"The number of postgraduate students enrolling in data science _____ increased steadily over five years.","options":["has","have","are","were"],"correctIndex":0,"explanation":"\"The number of + plural noun\" takes a singular verb (\"has\"), whereas \"A number of + plural noun\" takes a plural verb.","explanationRomaji":"Rule: \"The number of...\" = singular verb; \"A number of...\" = plural verb. اردو: تعداد میں اضافہ ہوا ہے۔"},{"id":"ce-gc-3","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Passive Voice","question":"Every application submitted before Friday _____ reviewed by the admissions panel next week.","options":["will be","will","is being to","has"],"correctIndex":0,"explanation":"Applications are acted upon (reviewed by the panel), so future passive (\"will be reviewed\") is required.","explanationRomaji":"Rule: Subject (receiver) + will be + past participle (V3). اردو: جائزہ لیا جائے گا۔"},{"id":"ce-gc-4","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Relative Clauses","question":"The research center, _____ opened its marine wing in 2021, now hosts scientists from twelve countries.","options":["which","that","who","where"],"correctIndex":0,"explanation":"Non-defining relative clauses (set off by commas) cannot use \"that\"; for things/places acting as subject, use \"which\".","explanationRomaji":"Rule: Never use \"that\" after a comma in non-defining relative clauses. اردو: غیر تعریفی جملے میں which۔"},{"id":"ce-gc-5","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Tenses","question":"By the time the ferry reached the northern pier, the passengers _____ their customs forms.","options":["had already completed","already complete","have already complete","will already completing"],"correctIndex":0,"explanation":"An action finished before a past reference point (\"reached\") uses the Past Perfect (\"had completed\").","explanationRomaji":"Rule: Past action before another past action = had + V3. اردو: پہلے ہی مکمل کر چکے تھے۔"},{"id":"ce-gc-6","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Prepositions","question":"Many commuters prefer cycling to work _____ spending an hour in motorway traffic.","options":["rather than","instead","except","unlike than"],"correctIndex":0,"explanation":"\"Prefer V-ing ... rather than V-ing\" (or \"prefer A to B\") cleanly contrasts two actions.","explanationRomaji":"Rule: Note \"instead\" needs \"of\" before a gerund (\"instead of spending\"). اردو: کے بجائے۔"},{"id":"ce-gc-7","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Articles & Quantifiers","question":"Very _____ empirical evidence exists to support the claim that multitasking boosts productivity.","options":["little","few","many","several"],"correctIndex":0,"explanation":"\"Evidence\" is uncountable, so it pairs with \"little\" (or \"much\"), never countable \"few / many / several\".","explanationRomaji":"Rule: Uncountable = little / much; Countable plural = few / many. اردو: بہت کم ثبوت۔"},{"id":"ce-gc-8","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Gerunds","question":"Hospital staff quickly grew used to _____ digital patient charts during morning rounds.","options":["updating","update","updated","be update"],"correctIndex":0,"explanation":"In \"be / get / grow used to\", \"to\" is a preposition, so it must be followed by a gerund (\"updating\") or noun.","explanationRomaji":"Rule: used to + V1 (past habit) vs. get/be used to + V-ing (accustomed to). اردو: عادی ہو گئے۔"},{"id":"ce-gc-9","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Conditionals","question":"If municipal buses ran more frequently at night, fewer residents _____ private cars into downtown.","options":["would drive","will drive","drove","had driven"],"correctIndex":0,"explanation":"Second Conditional (If + Past Simple, would + V1) expresses a hypothetical present/future scenario.","explanationRomaji":"Rule: Hypothetical present/future -> If + Past Simple, ... would + V1. اردو: اگر بسیں زیادہ چلتیں تو کم لوگ گاڑی چلاتے۔"},{"id":"ce-gc-10","section":"conversation-expression","subtopic":"Grammar & Cohesion","sourceTag":"IELTS Grammar · Cohesion","question":"Solar panels lower household electricity bills; _____, battery storage remains costly for many families.","options":["nevertheless","moreover","therefore","consequently"],"correctIndex":0,"explanation":"The second clause introduces a contrasting limitation, so a contrastive adverb (\"nevertheless\" / \"however\") is needed.","explanationRomaji":"Rule: Semicolon + conjunctive adverb + comma connects two contrasting independent clauses. اردو: تاہم / اس کے باوجود۔"},{"id":"ce-cx-1","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 8.0 · Inversion","question":"Not only _____ carbon emissions by 18%, but the upgraded rail network also shortened regional travel times.","options":["did it cut","it cut","cut it","it did cut"],"correctIndex":0,"explanation":"When a negative/restrictive adverbial like \"Not only\" opens a sentence, subject-auxiliary inversion is mandatory (\"did it cut\").","explanationRomaji":"C1 Inversion Rule: Not only + Aux (did/has/does) + Subject + Base Verb. اردو: نہ صرف اس نے اخراج کم کیا۔"},{"id":"ce-cx-2","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 8.0 · Inverted Conditional","question":"_____ the engineering team noticed the pressure drop earlier, the pipeline shutdown could have been prevented.","options":["Had","If","Were","Should"],"correctIndex":0,"explanation":"Inverted Third Conditional replaces \"If the team had noticed\" with \"Had the team noticed\".","explanationRomaji":"C1–C2 Rule: Had + Subject + V3 = If + Subject + had + V3. اردو: اگر ٹیم نے پہلے دباؤ میں کمی نوٹ کی ہوتی۔"},{"id":"ce-cx-3","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 7.5+ · Participle Clause","question":"_____ by decades of coastal erosion, the lighthouse was relocated three hundred meters inland.","options":["Threatened","Threatening","Having threaten","To threatening"],"correctIndex":0,"explanation":"Past participle clause (\"Threatened by...\") conveys passive meaning cleanly at the start of an academic sentence.","explanationRomaji":"Rule: Passive participle clause matches the subject (\"the lighthouse was threatened\"). اردو: کٹاؤ سے خطرے میں ہونے کی وجہ سے۔"},{"id":"ce-cx-4","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 7.5 · Proportional Comparison","question":"The earlier young learners encounter diverse reading materials, _____ their comprehension fluency develops.","options":["the faster","faster","more fast","fastest"],"correctIndex":0,"explanation":"Double comparative structure (\"The + comparative..., the + comparative...\") shows proportional cause and effect.","explanationRomaji":"Rule: Always include \"the\" before both comparative adjectives/adverbs. اردو: جتنا جلدی... اتنی ہی تیزی سے۔"},{"id":"ce-cx-5","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 8.0 · Subjunctive","question":"It is high time local councils _____ stricter insulation standards for newly built apartments.","options":["enforced","enforce","will enforce","are enforcing"],"correctIndex":0,"explanation":"The idiom \"It is (high) time + subject\" takes the past simple form (\"enforced\") to signal overdue action.","explanationRomaji":"Rule: It is high time + Subject + Past Simple (means action is needed now). اردو: اب وقت آ گیا ہے کہ کونسل نافذ کرے۔"},{"id":"ce-cx-6","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 8.5 · Cleft & Emphasis","question":"Seldom _____ such unanimous agreement among economists regarding long-term infrastructure investment.","options":["have we witnessed","we have witnessed","witnessed we","we witnessed"],"correctIndex":0,"explanation":"\"Seldom\", \"Rarely\", and \"Never\" at the start of a clause trigger inversion (\"have we witnessed\").","explanationRomaji":"C2 Rule: Negative frequency adverb at start -> Aux + Subject + Verb. اردو: شاذ و نادر ہی ہم نے ایسا اتفاق دیکھا ہے۔"},{"id":"ce-cx-7","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 7.5 · Modal Deduction","question":"The archive doors were locked from inside, so the curator _____ already gone home before dusk.","options":["must have","should","can","ought"],"correctIndex":0,"explanation":"\"Must have + V3\" expresses strong logical certainty about a past event.","explanationRomaji":"Rule: Past certainty = must have + past participle. اردو: یقیناً گھر جا چکے ہوں گے۔"},{"id":"ce-cx-8","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 8.0 · Formal Purpose","question":"The university expanded evening library hours with a view to _____ working postgraduate students.","options":["accommodating","accommodate","accommodated","accommodates"],"correctIndex":0,"explanation":"In \"with a view to\", \"to\" is a preposition requiring a gerund (\"accommodating\").","explanationRomaji":"Rule: with a view to + V-ing = in order to + V1. اردو: سہولت فراہم کرنے کے مقصد سے۔"},{"id":"ce-cx-9","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 8.5 · Formal Conditional","question":"_____ the proposed wetland sanctuary to receive full funding, migratory bird populations could double within a decade.","options":["Were","Had","Did","Would"],"correctIndex":0,"explanation":"\"Were [noun] to + infinitive\" is formal Second Conditional inversion for hypothetical future outcomes.","explanationRomaji":"C2 Rule: Were + Subject + to + V1 = If + Subject + were to + V1. اردو: اگر مجوزہ پناہ گاہ کو مکمل فنڈ مل جائے۔"},{"id":"ce-cx-10","section":"conversation-expression","subtopic":"Complex Structures (B1–C3)","sourceTag":"IELTS Band 7.0 · Parallelism","question":"Effective urban design requires reliable public transit, accessible green parks, and _____ pedestrian walkways.","options":["well-lit","lighting well","to light well","well lights"],"correctIndex":0,"explanation":"Parallelism requires matching adjective + noun phrases (\"reliable transit, accessible parks, and well-lit walkways\").","explanationRomaji":"Rule: Keep grammatical forms consistent across items in a list. اردو: متوازی ساخت۔"},{"id":"li-cd-1","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 1 Form & Schedule","audioLines":[{"speaker":"Receptionist","text":"Good morning, Westbridge Sports Centre. How can I help you?"},{"speaker":"Student","text":"Hi, I would like to sign up for the evening swimming class on Tuesday."},{"speaker":"Receptionist","text":"Let me check. The Tuesday class is full, I am afraid, so we opened an extra Thursday session at 7:15 p.m."},{"speaker":"Student","text":"Thursday at 7:15 works well for me. Do I pay the twenty-five pound fee online?"},{"speaker":"Receptionist","text":"Actually, students pay a discounted rate of eighteen pounds at the front desk."}],"question":"When will the student attend the swimming class, and how much will they pay?","options":["Thursday at 7:15 p.m. for 18 pounds","Tuesday at 7:15 p.m. for 25 pounds","Thursday at 7:15 p.m. for 25 pounds","Tuesday at 6:15 p.m. for 18 pounds"],"correctIndex":0,"explanation":"Tuesday was full, so she booked Thursday at 7:15 p.m., and the receptionist corrected the 25-pound fee to the 18-pound student rate.","explanationRomaji":"Distractor Alert: IELTS Part 1 speakers frequently correct days and prices mid-conversation."},{"id":"li-cd-2","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 1 Accommodation","audioLines":[{"speaker":"Agent","text":"This two-bedroom flat on Elm Avenue includes water bills, though electricity is billed separately."},{"speaker":"Tenant","text":"Is there bicycle storage or car parking?"},{"speaker":"Agent","text":"Every unit gets a locked bike locker in the basement, while car spaces cost an extra forty dollars monthly."}],"question":"What is included in the base rent of the Elm Avenue flat?","options":["Water bills and a bicycle locker","Electricity and car parking","All utilities and basement parking","Electricity and internet only"],"correctIndex":0,"explanation":"Water and a locked bike locker are included; electricity and car spaces cost extra.","explanationRomaji":"Tip: Separate what is included from what carries an additional charge."},{"id":"li-cd-3","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 2 Tour Briefing","audioLines":[{"speaker":"Guide","text":"Welcome to Northwood Botanical Reserve. Please note the glasshouse walkway is closed for repairs until noon."},{"speaker":"Guide","text":"So we will begin at the lakeside herb garden instead, then visit the glasshouse after lunch."}],"question":"Where will visitors go first during the morning tour?","options":["The lakeside herb garden","The glasshouse walkway","The souvenir cafe","The orchid conservatory"],"correctIndex":0,"explanation":"Because the glasshouse is under repair until noon, the tour starts at the lakeside herb garden.","explanationRomaji":"Tip: Listen for sequence markers like \"instead\" and \"begin at\"."},{"id":"li-cd-4","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 1 Library","audioLines":[{"speaker":"Librarian","text":"Did you bring your student card to activate borrowing privileges?"},{"speaker":"Visitor","text":"I left my physical card in my dorm, but I have my passport and university acceptance email."},{"speaker":"Librarian","text":"Your passport plus the confirmation email is completely fine. Just bring your student card next week."}],"question":"How does the visitor verify their identity today?","options":["With a passport and acceptance email","With a student ID card","With a driver license only","They have to come back tomorrow"],"correctIndex":0,"explanation":"The librarian accepts the passport plus confirmation email for today.","explanationRomaji":"Tip: Do not assume a missing item means rejection—listen to the clerk’s final decision."},{"id":"li-cd-5","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 3 Tutorial","audioLines":[{"speaker":"Maya","text":"Professor Khan, should Liam and I include interviews with local shop owners in our urban economics project?"},{"speaker":"Tutor","text":"Your survey data is already strong. Focus on comparing the three census tables rather than adding new interviews."}],"question":"What does the tutor advise Maya and Liam to do?","options":["Compare existing census tables instead of conducting interviews","Interview at least ten more shop owners","Restart their survey from scratch","Remove all statistical tables"],"correctIndex":0,"explanation":"The tutor recommends comparing the three census tables rather than adding new interviews.","explanationRomaji":"Tip: In IELTS Part 3 tutorials, identify agreement and clear advice (\"Focus on... rather than...\")."},{"id":"li-cd-6","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 1 Travel","audioLines":[{"speaker":"Clerk","text":"The 9:20 express to Edinburgh departs from Platform 4 today."},{"speaker":"Clerk","text":"Wait—an engineering alert just appeared on my screen. It has been moved to Platform 7."}],"question":"From which platform will the 9:20 express train leave?","options":["Platform 7","Platform 4","Platform 2","Platform 9"],"correctIndex":0,"explanation":"The clerk initially says Platform 4, then corrects it to Platform 7 after checking the alert.","explanationRomaji":"Distractor Alert: Always wait past words like \"Wait—\" or \"Actually—\"."},{"id":"li-cd-7","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 2 Orientation","audioLines":[{"speaker":"Coordinator","text":"Workshop packets are available in Room 204. Please do not take laptops into the chemistry lab."},{"speaker":"Coordinator","text":"Lockers are right outside the corridor free of charge."}],"question":"What instruction are students given before entering the chemistry lab?","options":["Leave laptops in the free corridor lockers","Bring laptops to download workshop packets","Pay a locker deposit in Room 204","Submit safety forms at noon"],"correctIndex":0,"explanation":"Laptops are banned inside the lab; free lockers are outside in the corridor.","explanationRomaji":"Tip: Connect negative rules (\"do not take\") with the provided solution (\"free lockers\")."},{"id":"li-cd-8","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 3 Group Work","audioLines":[{"speaker":"Noah","text":"I thought the lab report deadline was Wednesday morning."},{"speaker":"Sara","text":"Dr. Patel pushed it back to Friday at 5:00 p.m. because the software server was down yesterday."}],"question":"When is the lab report now due?","options":["Friday at 5:00 p.m.","Wednesday morning","Thursday afternoon","Tuesday evening"],"correctIndex":0,"explanation":"\"Pushed it back to Friday at 5:00 p.m.\" means the deadline was extended to Friday evening.","explanationRomaji":"Tip: \"Push back\" = postpone / delay to a later date."},{"id":"li-cd-9","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 1 Clinic","audioLines":[{"speaker":"Nurse","text":"Take one tablet every morning after breakfast, and avoid driving for twenty-four hours if you feel drowsy."},{"speaker":"Patient","text":"Got it. Should I return next Monday?"},{"speaker":"Nurse","text":"Come back in ten days unless symptoms worsen sooner."}],"question":"When should the patient take the medication?","options":["Once a day after breakfast","Twice daily before meals","Every night before driving","Only if symptoms worsen"],"correctIndex":0,"explanation":"The nurse instructs: \"Take one tablet every morning after breakfast.\"","explanationRomaji":"Tip: Watch time-of-day phrases (morning / after breakfast)."},{"id":"li-cd-10","section":"listening","subtopic":"Campus & Everyday Dialogues","sourceTag":"IELTS Listening · Part 2 Radio Notice","audioLines":[{"speaker":"Announcer","text":"The Riverside Night Market opens this Saturday at 4:00 p.m. Entry is free before 6:00 p.m., and five dollars afterward."}],"question":"How can visitors enter the night market without paying an admission fee?","options":["Arrive before 6:00 p.m.","Show a university student card","Book tickets online on Friday","Enter through the west gate after 6:00 p.m."],"correctIndex":0,"explanation":"Admission is free before 6:00 p.m. and costs $5 after that time.","explanationRomaji":"Tip: Note cutoff times closely in public announcements."},{"id":"li-al-1","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 4 Lecture","audioLines":[{"speaker":"Lecturer","text":"Early wind turbines were often criticized for low energy yield and noise. However, modern aerodynamic blades capture steady offshore winds far more efficiently."}],"question":"According to the lecturer, what changed in modern wind turbines?","options":["Aerodynamic blades capture offshore wind more efficiently","Offshore turbines were banned due to noise","Early models produced more power than modern ones","Wind power no longer requires offshore placement"],"correctIndex":0,"explanation":"The lecturer contrasts criticized early turbines with modern aerodynamic blades that capture offshore wind efficiently.","explanationRomaji":"Tip: \"However\" signals the speaker’s main academic point in Part 4 lectures."},{"id":"li-al-2","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 4 Marine Biology","audioLines":[{"speaker":"Lecturer","text":"Unlike shallow-water corals that rely on sunlight, deep-sea cold-water corals feed directly by filtering drifting plankton from ocean currents."}],"question":"How do cold-water corals obtain nutrients in deep oceans?","options":["By filtering drifting plankton from currents","By absorbing sunlight near the surface","By migrating to warmer reefs in winter","Through symbiotic algae in bright water"],"correctIndex":0,"explanation":"Deep-sea cold-water corals feed by filtering drifting plankton from currents.","explanationRomaji":"Tip: Listen carefully to contrast markers like \"Unlike...\"."},{"id":"li-al-3","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 4 Urban Planning","audioLines":[{"speaker":"Speaker","text":"While planting street trees lowers summer pavement temperatures, cities see the strongest cooling effect when tree canopies are paired with reflective roof coatings."}],"question":"What produces the strongest urban cooling effect according to the speaker?","options":["Combining tree canopies with reflective roof coatings","Replacing all parks with white concrete","Planting trees only along highways","Installing underground cooling pipes alone"],"correctIndex":0,"explanation":"The strongest effect occurs when tree canopies are paired with reflective roof coatings.","explanationRomaji":"Tip: Superlatives like \"strongest\" or \"most effective\" frequently answer Part 4 MCQs."},{"id":"li-al-4","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 4 Psychology","audioLines":[{"speaker":"Professor","text":"Students often assume rereading highlighted notes is effective. In reality, spaced self-testing strengthens long-term memory recall significantly better."}],"question":"What does the professor identify as superior for long-term memory?","options":["Spaced self-testing","Highlighting every textbook line","Studying only the night before exams","Passive rereading of notes"],"correctIndex":0,"explanation":"Spaced self-testing outperforms passive rereading of highlighted notes.","explanationRomaji":"Tip: IELTS speakers contrast common assumptions (\"often assume\") with research findings (\"In reality\")."},{"id":"li-al-5","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 4 Archaeology","audioLines":[{"speaker":"Lecturer","text":"Recent lidar scans beneath dense rainforest canopy revealed interconnected stone causeways, overturning the view that the settlement was isolated."}],"question":"What did the lidar scans demonstrate about the ancient settlement?","options":["It was connected to other areas by stone causeways","It had no permanent stone roads","It was completely submerged underwater","It was built after modern highways"],"correctIndex":0,"explanation":"Lidar uncovered interconnected stone causeways, disproving the idea that it was isolated.","explanationRomaji":"Tip: Watch for verbs like \"overturning\" or \"challenging\" older theories."},{"id":"li-al-6","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 3 Seminar","audioLines":[{"speaker":"Daniel","text":"Should we analyze all twelve European rail networks in our paper?"},{"speaker":"Elena","text":"That is far too broad for three thousand words. Let us compare just two high-speed corridors in detail."}],"question":"Why do Daniel and Elena narrow their essay topic?","options":["Covering twelve networks is too broad for the word limit","Rail data is completely unavailable","Their professor forbids European case studies","They only have one day to submit"],"correctIndex":0,"explanation":"Elena explains twelve networks is too broad for a 3,000-word limit.","explanationRomaji":"Tip: Listen for cause phrases explaining academic decisions."},{"id":"li-al-7","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 4 Agriculture","audioLines":[{"speaker":"Lecturer","text":"Drip irrigation delivers water directly to crop roots, cutting evaporation loss by nearly forty percent compared with overhead sprinklers."}],"question":"What is the main advantage of drip irrigation mentioned?","options":["It reduces evaporation loss substantially","It eliminates the need for soil nutrients","It costs less to install than rainwater barrels","It increases overhead water spray"],"correctIndex":0,"explanation":"Direct root delivery cuts evaporation loss by nearly 40%.","explanationRomaji":"Tip: Paraphrase cue: \"cutting evaporation loss by nearly 40%\" = \"reduces evaporation loss substantially\"."},{"id":"li-al-8","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 2 Museum Talk","audioLines":[{"speaker":"Curator","text":"Though the maritime gallery looks fragile, every compass and sextant on display is a working replica; visitors are welcome to handle them gently."}],"question":"What are visitors allowed to do in the maritime gallery?","options":["Gently handle the working replicas","Borrow antique instruments overnight","Disassemble original 18th-century compasses","Take flash photos inside display cases"],"correctIndex":0,"explanation":"The curator explicitly invites visitors to handle the working replicas gently.","explanationRomaji":"Tip: Distinguish original artifacts from \"working replicas\"."},{"id":"li-al-9","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 4 Architecture","audioLines":[{"speaker":"Speaker","text":"Cross-laminated timber matches reinforced concrete in structural stiffness while weighing roughly one-fifth as much, simplifying foundation work."}],"question":"Why does cross-laminated timber simplify foundation work?","options":["It weighs roughly one-fifth as much as concrete","It never absorbs moisture","It requires no cranes during assembly","It expands continuously in winter"],"correctIndex":0,"explanation":"Lower weight (about one-fifth of concrete) reduces foundation requirements.","explanationRomaji":"Tip: Notice quantitative ratios (\"one-fifth\") linked to outcomes."},{"id":"li-al-10","section":"listening","subtopic":"Academic Lectures & Briefings","sourceTag":"IELTS Listening · Part 4 Economics","audioLines":[{"speaker":"Lecturer","text":"When remote work expanded, suburban cafés and neighborhood coworking hubs flourished, even as downtown lunchtime foot traffic declined."}],"question":"What happened to suburban neighborhood businesses when remote work grew?","options":["They experienced strong growth","They closed due to falling foot traffic","They relocated to city centers","They reduced daytime hours"],"correctIndex":0,"explanation":"Suburban cafés and coworking hubs flourished while downtown lunchtime foot traffic declined.","explanationRomaji":"Tip: \"Flourished\" paraphrases to \"experienced strong growth\"."},{"id":"rd-id-1","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS General Reading · Notice","passage":"COMMUNITY POOL MAINTENANCE NOTICE\nThe indoor lap pool will close for filter replacement from Monday 12 May until Wednesday 14 May. Outdoor lanes remain open daily from 6:30 a.m. to 8:00 p.m. Monthly pass holders may extend their validity by three days at the reception desk.","question":"What can monthly pass holders do during the indoor pool closure?","options":["Request a three-day extension at reception","Enter the indoor pool after 6:30 a.m.","Receive a full annual cash refund","Use the facility free for one month"],"correctIndex":0,"explanation":"The notice states monthly pass holders may extend their pass validity by three days at reception.","explanationRomaji":"Scanning Tip: Match \"monthly pass holders\" directly to the final sentence."},{"id":"rd-id-2","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS General Reading · Workplace Policy","passage":"IT HELP DESK HOURS\nIn-person support in Room 108 runs Tuesday to Friday, 9:00 a.m.–4:30 p.m. Urgent password resets on Mondays or weekends are handled exclusively via the 24-hour portal ticket system; telephone voicemails are not monitored on weekends.","question":"How should staff request an urgent password reset on a Sunday?","options":["Submit a ticket via the 24-hour online portal","Visit Room 108 before 4:30 p.m.","Leave a telephone voicemail message","Wait until Monday in-person hours"],"correctIndex":0,"explanation":"Weekends are handled exclusively via the 24-hour portal ticket system; voicemails are unmonitored and Room 108 opens Tuesday–Friday.","explanationRomaji":"Trap Alert: Notice Mondays are NOT included in Room 108 in-person hours."},{"id":"rd-id-3","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS Reading · Recycling Guide","passage":"APARTMENT RECYCLING SCHEDULE\nPaper and cardboard are collected every Wednesday morning before 8:00 a.m. Glass bottles must be rinsed and placed in the blue bin without metal lids. Plastic food trays containing grease belong in general waste, not the yellow recycling bin.","question":"Where should residents place a greasy plastic takeaway container?","options":["In general waste","In the yellow recycling bin","In the blue glass bin","With cardboard on Wednesday"],"correctIndex":0,"explanation":"The schedule explicitly states greasy plastic food trays belong in general waste.","explanationRomaji":"Scanning Tip: Watch negative qualifiers (\"not the yellow recycling bin\")."},{"id":"rd-id-4","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS Reading · Event Flyer","passage":"AUTUMN BOOK FAIR\nEarly-bird entry (9:00–10:30 a.m.) costs $8 online or $10 at the door. Admission after 11:00 a.m. is free for all visitors, though free tote bags are limited to the first 200 paying guests.","question":"Who is eligible to receive a complimentary tote bag?","options":["The first 200 guests who purchase an early-bird ticket","Anyone entering after 11:00 a.m.","All visitors who register online","Only bookstore volunteers"],"correctIndex":0,"explanation":"Tote bags are limited to the first 200 \"paying guests\", and admission after 11:00 a.m. is free.","explanationRomaji":"Reading Trap: Combine two clauses (\"free after 11\" + \"first 200 paying guests\")."},{"id":"rd-id-5","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS Reading · Lab Rules","passage":"LANGUAGE LAB BOOKING RULES\nHeadsets may be borrowed for two-hour slots using a student ID. Food is prohibited inside the booths, though sealed water bottles are permitted. Unclaimed reservations are released after ten minutes.","question":"When is a student allowed to bring a drink into a language booth?","options":["Only if it is water in a sealed bottle","Whenever they reserve a two-hour slot","Only before 10:00 a.m.","Drinks are completely banned without exception"],"correctIndex":0,"explanation":"\"Sealed water bottles are permitted\" is an explicit exception to the food ban.","explanationRomaji":"Tip: Words like \"though\", \"except\", and \"however\" carry decisive exceptions."},{"id":"rd-id-6","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS Reading · TFNG Logic","passage":"A 2023 survey of 1,400 office employees found that adjustable standing desks reduced afternoon neck stiffness when paired with five-minute hourly stretch breaks. The survey did not measure changes in total daily calorie expenditure.","question":"Statement: \"The 2023 survey proved that standing desks substantially increase daily calorie burn.\" Is this True, False, or Not Given?","options":["NOT GIVEN","TRUE","FALSE","BOTH TRUE AND FALSE"],"correctIndex":0,"explanation":"The passage states the survey did not measure calorie expenditure, so the claim cannot be confirmed or disproved from the data—it is NOT GIVEN.","explanationRomaji":"IELTS TFNG Key: Unmeasured / unmentioned outcomes = NOT GIVEN."},{"id":"rd-id-7","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS Reading · TFNG Logic","passage":"Before 1995, the regional museum charged a flat admission fee for every gallery. Since 1996, entry to the permanent collection has been free year-round, while temporary international exhibitions require a separate ticket.","question":"Statement: \"Visitors currently pay a flat fee to view the permanent collection.\" Is this True, False, or Not Given?","options":["FALSE","TRUE","NOT GIVEN","PARTIALLY TRUE"],"correctIndex":0,"explanation":"The passage explicitly says entry to the permanent collection has been FREE since 1996, directly contradicting the statement -> FALSE.","explanationRomaji":"IELTS TFNG Key: Direct contradiction with text = FALSE."},{"id":"rd-id-8","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS Reading · Schedule","passage":"AIRPORT SHUTTLE TIMETABLE\nBuses depart Terminal 2 every 20 minutes from 05:00 to 23:00. Between 23:20 and 04:20, a reduced night shuttle runs hourly on the twentieth minute past the hour and stops only at Central Station.","question":"At what time does the midnight-period night shuttle depart Terminal 2?","options":["At 20 minutes past every hour","Every 20 minutes continuously","Only at 04:20 a.m.","On the hour all night"],"correctIndex":0,"explanation":"After 23:20, the night shuttle runs \"hourly on the twentieth minute past the hour\" (e.g., 00:20, 01:20).","explanationRomaji":"Tip: Distinguish \"every 20 minutes\" (daytime) from \"hourly on the 20th minute\" (night)."},{"id":"rd-id-9","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS Reading · Email Memo","passage":"Subject: Quarterly Audit Prep\nDear Team, please upload Q2 expense receipts to the shared finance folder by Thursday noon. Travel mileage logs can wait until next Tuesday, as Payroll is updating the mileage rate calculator.","question":"Why are travel mileage logs postponed until next Tuesday?","options":["Payroll is updating the mileage rate calculator","Receipts were already lost in Q1","Thursday is a national holiday","Finance closed the shared folder"],"correctIndex":0,"explanation":"The memo explicitly states \"as Payroll is updating the mileage rate calculator.\"","explanationRomaji":"Tip: \"As\", \"since\", and \"because\" pinpoint reasons in workplace memos."},{"id":"rd-id-10","section":"reading","subtopic":"Information & Detail Scanning","sourceTag":"IELTS Reading · Course Guide","passage":"ACADEMIC WRITING CLINIC\nOne-on-one consultations last 25 minutes. Students may book up to two appointments per semester and must upload a draft paragraph at least 24 hours in advance so tutors can prepare feedback.","question":"What is required 24 hours before a writing clinic appointment?","options":["Uploading a draft paragraph","Paying a semester registration fee","Completing three full essays","Attending a group lecture"],"correctIndex":0,"explanation":"Students must upload a draft paragraph at least 24 hours in advance.","explanationRomaji":"Tip: Check mandatory preconditions tied to deadlines."},{"id":"rd-ap-1","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Ecology","passage":"Cities around the globe are converting neglected concrete drainage channels into \"sponge corridors\"—planted wetland strips capable of absorbing sudden storm surges. Beyond preventing basement flooding, these corridors filter road pollutants naturally before runoff reaches rivers, lowering municipal water-treatment expenses.","question":"Which TWO benefits of \"sponge corridors\" are supported by the passage?","options":["Flood reduction and natural water filtration","Increased property taxes and deeper shipping lanes","Faster highway speeds and lower air-conditioning demand","Eliminating all underground pipes"],"correctIndex":0,"explanation":"The text states they absorb sudden storm surges (preventing flooding) and filter road pollutants naturally before runoff reaches rivers.","explanationRomaji":"Academic Tip: Identify paired benefits linked by \"Beyond preventing X, these corridors Y\"."},{"id":"rd-ap-2","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Cognitive Science","passage":"Neuroscientists studying bilingualism once suspected that managing two vocabularies slowed speech production in children. Newer neuroimaging studies reveal the opposite: constant mental switching strengthens executive control networks, aiding attention management even on non-linguistic tasks.","question":"What does the writer emphasize about modern neuroimaging findings on bilingualism?","options":["Switching between languages enhances general attention control","Bilingual children suffer permanent speech delays","Vocabulary size has no effect on brain networks","Monolingual speakers switch tasks faster"],"correctIndex":0,"explanation":"New studies show managing two languages strengthens executive control networks, helping attention even outside language tasks.","explanationRomaji":"Paraphrase: \"non-linguistic attention management\" = \"general attention control\"."},{"id":"rd-ap-3","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · History of Time","passage":"Before railway networks expanded in the nineteenth century, every town set its clocks by local solar noon, meaning Bristol trailed London by roughly ten minutes. Only when express timetables made missed connections hazardous did Britain adopt standardized railway time.","question":"What prompted the standardization of clock time across Britain?","options":["Safety and scheduling demands of railway timetables","Complaints from ocean ship navigators","A drop in solar radiation during winter","Laws passed before mechanical clocks existed"],"correctIndex":0,"explanation":"Standardized time was adopted when express railway timetables made missed connections hazardous.","explanationRomaji":"Inference Tip: \"Only when X did Y\" signals the decisive historical trigger."},{"id":"rd-ap-4","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Materials Science","passage":"Self-healing concrete embeds dormant bacterial spores alongside tiny calcium lactate capsules inside the mix. When hairline cracks admit moisture, the spores awaken, consume the nutrients, and secrete limestone that seals fractures before steel reinforcements corrode.","question":"What triggers the bacteria inside self-healing concrete to seal a crack?","options":["Moisture entering through hairline fractures","High temperatures above 200 degrees","External electrical currents","Manual injection by bridge inspectors"],"correctIndex":0,"explanation":"The spores awaken when hairline cracks admit moisture.","explanationRomaji":"Process Question: Trace exact cause-and-effect steps in scientific descriptions."},{"id":"rd-ap-5","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Economics","passage":"Micro-grid solar systems allow remote island villages to generate and trade clean power locally without waiting years for expensive undersea cables. Yet economists caution that without trained local technicians to service inverters, donor-funded installations frequently stall within three years.","question":"What limitation on rural solar micro-grids do economists highlight?","options":["Lack of locally trained maintenance technicians","Insufficient sunlight on remote islands","Undersea cables destroying solar panels","Excessive electricity surpluses"],"correctIndex":0,"explanation":"Economists warn installations stall without trained local technicians to service inverters.","explanationRomaji":"Tip: \"Yet ... caution that\" marks the author’s qualification or counterargument."},{"id":"rd-ap-6","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Linguistics","passage":"Dictionaries do not invent standards of English; rather, lexicographers track millions of real-world texts to record how meanings evolve. Once a slang or technical term sustains widespread usage across newspapers and books for several years, editors enter it as standard vocabulary.","question":"How does the author describe the role of lexicographers?","options":["Observers who document how real usage evolves","Authorities who ban slang from newspapers","Inventors of new technical terminology","Teachers who grade school essays"],"correctIndex":0,"explanation":"Lexicographers track real-world texts and record terms once they gain sustained usage.","explanationRomaji":"Writer’s View: Contrast what dictionaries do NOT do (\"invent\") with what they DO (\"track... to record\")."},{"id":"rd-ap-7","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Marine Policy","passage":"When coastal towns created small no-fishing marine reserves, local boat captains initially feared declining catches. Within five years, however, adult fish bred abundantly inside protected zones and spilled outward into surrounding waters, stabilizing commercial harvests.","question":"What happened after marine reserves matured over five years?","options":["Fish populations spilled outside reserves and stabilized catches","Commercial fishing boats went bankrupt permanently","All coastal towns eliminated fishing limits","Fish stopped breeding inside protected zones"],"correctIndex":0,"explanation":"Abundant breeding inside reserves caused fish to spill outward, stabilizing commercial harvests.","explanationRomaji":"Tip: Notice the turnaround signalled by \"initially feared... however\"."},{"id":"rd-ap-8","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Agriculture","passage":"Vertical indoor farms grow leafy greens using ninety percent less water than open-field agriculture and can operate beside city grocery hubs. Nevertheless, their reliance on continuous artificial lighting currently makes staple calorie crops like wheat economically unviable indoors.","question":"Why are staple grain crops like wheat not grown economically in vertical farms?","options":["Continuous artificial lighting costs are too high","Leafy greens consume all indoor water","Wheat cannot grow without seasonal rain","City grocery hubs refuse indoor grain"],"correctIndex":0,"explanation":"Reliance on continuous artificial lighting makes energy-dense staple crops economically unviable.","explanationRomaji":"Tip: Connect \"Nevertheless\" to the economic bottleneck described."},{"id":"rd-ap-9","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Education","passage":"Automated essay-scoring software evaluates grammar accuracy and word length consistently across thousands of scripts. Still, educators note that algorithms reward surface complexity over original reasoning, rewarding memorized phrases even when an argument lacks coherence.","question":"What flaw in automated essay scoring do educators identify?","options":["It favors memorized phrases over coherent reasoning","It grades grammar inconsistently","It takes longer than human marking","It penalizes all long words"],"correctIndex":0,"explanation":"Algorithms reward surface complexity and memorized phrases even when reasoning lacks coherence.","explanationRomaji":"Inference Tip: \"Still, educators note\" introduces the critical limitation."},{"id":"rd-ap-10","section":"reading","subtopic":"Academic Passages & Inference","sourceTag":"IELTS Academic Reading · Meteorology","passage":"Urban heat islands arise because dark asphalt and dense brickwork absorb solar radiation during afternoon hours and release it slowly overnight. Consequently, minimum nighttime temperatures in city centers often exceed those in nearby rural valleys by three to five degrees Celsius.","question":"What is the primary cause of warmer nighttime temperatures in city centers?","options":["Dark surfaces absorb daytime heat and release it slowly at night","Rural valleys block afternoon winds completely","Streetlights radiate five degrees of extra heat","Brickwork reflects all solar energy immediately"],"correctIndex":0,"explanation":"Asphalt and brickwork absorb solar radiation by day and release it slowly overnight.","explanationRomaji":"Cause & Effect: \"Arise because...\" -> cause; \"Consequently...\" -> nighttime effect."}]}</script>
+<script>
+(function() {
+  const DATA = JSON.parse(document.getElementById('jft-data').textContent);
+  const STORAGE_KEY = 'ielts_mock_offline_v1';
+  const THEME_KEY = 'ielts_mock_theme_v1';
+  const LETTERS = ['A', 'B', 'C', 'D'];
+
+  const SECTION_SVGS = {
+    'script-vocab': '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M9 7h6"/><path d="M12 7v7"/></svg>',
+    'conversation-expression': '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+    'listening': '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>',
+    'reading': '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>',
+    'mistakes': '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>'
+  };
+
+  function applyTheme(mode) {
+    document.body.classList.toggle('light', mode === 'light');
+    const isLight = mode === 'light';
+    const sunSvg = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+    const moonSvg = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
+    const btn = document.getElementById('theme-toggle-btn');
+    if (btn) {
+      btn.innerHTML = isLight ? moonSvg : sunSvg;
+      btn.title = isLight ? 'Switch to Dark Mode' : 'Switch to Light Mode';
+    }
+    try { localStorage.setItem(THEME_KEY, mode); } catch (e) {}
+  }
+
+  let currentTheme = 'dark';
+  try {
+    if (localStorage.getItem(THEME_KEY) === 'light') currentTheme = 'light';
+  } catch (e) {}
+  applyTheme(currentTheme);
+
+  window.toggleTheme = function() {
+    currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+    applyTheme(currentTheme);
+    render();
+  };
+
+  window.openSidebar = function() {
+    const sb = document.getElementById('sidebar-drawer');
+    const bd = document.getElementById('sidebar-backdrop');
+    if (sb) sb.classList.add('open');
+    if (bd) bd.classList.add('open');
+    syncSidebarBadges();
+  };
+
+  window.closeSidebar = function() {
+    const sb = document.getElementById('sidebar-drawer');
+    const bd = document.getElementById('sidebar-backdrop');
+    if (sb) sb.classList.remove('open');
+    if (bd) bd.classList.remove('open');
+  };
+
+  // --- English Web Speech Audio Engine ---
+  let speechPlayingId = null;
+  let speechRate = 0.96;
+  let speechTimer = null;
+  let scriptVisibleIds = {};
+
+  function stopAudio() {
+    if (speechTimer) {
+      clearTimeout(speechTimer);
+      speechTimer = null;
+    }
+    speechPlayingId = null;
+    try {
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
+    } catch (e) {}
+  }
+
+  function findQuestionById(qid) {
+    return DATA.mcqs.find(q => q.id === qid) || null;
+  }
+
+  window.toggleAudioRate = function() {
+    speechRate = speechRate < 0.9 ? 0.96 : 0.80;
+    render();
+  };
+
+  window.toggleTranscript = function(qid) {
+    scriptVisibleIds[qid] = !scriptVisibleIds[qid];
+    render();
+  };
+
+  window.playQuestionAudio = function(qid) {
+    const q = findQuestionById(qid);
+    if (!q || !q.audioLines || !q.audioLines.length) return;
+
+    if (speechPlayingId === qid) {
+      stopAudio();
+      render();
+      return;
+    }
+
+    const isStrictCbt = activeSession && activeSession.cbtStrict && !activeSession.isDone;
+    if (isStrictCbt) {
+      const used = (activeSession.audioPlays && activeSession.audioPlays[qid]) || 0;
+      if (used >= 2) return;
+      if (!activeSession.audioPlays) activeSession.audioPlays = {};
+      activeSession.audioPlays[qid] = used + 1;
+    }
+
+    stopAudio();
+    if (!window.speechSynthesis) {
+      scriptVisibleIds[qid] = true;
+      render();
+      return;
+    }
+
+    speechPlayingId = qid;
+    render();
+
+    const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+    const enVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+    let lineIdx = 0;
+
+    function speakNext() {
+      if (speechPlayingId !== qid) return;
+      if (lineIdx >= q.audioLines.length) {
+        speechPlayingId = null;
+        render();
+        return;
+      }
+      const line = q.audioLines[lineIdx];
+      const utt = new SpeechSynthesisUtterance(line.text);
+      utt.lang = 'en-US';
+      utt.rate = speechRate;
+      if (enVoices.length > 0) {
+        const picked = enVoices[lineIdx % enVoices.length];
+        if (picked) utt.voice = picked;
+      }
+      utt.onend = function() {
+        if (speechPlayingId !== qid) return;
+        lineIdx++;
+        speechTimer = setTimeout(speakNext, 380);
+      };
+      utt.onerror = function() {
+        speechPlayingId = null;
+        render();
+      };
+      setTimeout(() => {
+        try {
+          if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+          window.speechSynthesis.speak(utt);
+        } catch (e) {
+          speechPlayingId = null;
+          render();
+        }
+      }, 45);
+    }
+
+    speakNext();
+  };
+
+  function triggerBlobDownload(blob, filename) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => {
+      if (a.parentNode) document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }, 2000);
+  }
+
+  let prefetchedFullHtml = null;
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    try {
+      fetch('/download?v=' + Date.now(), { cache: 'no-store' })
+        .then(r => (r.ok ? r.text() : ''))
+        .then(txt => {
+          if (txt && txt.includes('jft-data') && txt.includes('ieltsPatternNotesFull')) {
+            prefetchedFullHtml = txt;
+          }
+        })
+        .catch(() => {});
+    } catch (e) {}
+  }
+
+  function buildCleanOfflineHtmlSync() {
+    const clone = document.documentElement.cloneNode(true);
+    const cloneApp = clone.querySelector('#app');
+    if (cloneApp) cloneApp.innerHTML = '';
+    const cloneBody = clone.querySelector('body');
+    if (cloneBody) cloneBody.classList.remove('light');
+    const cloneSb = clone.querySelector('#sidebar-drawer');
+    if (cloneSb) cloneSb.classList.remove('open');
+    const cloneBd = clone.querySelector('#sidebar-backdrop');
+    if (cloneBd) cloneBd.classList.remove('open');
+    clone.querySelectorAll('.sidebar-link').forEach(b => {
+      b.classList.remove('active');
+      if (b.id === 'side-home') b.classList.add('active');
+    });
+    const cloneDlBtn = clone.querySelector('#side-download');
+    if (cloneDlBtn) {
+      cloneDlBtn.innerHTML = '<span>Download Offline HTML</span><span class="sidebar-badge">.html</span>';
+    }
+    return '<!doctype html>\n' + clone.outerHTML;
+  }
+
+  window.scrollToNote = function(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  window.downloadOfflineHtml = function(ev) {
+    closeSidebar();
+    const dlName = 'ielts-mock-test-offline.html';
+    const isHttp = window.location.protocol === 'http:' || window.location.protocol === 'https:';
+
+    if (prefetchedFullHtml) {
+      if (ev) ev.preventDefault();
+      triggerBlobDownload(new Blob([prefetchedFullHtml], { type: 'text/html;charset=utf-8' }), dlName);
+      return false;
+    }
+
+    if (isHttp && ev && ev.currentTarget && ev.currentTarget.tagName === 'A') {
+      return true;
+    }
+
+    if (ev) ev.preventDefault();
+    const html = buildCleanOfflineHtmlSync();
+    triggerBlobDownload(new Blob([html], { type: 'text/html;charset=utf-8' }), dlName);
+    return false;
+  };
+
+  function loadStore() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const p = JSON.parse(raw);
+        return {
+          practiced: p.practiced || {},
+          seenIds: Array.isArray(p.seenIds) ? p.seenIds : [],
+          mistakeIds: Array.isArray(p.mistakeIds) ? p.mistakeIds : [],
+          deckQueues: (p.deckQueues && typeof p.deckQueues === 'object') ? p.deckQueues : {},
+          lastBatchIds: (p.lastBatchIds && typeof p.lastBatchIds === 'object') ? p.lastBatchIds : {}
+        };
+      }
+    } catch (e) {}
+    return { practiced: {}, seenIds: [], mistakeIds: [], deckQueues: {}, lastBatchIds: {} };
+  }
+
+  let store = loadStore();
+  function saveStore() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (e) {}
+    syncSidebarBadges();
+  }
+
+  function syncSidebarBadges() {
+    const b = document.getElementById('side-mistakes-badge');
+    if (b) b.textContent = String(store.mistakeIds.length);
+  }
+
+  let view = 'home';
+  let activeSession = null;
+  let pickerTarget = null;
+  let pickerWithTimer = true;
+
+  const histStack = [{ view: 'home', session: null }];
+  let histIdx = 0;
+
+  function syncHistoryButtons() {
+    const bBtn = document.getElementById('hist-back');
+    if (bBtn) bBtn.disabled = histIdx <= 0;
+  }
+
+  function pushHistory(nextView, nextSession) {
+    const cur = histStack[histIdx];
+    if (cur && cur.view === nextView && cur.session === nextSession) return;
+    histStack.splice(histIdx + 1);
+    histStack.push({ view: nextView, session: nextSession || null });
+    histIdx = histStack.length - 1;
+    syncHistoryButtons();
+  }
+
+  function applySnapshot(snap) {
+    stopAudio();
+    flushUnresolvedBeforeLeave();
+    clearActiveTimer();
+    closeSidebar();
+    pickerTarget = null;
+    view = snap.view;
+    activeSession = snap.session || null;
+    if (view === 'home') setNavActive('side-home');
+    else if (view === 'mistakes') setNavActive('side-mistakes');
+    else if (view === 'mockLobby') setNavActive('side-mock');
+    else if (view === 'notes') setNavActive('side-notes');
+    else if (view === 'session' && activeSession) {
+      setNavActive(activeSession.mode === 'mock' ? 'side-mock' : activeSession.mode === 'mistakes' ? 'side-mistakes' : 'side-home');
+    }
+    syncHistoryButtons();
+    render();
+  }
+
+  window.goBackHistory = function() {
+    if (histIdx <= 0) return;
+    histIdx--;
+    applySnapshot(histStack[histIdx]);
+  };
+
+  function shuffle(arr) {
+    const c = arr.slice();
+    for (let i = c.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const tmp = c[i]; c[i] = c[j]; c[j] = tmp;
+    }
+    return c;
+  }
+
+  function cloneWithShuffledOptions(q) {
+    const tagged = q.options.map((text, idx) => ({ text, isAns: idx === q.correctIndex }));
+    const mixed = shuffle(tagged);
+    return {
+      ...q,
+      options: mixed.map(o => o.text),
+      correctIndex: mixed.findIndex(o => o.isAns)
+    };
+  }
+
+  function buildFreshSectionDeck(sectionId, excludeTailIds) {
+    const tailSet = new Set(excludeTailIds || []);
+    const secPool = DATA.mcqs.filter(q => q.section === sectionId);
+    const buckets = new Map();
+    secPool.forEach(q => {
+      if (!buckets.has(q.subtopic)) buckets.set(q.subtopic, { main: [], tail: [] });
+      const b = buckets.get(q.subtopic);
+      if (tailSet.has(q.id)) b.tail.push(q.id); else b.main.push(q.id);
+    });
+    buckets.forEach(b => {
+      b.main = shuffle(b.main);
+      b.tail = shuffle(b.tail);
+    });
+    const deck = [];
+    const subKeys = shuffle(Array.from(buckets.keys()));
+    let moved = true;
+    while (moved) {
+      moved = false;
+      for (const s of subKeys) {
+        const nextId = buckets.get(s).main.pop();
+        if (nextId !== undefined) { deck.push(nextId); moved = true; }
+      }
+    }
+    const tailKeys = shuffle(Array.from(buckets.keys()));
+    let movedTail = true;
+    while (movedTail) {
+      movedTail = false;
+      for (const s of tailKeys) {
+        const nextId = buckets.get(s).tail.pop();
+        if (nextId !== undefined) { deck.push(nextId); movedTail = true; }
+      }
+    }
+    return deck;
+  }
+
+  function pickShuffledSet(sectionId, count, subtopic) {
+    if (!store.deckQueues || typeof store.deckQueues !== 'object') store.deckQueues = {};
+    if (!store.lastBatchIds || typeof store.lastBatchIds !== 'object') store.lastBatchIds = {};
+
+    const secPool = DATA.mcqs.filter(q => q.section === sectionId);
+    const byId = new Map(secPool.map(q => [q.id, q]));
+    const prevBatch = Array.isArray(store.lastBatchIds[sectionId]) ? store.lastBatchIds[sectionId] : [];
+    const validRawQueue = Array.isArray(store.deckQueues[sectionId])
+      ? store.deckQueues[sectionId].filter(id => byId.has(id))
+      : [];
+    let queue = [];
+    const qSeen = new Set();
+    validRawQueue.forEach(id => {
+      if (!qSeen.has(id)) { qSeen.add(id); queue.push(id); }
+    });
+
+    const chosen = [];
+    const chosenSet = new Set();
+
+    if (!subtopic) {
+      const target = Math.min(count, secPool.length);
+      let guard = 0;
+      while (chosen.length < target && guard < secPool.length * 4) {
+        guard++;
+        if (queue.length === 0) {
+          queue = buildFreshSectionDeck(sectionId, Array.from(new Set(prevBatch.concat(Array.from(chosenSet)))));
+        }
+        const id = queue.shift();
+        if (id && !chosenSet.has(id) && byId.has(id)) {
+          chosenSet.add(id);
+          chosen.push(byId.get(id));
+        }
+      }
+      store.deckQueues[sectionId] = queue;
+      store.lastBatchIds[sectionId] = chosen.map(q => q.id);
+      saveStore();
+      return shuffle(chosen).map(cloneWithShuffledOptions);
+    }
+
+    const subPool = secPool.filter(q => q.subtopic === subtopic);
+    const target = Math.min(count, subPool.length);
+    const remainingQueue = [];
+    for (let i = 0; i < queue.length; i++) {
+      const id = queue[i];
+      const item = byId.get(id);
+      if (item && item.subtopic === subtopic && chosen.length < target && !chosenSet.has(id)) {
+        chosenSet.add(id);
+        chosen.push(item);
+      } else {
+        remainingQueue.push(id);
+      }
+    }
+    queue = remainingQueue;
+
+    if (chosen.length < target) {
+      const prevSet = new Set(prevBatch);
+      const freshMain = shuffle(subPool.filter(q => !chosenSet.has(q.id) && !prevSet.has(q.id)).map(q => q.id));
+      const freshTail = shuffle(subPool.filter(q => !chosenSet.has(q.id) && prevSet.has(q.id)).map(q => q.id));
+      const freshSubIds = freshMain.concat(freshTail);
+      while (chosen.length < target && freshSubIds.length > 0) {
+        const id = freshSubIds.shift();
+        if (!chosenSet.has(id) && byId.has(id)) {
+          chosenSet.add(id);
+          chosen.push(byId.get(id));
+        }
+      }
+      const inQueue = new Set(queue);
+      freshSubIds.forEach(id => { if (!inQueue.has(id)) queue.push(id); });
+    }
+
+    store.deckQueues[sectionId] = queue;
+    store.lastBatchIds[sectionId] = chosen.map(q => q.id);
+    saveStore();
+    return shuffle(chosen).map(cloneWithShuffledOptions);
+  }
+
+  function markSeen(qs) {
+    const s = new Set(store.seenIds);
+    qs.forEach(q => s.add(q.id));
+    if (s.size >= DATA.mcqs.length) {
+      store.seenIds = [];
+    } else {
+      store.seenIds = Array.from(s);
+    }
+    saveStore();
+  }
+
+  function recordAnswer(q, optIdx, syncMistakes) {
+    const ok = optIdx === q.correctIndex;
+    store.practiced[q.id] = { selectedIndex: optIdx, isCorrect: ok };
+    const mSet = new Set(store.mistakeIds);
+    if (ok) mSet.delete(q.id);
+    else if (syncMistakes) mSet.add(q.id);
+    store.mistakeIds = Array.from(mSet);
+    saveStore();
+  }
+
+  function commitMistakeIds(ids) {
+    if (!ids || !ids.length) return;
+    const mSet = new Set(store.mistakeIds);
+    ids.forEach(id => mSet.add(id));
+    store.mistakeIds = Array.from(mSet);
+    saveStore();
+  }
+
+  function flushUnresolvedBeforeLeave() {
+    if (!activeSession || activeSession.committed) return;
+    if (activeSession.mode === 'mock' && activeSession.isDone && activeSession.pendingMockWrongIds && activeSession.pendingMockWrongIds.length) {
+      commitMistakeIds(activeSession.pendingMockWrongIds);
+      activeSession.pendingMockWrongIds = [];
+      activeSession.committed = true;
+      return;
+    }
+    if (activeSession.mode === 'practice') {
+      if (activeSession.round >= 1) {
+        const unresolved = activeSession.pool
+          .filter(q => activeSession.answers[q.id] !== q.correctIndex)
+          .map(q => q.id);
+        commitMistakeIds(unresolved);
+        activeSession.committed = true;
+      } else if (activeSession.round === 0 && activeSession.isDone) {
+        const unreviewedWrong = activeSession.pool
+          .filter(q => activeSession.answers[q.id] !== undefined && activeSession.answers[q.id] !== q.correctIndex)
+          .map(q => q.id);
+        commitMistakeIds(unreviewedWrong);
+        activeSession.committed = true;
+      }
+    }
+  }
+
+  function setNavActive(sideId) {
+    ['side-home', 'side-mistakes', 'side-mock', 'side-notes'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('active', id === sideId);
+    });
+  }
+
+  function clearActiveTimer() {
+    if (activeSession && activeSession.timerHandle) {
+      clearInterval(activeSession.timerHandle);
+      activeSession.timerHandle = null;
+    }
+  }
+
+  window.goHome = function() {
+    stopAudio();
+    flushUnresolvedBeforeLeave();
+    clearActiveTimer();
+    closeSidebar();
+    pickerTarget = null;
+    view = 'home';
+    activeSession = null;
+    setNavActive('side-home');
+    pushHistory('home', null);
+    render();
+  };
+
+  window.openMistakesPage = function() {
+    stopAudio();
+    flushUnresolvedBeforeLeave();
+    clearActiveTimer();
+    closeSidebar();
+    pickerTarget = null;
+    view = 'mistakes';
+    activeSession = null;
+    setNavActive('side-mistakes');
+    pushHistory('mistakes', null);
+    render();
+  };
+
+  window.openMockLobby = function() {
+    stopAudio();
+    flushUnresolvedBeforeLeave();
+    clearActiveTimer();
+    closeSidebar();
+    pickerTarget = null;
+    view = 'mockLobby';
+    activeSession = null;
+    setNavActive('side-mock');
+    pushHistory('mockLobby', null);
+    render();
+  };
+
+  window.openNotes = function() {
+    stopAudio();
+    flushUnresolvedBeforeLeave();
+    clearActiveTimer();
+    closeSidebar();
+    pickerTarget = null;
+    view = 'notes';
+    activeSession = null;
+    setNavActive('side-notes');
+    pushHistory('notes', null);
+    render();
+  };
+
+  window.openSizePicker = function(kind, sectionId, title) {
+    closeSidebar();
+    pickerTarget = { kind: kind, sectionId: sectionId || null, title: title || 'All-Sections Mistakes Bank' };
+    render();
+  };
+
+  window.closeSizePicker = function() {
+    pickerTarget = null;
+    render();
+  };
+
+  window.togglePickerTimer = function(val) {
+    pickerWithTimer = Boolean(val);
+    render();
+  };
+
+  window.choosePickerSize = function(count) {
+    if (!pickerTarget) return;
+    const target = pickerTarget;
+    pickerTarget = null;
+    if (target.kind === 'section') {
+      startSection(target.sectionId, null, count, pickerWithTimer);
+    } else {
+      startAllMistakesTest(count, pickerWithTimer);
+    }
+  };
+
+  function startSessionTimer(seconds) {
+    if (!activeSession || !seconds || seconds <= 0) return;
+    activeSession.timerSec = seconds;
+    activeSession.timerHandle = setInterval(() => {
+      if (!activeSession || activeSession.isDone) return;
+      activeSession.timerSec--;
+      if (activeSession.timerSec <= 0) {
+        finishSession();
+      } else {
+        const tEl = document.getElementById('session-timer');
+        if (tEl) tEl.textContent = fmtTime(activeSession.timerSec);
+      }
+    }, 1000);
+  }
+
+  window.startSection = function(sectionId, subtopic, count, withTimer) {
+    stopAudio();
+    flushUnresolvedBeforeLeave();
+    clearActiveTimer();
+    closeSidebar();
+    const setCount = count || 15;
+    const sec = DATA.sections.find(s => s.id === sectionId);
+    const pool = pickShuffledSet(sectionId, setCount, subtopic || null);
+    markSeen(pool);
+    const useTimer = withTimer === undefined ? true : Boolean(withTimer);
+    const timerSec = useTimer && pool.length > 0 ? Math.max(1, Math.round(pool.length * 1.2)) * 60 : null;
+    activeSession = {
+      title: subtopic ? sec.title + ' · ' + subtopic : sec.title,
+      pool: pool,
+      answers: {},
+      idx: 0,
+      round: 0,
+      isDone: false,
+      mode: 'practice',
+      sectionId: sectionId,
+      subtopic: subtopic || null,
+      count: setCount,
+      withTimer: useTimer,
+      timerSec: timerSec,
+      timerHandle: null,
+      committed: false
+    };
+    if (timerSec) startSessionTimer(timerSec);
+    view = 'session';
+    setNavActive('side-home');
+    pushHistory('session', activeSession);
+    render();
+  };
+
+  window.startAllMistakesTest = function(count, withTimer) {
+    stopAudio();
+    flushUnresolvedBeforeLeave();
+    clearActiveTimer();
+    closeSidebar();
+    const setCount = count || 30;
+    const mSet = new Set(store.mistakeIds);
+    const pool = shuffle(DATA.mcqs.filter(q => mSet.has(q.id))).slice(0, setCount).map(cloneWithShuffledOptions);
+    if (!pool.length) return;
+    const useTimer = withTimer === undefined ? true : Boolean(withTimer);
+    const timerSec = useTimer && pool.length > 0 ? Math.max(1, Math.round(pool.length * 1.2)) * 60 : null;
+    activeSession = {
+      title: 'All-Sections Mistakes Bank',
+      pool: pool,
+      answers: {},
+      idx: 0,
+      round: 0,
+      isDone: false,
+      mode: 'mistakes',
+      count: setCount,
+      withTimer: useTimer,
+      timerSec: timerSec,
+      timerHandle: null,
+      committed: false
+    };
+    if (timerSec) startSessionTimer(timerSec);
+    view = 'session';
+    setNavActive('side-mistakes');
+    pushHistory('session', activeSession);
+    render();
+  };
+
+  window.startFullMock = function() {
+    stopAudio();
+    flushUnresolvedBeforeLeave();
+    clearActiveTimer();
+    closeSidebar();
+    const blueprint = [
+      { id: 'script-vocab', label: 'Part 1: Vocabulary & Collocations', count: 13 },
+      { id: 'conversation-expression', label: 'Part 2: Grammar & Sentence Structure', count: 12 },
+      { id: 'listening', label: 'Part 3: Listening Comprehension', count: 13 },
+      { id: 'reading', label: 'Part 4: Reading Comprehension', count: 12 }
+    ];
+    let pool = [];
+    const stages = [];
+    blueprint.forEach(bp => {
+      const start = pool.length;
+      const items = pickShuffledSet(bp.id, bp.count, null);
+      pool = pool.concat(items);
+      stages.push({
+        sectionId: bp.id,
+        label: bp.label,
+        startIdx: start,
+        endIdx: pool.length - 1,
+        isListening: bp.id === 'listening'
+      });
+    });
+    markSeen(pool);
+    activeSession = {
+      title: 'Official IELTS Mock Simulation (50 Qs · 60 Min)',
+      pool: pool,
+      stages: stages,
+      cbtStage: 0,
+      cbtStrict: true,
+      audioPlays: {},
+      answers: {},
+      idx: 0,
+      round: 0,
+      isDone: false,
+      mode: 'mock',
+      committed: false,
+      pendingMockWrongIds: [],
+      timerSec: 3600,
+      timerHandle: null
+    };
+    startSessionTimer(3600);
+    view = 'session';
+    setNavActive('side-mock');
+    pushHistory('session', activeSession);
+    render();
+  };
+
+  function fmtTime(s) {
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+  }
+
+  window.selectOpt = function(optIdx) {
+    const q = activeSession.pool[activeSession.idx];
+    if (activeSession.cbtStrict) {
+      const curStage = activeSession.stages[activeSession.cbtStage];
+      if (activeSession.idx < curStage.startIdx || activeSession.idx > curStage.endIdx) return;
+      activeSession.answers[q.id] = optIdx;
+      render();
+      return;
+    }
+    if (activeSession.answers[q.id] !== undefined) return;
+    activeSession.answers[q.id] = optIdx;
+    const syncMistakes = activeSession.mode !== 'mock' && (activeSession.round >= 1 || activeSession.mode === 'mistakes');
+    recordAnswer(q, optIdx, syncMistakes);
+    render();
+  };
+
+  window.jumpIdx = function(targetIdx) {
+    if (targetIdx < 0 || targetIdx >= activeSession.pool.length) return;
+    if (activeSession.cbtStrict) {
+      const curStage = activeSession.stages[activeSession.cbtStage];
+      if (targetIdx < curStage.startIdx || targetIdx > curStage.endIdx) return;
+      if (curStage.isListening && targetIdx !== activeSession.idx) return;
+    }
+    stopAudio();
+    activeSession.idx = targetIdx;
+    render();
+  };
+
+  window.moveIdx = function(delta) {
+    const next = activeSession.idx + delta;
+    if (next < 0 || next >= activeSession.pool.length) return;
+    if (activeSession.cbtStrict) {
+      const curStage = activeSession.stages[activeSession.cbtStage];
+      if (next < curStage.startIdx || next > curStage.endIdx) return;
+      if (curStage.isListening && delta < 0) return;
+    }
+    stopAudio();
+    activeSession.idx = next;
+    render();
+  };
+
+  window.advanceCbtStage = function() {
+    if (!activeSession || !activeSession.cbtStrict) return;
+    stopAudio();
+    if (activeSession.cbtStage < activeSession.stages.length - 1) {
+      activeSession.cbtStage += 1;
+      activeSession.idx = activeSession.stages[activeSession.cbtStage].startIdx;
+      render();
+      window.scrollTo(0, 0);
+    } else {
+      finishSession();
+    }
+  };
+
+  window.finishSession = function() {
+    stopAudio();
+    clearActiveTimer();
+    if (activeSession.mode === 'mock') {
+      const wrongIds = [];
+      activeSession.pool.forEach(q => {
+        const ans = activeSession.answers[q.id];
+        if (ans !== undefined) {
+          recordAnswer(q, ans, false);
+          if (ans !== q.correctIndex) wrongIds.push(q.id);
+        } else if (activeSession.cbtStrict) {
+          wrongIds.push(q.id);
+        }
+      });
+      activeSession.pendingMockWrongIds = wrongIds;
+    } else if (activeSession.mode === 'practice' && activeSession.round >= 1) {
+      const unresolved = activeSession.pool
+        .filter(q => activeSession.answers[q.id] !== q.correctIndex)
+        .map(q => q.id);
+      commitMistakeIds(unresolved);
+      activeSession.committed = true;
+    }
+    activeSession.isDone = true;
+    render();
+    window.scrollTo(0, 0);
+  };
+
+  window.reviewAndRetry = function() {
+    stopAudio();
+    const wrong = activeSession.pool.filter(q => {
+      const a = activeSession.answers[q.id];
+      return a === undefined || a !== q.correctIndex;
+    });
+    const strictlyWrong = activeSession.pool.filter(q => {
+      const a = activeSession.answers[q.id];
+      return a !== undefined && a !== q.correctIndex;
+    });
+    const nextPool = (activeSession.round === 0 && strictlyWrong.length > 0 && !activeSession.cbtStrict) ? strictlyWrong : wrong;
+    if (!nextPool.length) return;
+    clearActiveTimer();
+    activeSession.pool = nextPool;
+    activeSession.answers = {};
+    activeSession.idx = 0;
+    activeSession.round += 1;
+    activeSession.isDone = false;
+    activeSession.committed = false;
+    activeSession.pendingMockWrongIds = [];
+    activeSession.cbtStrict = false;
+    activeSession.stages = null;
+    activeSession.timerSec = null;
+    activeSession.mode = 'practice';
+    render();
+    window.scrollTo(0, 0);
+  };
+
+  function getSubtopicStats() {
+    const stats = [];
+    DATA.sections.forEach(sec => {
+      sec.subtopics.forEach(sub => {
+        const subQs = DATA.mcqs.filter(q => q.section === sec.id && q.subtopic === sub);
+        let attempted = 0, correct = 0;
+        subQs.forEach(q => {
+          const r = store.practiced[q.id];
+          if (r) { attempted++; if (r.isCorrect) correct++; }
+        });
+        stats.push({
+          sectionId: sec.id,
+          sectionTitle: sec.title,
+          weightage: sec.weightage,
+          subtopic: sub,
+          total: subQs.length,
+          attempted,
+          correct,
+          accuracy: attempted > 0 ? Math.round((correct / attempted) * 100) : null
+        });
+      });
+    });
+    return stats;
+  }
+
+  function esc(str) {
+    return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g, '<br />');
+  }
+
+  function renderAudioBox(q, isStrictCbt) {
+    if (!q.audioLines || !q.audioLines.length) return '';
+    const isPlaying = speechPlayingId === q.id;
+    const playsUsed = (activeSession && activeSession.audioPlays && activeSession.audioPlays[q.id]) || 0;
+    const maxReached = isStrictCbt && playsUsed >= 2 && !isPlaying;
+    const showScript = !isStrictCbt && Boolean(scriptVisibleIds[q.id]);
+    const playLabel = isPlaying ? '⏹ Stop Audio' : (maxReached ? 'Audio Limit (2/2 Used)' : '▶ Play English Audio');
+    const playsBadge = isStrictCbt ? ('CBT Plays: ' + playsUsed + ' / 2') : 'Practice Audio';
+    return '<div class="passage" style="margin-bottom:12px">' +
+      '<div class="row-between">' +
+        '<div>' +
+          '<strong style="color:var(--gold-bright)">Listening Audio (' + playsBadge + ')</strong>' +
+          '<div class="sec-sub">Listen carefully to the English dialogue or lecture excerpt before answering.</div>' +
+        '</div>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">' +
+          '<button class="btn btn-emerald" ' + (maxReached ? 'disabled' : '') + ' onclick="playQuestionAudio(\'' + q.id + '\')">' + playLabel + '</button>' +
+          '<button class="btn btn-outline" style="padding:7px 10px" onclick="toggleAudioRate()">Speed: ' + (speechRate < 0.9 ? 'Slow' : 'Normal') + '</button>' +
+          (!isStrictCbt ? '<button class="btn btn-outline" style="padding:7px 10px" onclick="toggleTranscript(\'' + q.id + '\')">' + (showScript ? 'Hide Script' : 'Show Script') + '</button>' : '') +
+        '</div>' +
+      '</div>' +
+      (showScript ? (
+        '<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border);font-size:13.5px">' +
+          q.audioLines.map(l => '<div><strong>' + esc(l.speaker) + ':</strong> ' + esc(l.text) + '</div>').join('') +
+        '</div>'
+      ) : '') +
+    '</div>';
+  }
+
+  function renderPickerModal() {
+    if (!pickerTarget) return '';
+    const mCount = store.mistakeIds.length;
+    return '<div class="modal-backdrop" onclick="closeSizePicker()">' +
+      '<div class="modal-box" onclick="event.stopPropagation()">' +
+        '<div class="row-between">' +
+          '<h3 style="margin:0;font-size:17px;color:var(--heading)">' + esc(pickerTarget.title) + '</h3>' +
+          '<button class="btn btn-outline" style="padding:4px 10px" onclick="closeSizePicker()">Close</button>' +
+        '</div>' +
+        '<p class="sec-sub" style="margin-top:6px">Choose question count and whether to enable the IELTS pacing timer (~1.2 min/question):</p>' +
+        '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px">' +
+          '<button class="btn ' + (pickerWithTimer ? 'btn-emerald' : 'btn-outline') + '" onclick="togglePickerTimer(true)">With Timer</button>' +
+          '<button class="btn ' + (!pickerWithTimer ? 'btn-emerald' : 'btn-outline') + '" onclick="togglePickerTimer(false)">Without Timer</button>' +
+        '</div>' +
+        '<div class="size-grid">' +
+          [10, 15, 20].map(sz => {
+            const eff = pickerTarget.kind === 'mistakes' ? Math.min(sz, mCount) : sz;
+            const mins = Math.max(1, Math.round((eff || sz) * 1.2));
+            const subTxt = pickerWithTimer ? (mins + ' Min') : 'No Timer';
+            return '<button class="size-btn ' + (sz === 15 ? 'std' : '') + '" onclick="choosePickerSize(' + sz + ')">' +
+              '<span class="size-num">' + sz + '</span>' +
+              '<span style="font-size:12px;font-weight:700">MCQs</span>' +
+              '<span class="size-sub">' + subTxt + '</span>' +
+            '</button>';
+          }).join('') +
+        '</div>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function render() {
+    syncSidebarBadges();
+    const app = document.getElementById('app');
+    if (view === 'home') {
+      const mCount = store.mistakeIds.length;
+      const practicedCount = Object.keys(store.practiced).length;
+
+      app.innerHTML =
+        '<div class="home-stack">' +
+          '<div class="hero-editorial">' +
+            '<h1 class="hero-serif">' +
+              '<span>IELTS Academic &amp; General</span>' +
+              '<span class="hero-italic-wrap">' +
+                '<em>Mock Test</em>' +
+                '<svg class="hero-underline" viewBox="0 0 260 14" fill="none" preserveAspectRatio="none">' +
+                  '<path d="M4 10 Q130 2 256 8" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>' +
+                '</svg>' +
+              '</span>' +
+              '<span>Exam Portal</span>' +
+            '</h1>' +
+            '<p class="hero-lead">Prepare for IELTS Bands 4.0–9.0 with timed CBT mock simulations, English listening drills, and targeted mistake review.</p>' +
+          '</div>' +
+
+          '<div class="metal-card" onclick="openMockLobby()">' +
+            '<div class="metal-row">' +
+              '<div class="metal-left">' +
+                '<span class="metal-icon-box">' +
+                  '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' +
+                    '<circle cx="12" cy="12" r="9"/>' +
+                    '<polygon points="10 8 16 12 10 16 10 8"/>' +
+                  '</svg>' +
+                '</span>' +
+                '<div>' +
+                  '<div class="metal-eyebrow">Official Simulation · 60 Min</div>' +
+                  '<h3 class="metal-title">Full 50-Q IELTS Mock Test</h3>' +
+                  '<p class="metal-sub">4 Sequential Parts · Band 4.0–9.0 Scale (Target ≥ 6.5)</p>' +
+                '</div>' +
+              '</div>' +
+              '<span class="circle-emerald">→</span>' +
+            '</div>' +
+          '</div>' +
+
+          '<div class="metal-card" onclick="openNotes()">' +
+            '<div class="metal-row">' +
+              '<div class="metal-left">' +
+                '<span class="metal-icon-box">' +
+                  '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' +
+                    '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>' +
+                    '<path d="M8 7h8"/><path d="M8 11h6"/>' +
+                  '</svg>' +
+                '</span>' +
+                '<div>' +
+                  '<div class="metal-eyebrow">Reference Guide · CEFR A1–C3</div>' +
+                  '<h3 class="metal-title">IELTS Syllabus &amp; Band Notes</h3>' +
+                  '<p class="metal-sub">Academic Lexis · Grammar Traps · Reading &amp; Listening Strategies</p>' +
+                '</div>' +
+              '</div>' +
+              '<span class="circle-emerald">9.0</span>' +
+            '</div>' +
+          '</div>' +
+
+          '<div>' +
+            '<div class="section-divider-label" style="margin:6px 2px 10px">' +
+              '<span>4 Core IELTS Exam Sections</span>' +
+              '<span>Practiced: ' + practicedCount + ' / ' + DATA.mcqs.length + '</span>' +
+            '</div>' +
+            '<div class="sections-stack">' +
+              DATA.sections.map(s => {
+                const svgLogo = SECTION_SVGS[s.id] || SECTION_SVGS['script-vocab'];
+                return '<div class="forest-tile" onclick="openSizePicker(\'section\', \'' + s.id + '\', \'' + s.title.replace(/'/g, "\\'") + '\')">' +
+                  '<div class="tile-left">' +
+                    '<span class="tile-icon">' + svgLogo + '</span>' +
+                    '<div style="min-width:0">' +
+                      '<div class="tile-jp">' + esc(s.jpTitle) + '</div>' +
+                      '<h3 class="tile-title">' + esc(s.title) + '</h3>' +
+                      '<p class="tile-sub">' + esc(s.subtopics.join(' · ')) + '</p>' +
+                    '</div>' +
+                  '</div>' +
+                  '<div class="tile-right">' +
+                    '<span class="tile-badge">' + s.weightage + '% · ' + s.mockCount + ' Qs</span>' +
+                    '<span class="circle-gold-arrow">→</span>' +
+                  '</div>' +
+                '</div>';
+              }).join('') +
+            '</div>' +
+          '</div>' +
+
+          '<div class="mistakes-tile" onclick="' + (mCount > 0 ? "openSizePicker('mistakes', null, 'All-Sections Mistakes Bank')" : 'openMistakesPage()') + '">' +
+            '<div class="tile-left">' +
+              '<span class="tile-icon">' + SECTION_SVGS.mistakes + '</span>' +
+              '<div>' +
+                '<div class="tile-jp" style="margin-bottom:2px">RECOVERY BANK</div>' +
+                '<h3 class="tile-title" style="margin:0">Mistakes Bank (' + mCount + ')</h3>' +
+                '<p class="tile-sub">' + (mCount > 0 ? mCount + ' missed questions saved for targeted drill' : 'Review weak sub-topics or missed mock items') + '</p>' +
+              '</div>' +
+            '</div>' +
+            '<button class="pill-gold" style="padding:8px 16px">' + (mCount > 0 ? 'Drill' : 'Open') + '</button>' +
+          '</div>' +
+        '</div>' +
+        renderPickerModal();
+      return;
+    }
+
+    if (view === 'mistakes') {
+      const mCount = store.mistakeIds.length;
+      const stats = getSubtopicStats().sort((a,b) => {
+        if (a.accuracy === null && b.accuracy === null) return b.weightage - a.weightage;
+        if (a.accuracy === null) return 1;
+        if (b.accuracy === null) return -1;
+        return a.accuracy - b.accuracy;
+      });
+      app.innerHTML =
+        '<div class="card">' +
+          '<div class="row-between">' +
+            '<div>' +
+              '<span class="fact-badge">Review-Only Recovery</span>' +
+              '<h2 style="margin:0 0 4px;color:var(--heading)">All-Sections Mistakes Bank (' + mCount + ')</h2>' +
+              '<p class="sec-sub">Only MCQs not solved even during Review &amp; Retry Again are saved here. Pick 10, 15, or 20 MCQs to clear them.</p>' +
+            '</div>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">' +
+              '<button class="btn ' + (pickerWithTimer ? 'btn-emerald' : 'btn-outline') + '" style="padding:7px 12px" onclick="togglePickerTimer(' + (!pickerWithTimer) + ')">' + (pickerWithTimer ? 'Timer: ON' : 'Timer: OFF') + '</button>' +
+              [10, 15, 20].map(sz => {
+                const eff = Math.min(sz, mCount);
+                const mins = Math.max(1, Math.round((eff || sz) * 1.2));
+                return '<button class="btn ' + (sz === 15 ? 'btn-emerald' : 'btn-outline') + '" ' + (mCount === 0 ? 'disabled' : '') + ' onclick="startAllMistakesTest(' + sz + ', ' + pickerWithTimer + ')">' +
+                  sz + ' MCQs' + (mCount > 0 && mCount < sz ? ' (' + mCount + ')' : '') + (pickerWithTimer && mCount > 0 ? ' · ' + mins + 'm' : '') +
+                '</button>';
+              }).join('') +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="card">' +
+          '<h2 style="margin:0 0 12px;color:var(--heading)">Sub-Topic Accuracy &amp; Weak Areas</h2>' +
+          '<table><thead><tr><th>Sub-Topic</th><th>Section</th><th>Score</th><th>Action</th></tr></thead><tbody>' +
+            stats.map(s =>
+              '<tr>' +
+                '<td><strong>' + esc(s.subtopic) + '</strong></td>' +
+                '<td>' + esc(s.sectionTitle) + ' (' + s.weightage + '%)</td>' +
+                '<td>' + (s.attempted > 0 ? (s.correct + '/' + s.attempted + ' (' + s.accuracy + '%)') : 'Not practiced') + '</td>' +
+                '<td><button class="btn btn-navy" style="padding:6px 10px" onclick="startSection(\'' + s.sectionId + '\', \'' + s.subtopic.replace(/'/g, "\\'") + '\', 10)">Drill</button></td>' +
+              '</tr>'
+            ).join('') +
+          '</tbody></table>' +
+        '</div>';
+      return;
+    }
+
+    if (view === 'mockLobby') {
+      const partMeta = [
+        { part: 1, id: 'script-vocab', pacing: '~10 min', rule: 'Free review within Part 1; locked once you advance to Part 2' },
+        { part: 2, id: 'conversation-expression', pacing: '~12 min', rule: 'Free review within Part 2; locked once you advance to Part 3' },
+        { part: 3, id: 'listening', pacing: '~18 min', rule: 'Sequential only (no going back) · Audio plays max 2 times' },
+        { part: 4, id: 'reading', pacing: '~20 min', rule: 'Free review within Part 4 before final submission' }
+      ];
+      app.innerHTML =
+        '<div class="page-wrap">' +
+          '<div class="mock-hero-card">' +
+            '<div class="row-between">' +
+              '<div>' +
+                '<div class="metal-eyebrow">IELTS Academic &amp; General Mock Format</div>' +
+                '<h2 class="mock-hero-title">Official 50-Question IELTS Mock Test</h2>' +
+                '<p class="metal-sub">Fixed 4-part exam simulation matching strict CBT timing, section locks, and listening playback limits.</p>' +
+              '</div>' +
+              '<span class="circle-emerald">9.0</span>' +
+            '</div>' +
+            '<div class="mock-stats-row">' +
+              '<div class="mock-stat-pill"><div class="mock-stat-k">Questions</div><div class="mock-stat-v">50 MCQs</div></div>' +
+              '<div class="mock-stat-pill"><div class="mock-stat-k">Total Time</div><div class="mock-stat-v">60:00 Min</div></div>' +
+              '<div class="mock-stat-pill"><div class="mock-stat-k">Target Band</div><div class="mock-stat-v">Band 6.5–9.0</div></div>' +
+            '</div>' +
+            '<div class="row-between">' +
+              '<button class="btn btn-dark-pill" onclick="startFullMock()">Begin 50-Q IELTS Mock Test →</button>' +
+              '<button class="btn btn-soft-tint" onclick="goHome()">← Back to Sections</button>' +
+            '</div>' +
+          '</div>' +
+
+          '<div class="section-divider-label" style="margin:4px 2px 0">' +
+            '<span>Exam Blueprint &amp; Section Details</span>' +
+            '<span>4 Sequential Parts</span>' +
+          '</div>' +
+
+          '<div class="sections-stack">' +
+            partMeta.map(pm => {
+              const sec = DATA.sections.find(s => s.id === pm.id);
+              const svgLogo = SECTION_SVGS[pm.id] || SECTION_SVGS['script-vocab'];
+              return '<div class="section-detail-card">' +
+                '<div class="tile-left" style="align-items:flex-start">' +
+                  '<span class="tile-icon">' + svgLogo + '</span>' +
+                  '<div style="min-width:0">' +
+                    '<div class="tile-jp">PART ' + pm.part + ' · ' + esc(sec.jpTitle) + '</div>' +
+                    '<h3 class="tile-title">' + esc(sec.title) + '</h3>' +
+                    '<p class="tile-sub">' + esc(sec.description) + '</p>' +
+                    '<div class="rule-chip">' + esc(pm.rule) + '</div>' +
+                  '</div>' +
+                '</div>' +
+                '<div style="text-align:right;flex-shrink:0">' +
+                  '<div class="tile-badge">' + sec.mockCount + ' Qs · ' + sec.weightage + '%</div>' +
+                  '<div class="sec-sub" style="margin-top:6px;font-size:11px">' + pm.pacing + '</div>' +
+                '</div>' +
+              '</div>';
+            }).join('') +
+          '</div>' +
+        '</div>';
+      return;
+    }
+
+    if (view === 'notes') {
+      const ieltsPatternNotesFull = [
+        ['IELTS Mock Test Format (4 Parts)', 'This 50-question simulation covers Vocabulary & Collocations (13 Qs), Grammar & Sentence Structure (12 Qs), Listening Comprehension (13 Qs), and Reading Comprehension (12 Qs).'],
+        ['Time Limit & Pacing (60 Minutes)', 'Total duration is 60 minutes. Recommended pacing: 10 min for Vocabulary, 12 min for Grammar, ~18 min for Listening, and 20 min for Reading.'],
+        ['Section-Lock Navigation Rule', 'Within Parts 1, 2, and 4 you can review answers freely before continuing. Once you advance to the next part, you cannot return to previous parts.'],
+        ['Listening Rule (Sequential & 2 Plays)', 'In Part 3 (Listening), items run sequentially and audio plays up to 2 times in strict mock mode. Practice mode unlocks scripts and unlimited replays.'],
+        ['Band Scoring (4.0 to 9.0 Scale)', 'Results map directly to the 9-band IELTS scale in 0.5 increments. Scoring 6.5+ indicates Competent/Good proficiency; 8.0+ reflects Very Good/Expert command.'],
+        ['CEFR A1–C3 Progression', 'Foundation grammar builds accuracy (A1–A2), intermediate clauses strengthen fluency (B1–B2), and advanced inversion, hedging, and precision lexis push scores into Band 7.5–9.0 (C1–C3).']
+      ];
+
+      const ieltsLexisNotesFull = [
+        ['High-Yield Academic Verbs', 'mitigate (reduce harm) | alleviate (ease a problem) | deplete (exhaust) | corroborate (confirm) | scrutinize (examine closely) | expedite (speed up) | proliferate (multiply rapidly).'],
+        ['Natural Verb-Noun Collocations', 'conduct research/a survey | strike a balance | pose a threat/challenge | reach a consensus | bridge a gap | allocate resources | yield results.'],
+        ['Uncountable Academic Nouns', 'advice, information, research, evidence, equipment, traffic, furniture, feedback — never pluralize with -s and always pair with singular verbs.'],
+        ['Hedging & Academic Caution', 'tentative, provisional, plausible, arguably, appears to, tends to, is likely to — crucial for distinguishing nuanced Academic Reading opinions.']
+      ];
+
+      const ieltsGrammarNotesFull = [
+        ['Concessive Linkers', 'Despite / In spite of + Noun/V-ing vs. Although / Even though / Whereas + Subject + Verb.'],
+        ['Inversion for Band 8.0+ (C1–C3)', 'Not only did X happen... | Seldom have we seen... | Hardly had X arrived when... | Had the committee acted earlier... | Were the policy to pass...'],
+        ['Subject-Verb Agreement Traps', 'The number of students IS rising vs. A number of students ARE attending. Collective policies or clauses as subjects take singular verbs.'],
+        ['Conditionals & Subjunctive', 'It is high time governments invested... (Past Simple) | With a view to + V-ing | Prefer V-ing rather than V-ing.']
+      ];
+
+      const ieltsListeningReadingNotesFull = [
+        ['Listening Trap #1: Self-Corrections', 'Speakers frequently state an initial time, platform, or price and immediately revise it using "Wait—", "Actually—", or "I am afraid it is full".'],
+        ['Listening Trap #2: Distractor Options', 'IELTS distractors repeat exact words from the recording while changing the condition (e.g., "included" vs. "costs extra").'],
+        ['Reading Strategy #1: TRUE vs. FALSE vs. NOT GIVEN', 'TRUE = matches meaning via paraphrase; FALSE = directly contradicts the text; NOT GIVEN = no evidence either way in the passage.'],
+        ['Reading Strategy #2: Scan Quantifiers & Exceptions', 'Always check "only", "most", "unless", "except", and footnote cutoff times before locking an answer.']
+      ];
+
+      const renderNoteBlock = (id, badge, title, rows) =>
+        '<div id="' + id + '" class="card">' +
+          '<span class="fact-badge">' + badge + '</span>' +
+          '<h3 style="margin:0 0 10px;color:var(--heading)">' + title + '</h3>' +
+          rows.map(([k, v]) =>
+            '<div class="fact-row"><strong>' + esc(k) + ':</strong> ' + esc(v) + '</div>'
+          ).join('') +
+        '</div>';
+
+      app.innerHTML =
+        '<div class="card no-print">' +
+          '<div class="row-between" style="margin-bottom:10px">' +
+            '<div>' +
+              '<span class="fact-badge">CEFR A1–C3 · IELTS Band 4.0–9.0</span>' +
+              '<h2 style="margin:4px 0 0;color:var(--heading)">IELTS Syllabus &amp; Band Study Notes</h2>' +
+            '</div>' +
+            '<button class="btn btn-outline" style="padding:7px 14px" onclick="window.print()">Print / Save PDF</button>' +
+          '</div>' +
+          '<div class="pill-row">' +
+            '<button class="pill-btn" onclick="scrollToNote(\'note-pattern\')">1. Exam Pattern &amp; Band Rules</button>' +
+            '<button class="pill-btn" onclick="scrollToNote(\'note-kanji\')">2. Academic Lexis &amp; Collocations</button>' +
+            '<button class="pill-btn" onclick="scrollToNote(\'note-grammar\')">3. A1–C3 Grammar &amp; Inversion</button>' +
+            '<button class="pill-btn" onclick="scrollToNote(\'note-lr\')">4. Listening &amp; Reading Traps</button>' +
+            '<button class="pill-btn" onclick="scrollToNote(\'note-table\')">Grammar Reference Table</button>' +
+          '</div>' +
+        '</div>' +
+        renderNoteBlock('note-pattern', 'Official Mock Blueprint', '1. IELTS Mock Format, Band Scale &amp; Navigation Rules', ieltsPatternNotesFull) +
+        renderNoteBlock('note-kanji', 'Part 1 · Lexical Resource (25%)', '2. Academic Vocabulary, Collocations &amp; Register', ieltsLexisNotesFull) +
+        renderNoteBlock('note-grammar', 'Part 2 · Grammatical Range (25%)', '3. Core CEFR A1–C3 Grammar, Inversion &amp; Cohesion', ieltsGrammarNotesFull) +
+        renderNoteBlock('note-lr', 'Parts 3 &amp; 4 · Listening &amp; Reading (50%)', '4. Listening Distractors &amp; Reading TFNG Strategies', ieltsListeningReadingNotesFull) +
+        '<div id="note-table" class="card" style="margin-top:14px">' +
+          '<span class="fact-badge">Quick Pattern Reference</span>' +
+          '<h3 style="margin:0 0 8px;color:var(--heading)">High-Band IELTS Grammar Patterns (A1–C3)</h3>' +
+          '<table><thead><tr><th>Pattern</th><th>Function</th><th>Example</th></tr></thead><tbody>' +
+            DATA.grammarQuickRef.map(g => '<tr><td><code>' + esc(g.pattern) + '</code></td><td>' + esc(g.meaning) + '</td><td>' + esc(g.example) + '</td></tr>').join('') +
+          '</tbody></table>' +
+        '</div>';
+      return;
+    }
+
+    if (view === 'session' && activeSession) {
+      if (activeSession.isDone) {
+        const pool = activeSession.pool;
+        const ans = activeSession.answers;
+        const correct = pool.filter(q => ans[q.id] === q.correctIndex).length;
+        const wrong = pool.filter(q => ans[q.id] === undefined || ans[q.id] !== q.correctIndex);
+        const strictlyWrong = pool.filter(q => ans[q.id] !== undefined && ans[q.id] !== q.correctIndex);
+        const retryCount = (activeSession.round === 0 && strictlyWrong.length > 0 && !activeSession.cbtStrict) ? strictlyWrong.length : wrong.length;
+        const pct = pool.length ? Math.round((correct / pool.length) * 100) : 0;
+        const bandNum = pool.length ? Math.min(9.0, Math.max(4.0, Math.round((4.0 + (correct / pool.length) * 5.0) * 2) / 2)) : 4.0;
+        const bandStr = bandNum.toFixed(1);
+        const bandPassed = bandNum >= 6.5;
+
+        let sectionBreakdownHtml = '';
+        if (activeSession.mode === 'mock') {
+          sectionBreakdownHtml =
+            '<div style="margin:14px 0;padding:14px;border-radius:14px;background:var(--card-recessed);border:1px solid var(--border)">' +
+              '<div class="row-between" style="margin-bottom:10px">' +
+                '<div><div class="sec-sub">Estimated IELTS Band Score (4.0–9.0 Scale)</div>' +
+                '<div style="font-size:26px;font-weight:800;color:' + (bandPassed ? 'var(--emerald)' : 'var(--red)') + '">Band ' + bandStr + ' / 9.0 · ' + (bandPassed ? 'TARGET MET (Competent+)' : 'KEEP PRACTICING (Target: 6.5+)') + '</div></div>' +
+              '</div>' +
+              '<table><thead><tr><th>Section</th><th>Correct</th><th>Accuracy</th></tr></thead><tbody>' +
+                DATA.sections.map(sec => {
+                  const sQs = pool.filter(q => q.section === sec.id);
+                  const sOk = sQs.filter(q => ans[q.id] === q.correctIndex).length;
+                  const sPct = sQs.length ? Math.round((sOk / sQs.length) * 100) : 0;
+                  return '<tr><td><strong>' + esc(sec.title) + '</strong> (' + esc(sec.jpTitle) + ')</td><td>' + sOk + ' / ' + sQs.length + '</td><td>' + sPct + '%</td></tr>';
+                }).join('') +
+              '</tbody></table>' +
+            '</div>';
+        }
+
+        app.innerHTML =
+          '<div class="card">' +
+            '<div class="row-between">' +
+              '<div><span class="fact-badge">' + esc(activeSession.title) + (activeSession.round > 0 ? ' · Review Round ' + activeSession.round : '') + '</span>' +
+              '<h2 style="margin:4px 0;color:var(--heading)">Score: ' + correct + ' / ' + pool.length + ' (' + pct + '% · Band ' + bandStr + ')</h2></div>' +
+              '<div class="stat-strip">' +
+                '<div><div class="sec-sub">Correct</div><div class="stat-val" style="color:var(--emerald)">' + correct + '</div></div>' +
+                '<div><div class="sec-sub">Wrong / Unanswered</div><div class="stat-val" style="color:var(--red)">' + wrong.length + '</div></div>' +
+              '</div>' +
+            '</div>' +
+            sectionBreakdownHtml +
+            (wrong.length && activeSession.mode !== 'mistakes' && activeSession.round === 0 ? (
+              '<div class="notice-warn">Not added to Mistakes Bank yet — click <strong>Review &amp; Retry Again</strong> to solve these. Only items missed or left unsolved in Review are saved to Mistakes Bank.</div>'
+            ) : '') +
+            (wrong.length ? (
+              '<h3 style="color:var(--heading)">Incorrect / Unanswered Questions &amp; Explanations (' + wrong.length + ')</h3>' +
+              wrong.map((q, i) => {
+                const p = ans[q.id];
+                return '<div class="wrong-item">' +
+                  '<div class="sec-sub"><strong>#' + (i + 1) + ' · ' + esc(q.subtopic) + '</strong>' + (p !== undefined ? ' · Your pick: ' + LETTERS[p] : ' · Unanswered') + '</div>' +
+                  (q.audioLines ? renderAudioBox(q, false) : '') +
+                  (q.passage ? '<div class="passage">' + esc(q.passage) + '</div>' : '') +
+                  '<div style="font-weight:700;margin:6px 0;color:var(--heading)">' + esc(q.question) + '</div>' +
+                  '<div style="color:var(--emerald);font-weight:600;font-size:13px">Correct: ' + LETTERS[q.correctIndex] + '. ' + esc(q.options[q.correctIndex]) + '</div>' +
+                  '<div class="sec-sub" style="margin-top:4px">' + esc(q.explanation) + (q.explanationRomaji ? '<div style="margin-top:3px;font-size:12px;opacity:0.86">' + esc(q.explanationRomaji) + '</div>' : '') + '</div>' +
+                '</div>';
+              }).join('')
+            ) : '<p style="color:var(--emerald);font-weight:700">Perfect score! Zero wrong answers remaining.</p>') +
+            '<div class="row-between" style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border)">' +
+              '<div style="display:flex;gap:10px;flex-wrap:wrap">' +
+                '<button class="btn btn-outline" onclick="goHome()">Back to Sections</button>' +
+                (activeSession.sectionId ? '<button class="btn btn-outline" onclick="startSection(\'' + activeSession.sectionId + '\', null, ' + (activeSession.count || 15) + ', ' + Boolean(activeSession.withTimer) + ')">New ' + (activeSession.count || 15) + ' MCQs</button>' : '') +
+              '</div>' +
+              (retryCount ? '<button class="btn btn-emerald" onclick="reviewAndRetry()">Review &amp; Retry Again (' + retryCount + ')</button>' : '') +
+            '</div>' +
+          '</div>';
+        return;
+      }
+
+      const q = activeSession.pool[activeSession.idx];
+      const ans = activeSession.answers;
+      const chosen = ans[q.id];
+      const isStrict = Boolean(activeSession.cbtStrict);
+      const curStage = isStrict ? activeSession.stages[activeSession.cbtStage] : null;
+      const answeredCount = Object.keys(ans).length;
+      const pct = Math.round((answeredCount / activeSession.pool.length) * 100);
+      let correctCount = 0;
+      let wrongCount = 0;
+      activeSession.pool.forEach(item => {
+        const a = ans[item.id];
+        if (a !== undefined) {
+          if (a === item.correctIndex) correctCount++;
+          else wrongCount++;
+        }
+      });
+      const leftCount = activeSession.pool.length - answeredCount;
+
+      const stageAnswered = curStage
+        ? activeSession.pool.slice(curStage.startIdx, curStage.endIdx + 1).filter(item => ans[item.id] !== undefined).length
+        : answeredCount;
+      const stageTotal = curStage ? (curStage.endIdx - curStage.startIdx + 1) : activeSession.pool.length;
+
+      const prevDisabled = isStrict
+        ? (curStage.isListening || activeSession.idx <= curStage.startIdx)
+        : (activeSession.idx === 0);
+
+      const isLastInStage = isStrict ? (activeSession.idx >= curStage.endIdx) : (activeSession.idx >= activeSession.pool.length - 1);
+      const isFinalStage = isStrict ? (activeSession.cbtStage === activeSession.stages.length - 1) : true;
+
+      const curSecInfo = curStage ? DATA.sections.find(s => s.id === curStage.sectionId) : null;
+      const stageRangeText = curStage ? ('Q' + (curStage.startIdx + 1) + '–' + (curStage.endIdx + 1)) : '';
+
+      app.innerHTML =
+        '<div class="desk-grid">' +
+          '<div>' +
+            '<div class="card">' +
+              (isStrict ? (
+                '<div class="cbt-stepper">' +
+                  activeSession.stages.map((st, sIdx) => {
+                    const secObj = DATA.sections.find(x => x.id === st.sectionId);
+                    const cls = sIdx === activeSession.cbtStage ? 'active' : (sIdx < activeSession.cbtStage ? 'locked' : '');
+                    const stateTxt = sIdx === activeSession.cbtStage ? 'Active' : (sIdx < activeSession.cbtStage ? 'Locked ✓' : 'Next');
+                    return '<div class="cbt-step ' + cls + '">' +
+                      '<div style="display:flex;justify-content:space-between;font-weight:800;font-size:10.5px;text-transform:uppercase;letter-spacing:0.06em"><span>Part ' + (sIdx + 1) + '</span><span>' + stateTxt + '</span></div>' +
+                      '<div style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px">' + esc(secObj ? secObj.title.split(' ')[0] : st.sectionId) + ' (' + (st.endIdx - st.startIdx + 1) + ')</div>' +
+                    '</div>';
+                  }).join('') +
+                '</div>'
+              ) : '') +
+              '<div class="row-between">' +
+                '<div>' +
+                  '<strong style="font-size:16px;color:var(--heading)">' + esc(isStrict ? curStage.label : activeSession.title) + (activeSession.round > 0 ? ' · Review Round ' + activeSession.round : '') + '</strong>' +
+                  (isStrict && curSecInfo ? (
+                    '<div class="sec-sub" style="margin-top:3px">' +
+                      stageRangeText + ' (' + stageTotal + ' Qs · ' + curSecInfo.weightage + '%) · ' +
+                      (curStage.isListening ? 'Sequential listening (no going back, max 2 audio plays)' : 'Free review inside this part; locked after advancing') +
+                    '</div>'
+                  ) : '') +
+                '</div>' +
+                (activeSession.timerSec !== null && activeSession.timerSec !== undefined ? (
+                  '<span id="session-timer" style="font-family:ui-monospace,monospace;font-size:14px;font-weight:800;padding:5px 11px;border-radius:999px;background:var(--card-recessed);border:1px solid var(--border);color:' + (activeSession.timerSec <= 120 ? 'var(--red)' : 'var(--gold-bright)') + '">' + fmtTime(activeSession.timerSec) + '</span>'
+                ) : '') +
+              '</div>' +
+              '<div class="bar-row" style="margin-top:12px"><span>' + (isStrict ? ('Section Question ' + (activeSession.idx - curStage.startIdx + 1) + ' of ' + stageTotal + ' · Overall ' + (activeSession.idx + 1) + '/' + activeSession.pool.length) : ('Question ' + (activeSession.idx + 1) + ' of ' + activeSession.pool.length)) + '</span><span>Answered: ' + (isStrict ? (stageAnswered + '/' + stageTotal + ' (' + answeredCount + ' total)') : answeredCount) + '</span></div>' +
+              '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%"></div></div>' +
+            '</div>' +
+            '<div class="card">' +
+              '<div class="row-between" style="margin-bottom:4px">' +
+                '<span class="fact-badge" style="margin:0">' + esc(q.subtopic) + '</span>' +
+                '<span class="sec-sub" style="font-size:11.5px">' + esc(q.sourceTag) + '</span>' +
+              '</div>' +
+              (q.audioLines ? renderAudioBox(q, isStrict) : '') +
+              (q.passage ? '<div class="passage">' + esc(q.passage) + '</div>' : '') +
+              '<div class="q-stem">' + esc(q.question) + '</div>' +
+              q.options.map((opt, idx) => {
+                let cls = 'opt-btn';
+                let tag = '';
+                if (isStrict) {
+                  if (chosen === idx) { cls += ' selected'; tag = '<span>Selected</span>'; }
+                } else if (chosen !== undefined) {
+                  if (idx === q.correctIndex) { cls += ' correct'; tag = '<span>Correct</span>'; }
+                  else if (chosen === idx) { cls += ' wrong'; tag = '<span>Wrong</span>'; }
+                }
+                return '<button class="' + cls + '" onclick="selectOpt(' + idx + ')"><span><span class="opt-key">' + LETTERS[idx] + '</span>' + esc(opt) + '</span>' + tag + '</button>';
+              }).join('') +
+              (!isStrict && chosen !== undefined ? '<div class="exp-box"><strong>Explanation:</strong> ' + esc(q.explanation) + (q.explanationRomaji ? '<div style="margin-top:5px;font-size:12px;opacity:0.86">' + esc(q.explanationRomaji) + '</div>' : '') + '</div>' : '') +
+              '<div class="row-between" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border)">' +
+                '<button class="btn btn-outline" ' + (prevDisabled ? 'disabled' : '') + ' onclick="moveIdx(-1)">Previous</button>' +
+                '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
+                  (isStrict ? (
+                    (!isLastInStage ? '<button class="btn btn-navy" onclick="moveIdx(1)">Next Question →</button>' : '') +
+                    (isLastInStage || !curStage.isListening ? (
+                      '<button class="btn btn-emerald" onclick="advanceCbtStage()">' +
+                        (isFinalStage ? 'Submit IELTS Mock Test' : 'Complete Part ' + (activeSession.cbtStage + 1) + ' &amp; Continue →') +
+                      '</button>'
+                    ) : '')
+                  ) : (
+                    '<button class="btn btn-outline" onclick="finishSession()">Finish &amp; Review</button>' +
+                    (activeSession.idx < activeSession.pool.length - 1 ? '<button class="btn btn-navy" onclick="moveIdx(1)">Next</button>' : '')
+                  )) +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<aside class="card sidebar-sticky">' +
+            '<strong style="font-size:13.5px;color:var(--heading)">' + (isStrict ? 'CBT Exam Navigator' : 'Study Companion') + '</strong>' +
+            (isStrict ? (
+              '<div class="stat-strip" style="margin:10px 0 14px">' +
+                '<div><div class="sec-sub">In Part</div><div class="stat-val" style="color:var(--gold-bright)">' + stageAnswered + '/' + stageTotal + '</div></div>' +
+                '<div><div class="sec-sub">Total</div><div class="stat-val" style="color:var(--heading)">' + answeredCount + '/50</div></div>' +
+                '<div><div class="sec-sub">Part</div><div class="stat-val" style="color:var(--gold)">' + (activeSession.cbtStage + 1) + '/4</div></div>' +
+              '</div>'
+            ) : (
+              '<div class="stat-strip" style="margin:10px 0 14px">' +
+                '<div><div class="sec-sub">Correct</div><div class="stat-val" style="color:var(--emerald)">' + correctCount + '</div></div>' +
+                '<div><div class="sec-sub">Wrong</div><div class="stat-val" style="color:var(--red)">' + wrongCount + '</div></div>' +
+                '<div><div class="sec-sub">Left</div><div class="stat-val" style="color:var(--heading)">' + leftCount + '</div></div>' +
+              '</div>'
+            )) +
+            '<div class="sec-sub" style="font-weight:700">' + (isStrict ? ('Part ' + (activeSession.cbtStage + 1) + ' Questions (' + stageRangeText + ')') : 'Question Navigator') + '</div>' +
+            '<div class="nav-dots">' +
+              activeSession.pool.map((item, i) => {
+                if (isStrict && (i < curStage.startIdx || i > curStage.endIdx)) return '';
+                const a = ans[item.id];
+                let dCls = 'nav-dot';
+                let dotDisabled = false;
+                if (i === activeSession.idx) dCls += ' current';
+                if (isStrict) {
+                  if (a !== undefined) dCls += ' picked';
+                  if (curStage.isListening && i !== activeSession.idx) dotDisabled = true;
+                } else if (a !== undefined) {
+                  dCls += (a === item.correctIndex ? ' ok' : ' bad');
+                }
+                const dotNum = isStrict ? (i - curStage.startIdx + 1) : (i + 1);
+                return '<button class="' + dCls + '" ' + (dotDisabled ? 'disabled style="opacity:0.38;cursor:not-allowed"' : '') + ' onclick="jumpIdx(' + i + ')">' + dotNum + '</button>';
+              }).join('') +
+            '</div>' +
+            (isStrict ? (
+              '<div class="cbt-stage-list">' +
+                '<div class="sec-sub" style="font-weight:700;margin-bottom:2px">Exam Sections</div>' +
+                activeSession.stages.map((st, sIdx) => {
+                  const secObj = DATA.sections.find(x => x.id === st.sectionId);
+                  const stAns = activeSession.pool.slice(st.startIdx, st.endIdx + 1).filter(it => ans[it.id] !== undefined).length;
+                  const stTot = st.endIdx - st.startIdx + 1;
+                  const rowCls = sIdx === activeSession.cbtStage ? 'active' : (sIdx < activeSession.cbtStage ? 'locked' : '');
+                  return '<div class="cbt-stage-row ' + rowCls + '">' +
+                    '<span><strong>P' + (sIdx + 1) + ':</strong> ' + esc(secObj ? secObj.title.split('&')[0].trim() : st.sectionId) + '</span>' +
+                    '<span style="font-family:ui-monospace,monospace;font-weight:700">' + stAns + '/' + stTot + '</span>' +
+                  '</div>';
+                }).join('') +
+              '</div>'
+            ) : '') +
+          '</aside>' +
+        '</div>';
+    }
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

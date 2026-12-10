@@ -1,0 +1,86 @@
+export type CefrLevel = "A1" | "A2" | "B1" | "B2" | "C1" | "C2" | "C3";
+export type JlptLevel = CefrLevel | "N5" | "N4" | "N3";
+
+export type ExplanationLang = "all" | "en" | "ur" | "sd";
+
+export interface GrammarExample {
+  jp: string;
+  romaji: string;
+  en: string;
+  ur?: string;
+  sd?: string;
+}
+
+export interface GrammarExerciseItem {
+  jp: string;
+  en: string;
+  ur?: string;
+  sd?: string;
+  romaji?: string;
+  kind?: "exercise" | "homework";
+}
+
+export interface GrammarQuiz {
+  prompt: string;
+  promptEn: string;
+  options: string[];
+  correctIndex: number;
+  explanation: string;
+}
+
+export interface RawGrammarRule {
+  id: string;
+  level: JlptLevel;
+  lessonNumber: number;
+  unit: string;
+  pattern: string;
+  kana: string;
+  romaji: string;
+  meaning: string;
+  category: string;
+  verbForm?: string;
+  formLabel?: string;
+  formation: string;
+  explanation: string;
+  examples: GrammarExample[];
+  exercises?: GrammarExerciseItem[];
+  quiz: GrammarQuiz;
+}
+
+export interface GrammarTranslationUrSd {
+  meaningUr: string;
+  meaningSd: string;
+  explanationEn: string;
+  explanationUr: string;
+  explanationSd: string;
+  tipEn: string;
+  tipUr: string;
+  tipSd: string;
+}
+
+export interface GrammarFormAndExampleTrans {
+  verbForm: string;
+  examples: Array<{
+    ur: string;
+    sd: string;
+  }>;
+}
+
+export interface PureDefinitionEntry {
+  en: string;
+  ur: string;
+  sd: string;
+}
+
+export interface EnrichedGrammarRule extends RawGrammarRule {
+  meaningUr?: string;
+  explanationUr?: string;
+  meaningSd?: string;
+  explanationSd?: string;
+  tip?: string;
+  tipUr?: string;
+  tipSd?: string;
+  verbForm: string;
+  formLabel?: string;
+  exercises?: GrammarExerciseItem[];
+}
