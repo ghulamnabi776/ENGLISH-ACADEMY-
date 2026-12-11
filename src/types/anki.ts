@@ -129,6 +129,8 @@ export interface AnkiCard {
   onyomi?: string;
   kunyomi?: string;
   meaning: string;
+  explanation?: string;
+  romanUrduMeaning?: string;
   urduMeaning?: string;
   sindhiMeaning?: string;
   formation?: string;

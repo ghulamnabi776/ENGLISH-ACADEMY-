@@ -2968,6 +2968,15 @@ export function DokkaiStudio({
                       ) : null}
                     </div>
                     {(explanationLang === "all" || explanationLang === "ur") &&
+                      entry.meaningUrRo && (
+                        <div className="text-xs font-medium" style={{ color: "var(--lj-text)" }}>
+                          <span style={{ color: "var(--lj-accent)" }} className="font-semibold">
+                            Roman Urdu:{" "}
+                          </span>
+                          {entry.meaningUrRo}
+                        </div>
+                      )}
+                    {(explanationLang === "all" || explanationLang === "ur") &&
                       entry.urduMeaning && (
                         <div
                           dir="rtl"

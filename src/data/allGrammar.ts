@@ -9,6 +9,13 @@ import { ENGLISH_GRAMMAR_COMPENDIUM } from "./englishGrammarCompendium";
 import { ENGLISH_GRAMMAR_COMPLETE_PART1 } from "./englishGrammarCompletePart1";
 import { ENGLISH_GRAMMAR_COMPLETE_PART2 } from "./englishGrammarCompletePart2";
 import { ENGLISH_GRAMMAR_COMPLETE_PART3 } from "./englishGrammarCompletePart3";
+import { GRAMMAR_ROMAN_URDU_PART1 } from "./grammarRomanUrduPart1";
+import { GRAMMAR_ROMAN_URDU_PART2 } from "./grammarRomanUrduPart2";
+
+const GRAMMAR_ROMAN_URDU = {
+  ...GRAMMAR_ROMAN_URDU_PART1,
+  ...GRAMMAR_ROMAN_URDU_PART2,
+};
 
 const LEVEL_RANK: Record<string, number> = {
   A1: 1,
@@ -38,12 +45,18 @@ const COMBINED_RAW: EnrichedGrammarRule[] = [
   return a.lessonNumber - b.lessonNumber;
 });
 
-// Re-number sequentially 1..N per sorted CEFR order so lessons progress seamlessly A1 -> C3
+// Re-number sequentially 1..N per sorted CEFR order and enrich with Roman Urdu
 export const ALL_GRAMMAR_RULES: EnrichedGrammarRule[] = COMBINED_RAW.map(
-  (rule, idx) => ({
-    ...rule,
-    lessonNumber: idx + 1,
-  })
+  (rule, idx) => {
+    const ro = GRAMMAR_ROMAN_URDU[rule.id];
+    return {
+      ...rule,
+      lessonNumber: idx + 1,
+      meaningUrRo: rule.meaningUrRo || ro?.meaningUrRo,
+      explanationUrRo: rule.explanationUrRo || ro?.explanationUrRo,
+      tipUrRo: rule.tipUrRo || ro?.tipUrRo,
+    };
+  }
 );
 
 // Backward-compatible level slice exports for Anki decks and secondary consumers

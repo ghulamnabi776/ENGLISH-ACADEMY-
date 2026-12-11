@@ -78,8 +78,6 @@ export function buildOfflineStudyBookHtml(
             <div class="ex-jp">${convertFuriganaToRubyHtml(ex.jp)}</div>
             ${ex.romaji ? `<div class="ex-romaji">${escapeHtml(ex.romaji)}</div>` : ""}
             <div class="ex-en">${escapeHtml(ex.en)}</div>
-            ${ex.ur ? `<div class="ex-rtl" dir="rtl" lang="ur"><span class="tag-ur">اردو:</span> ${escapeHtml(ex.ur)}</div>` : ""}
-            ${ex.sd ? `<div class="ex-rtl" dir="rtl" lang="sd"><span class="tag-sd">سنڌي:</span> ${escapeHtml(ex.sd)}</div>` : ""}
           </div>`
         )
         .join("");
@@ -92,8 +90,6 @@ export function buildOfflineStudyBookHtml(
             <div class="ex-jp">${convertFuriganaToRubyHtml(ex.jp)}</div>
             ${ex.romaji ? `<div class="ex-romaji">${escapeHtml(ex.romaji)}</div>` : ""}
             ${ex.en ? `<div class="ex-en">${escapeHtml(ex.en)}</div>` : ""}
-            ${ex.ur ? `<div class="ex-rtl" dir="rtl" lang="ur"><span class="tag-ur">اردو:</span> ${escapeHtml(ex.ur)}</div>` : ""}
-            ${ex.sd ? `<div class="ex-rtl" dir="rtl" lang="sd"><span class="tag-sd">سنڌي:</span> ${escapeHtml(ex.sd)}</div>` : ""}
           </div>`
         )
         .join("");
@@ -105,17 +101,10 @@ export function buildOfflineStudyBookHtml(
         </div>
         <div class="rule-head">
           <h2>${escapeHtml(cleanPattern)}</h2>
-          <div class="rule-sub">${escapeHtml(rule.kana)} · ${escapeHtml(rule.romaji)}</div>
+          <div class="rule-sub">${escapeHtml(rule.kana)}${rule.romaji && rule.romaji !== rule.kana ? ` · ${escapeHtml(rule.romaji)}` : ""}</div>
         </div>
         <div class="meaning-en">${escapeHtml(rule.meaning)}</div>
-        ${rule.meaningUr ? `<div class="meaning-rtl" dir="rtl" lang="ur"><span class="tag-ur">اردو:</span> ${escapeHtml(rule.meaningUr)}</div>` : ""}
-        ${rule.meaningSd ? `<div class="meaning-rtl" dir="rtl" lang="sd"><span class="tag-sd">سنڌي:</span> ${escapeHtml(rule.meaningSd)}</div>` : ""}
-        <div class="section">
-          <div class="sec-label">Explanation &amp; Use</div>
-          <p class="exp-en">${escapeHtml(rule.explanation)}</p>
-          ${rule.explanationUr ? `<p class="exp-rtl" dir="rtl" lang="ur"><span class="tag-ur">اردو:</span> ${escapeHtml(rule.explanationUr)}</p>` : ""}
-          ${rule.explanationSd ? `<p class="exp-rtl" dir="rtl" lang="sd"><span class="tag-sd">سنڌي:</span> ${escapeHtml(rule.explanationSd)}</p>` : ""}
-        </div>
+        ${rule.meaningUrRo ? `<div class="ex-romaji" style="margin-top:6px;">Roman Urdu: ${escapeHtml(rule.meaningUrRo)}</div>` : ""}
         <div class="meta-grid">
           <div class="meta-box">
             <div class="sec-label">${escapeHtml(formLabel)}</div>
@@ -125,6 +114,12 @@ export function buildOfflineStudyBookHtml(
             <div class="sec-label">Grammar Pattern</div>
             <div class="jp-val">${escapeHtml(rule.formation)}</div>
           </div>
+        </div>
+        <div class="section">
+          <div class="sec-label">Rule Explanation (English &amp; Roman Urdu)</div>
+          <p class="exp-en">${escapeHtml(rule.explanation)}</p>
+          ${rule.explanationUrRo ? `<p class="exp-en" style="margin-top:8px;white-space:pre-line;"><strong>Roman Urdu:</strong>\n${escapeHtml(rule.explanationUrRo)}</p>` : ""}
+          ${rule.tipUrRo ? `<p class="exp-en" style="margin-top:6px;white-space:pre-line;"><strong>Tip:</strong> ${escapeHtml(rule.tipUrRo)}</p>` : ""}
         </div>
         <div class="section">
           <div class="sec-label">Examples (${rule.examples.length})</div>
@@ -235,7 +230,7 @@ export function buildOfflineStudyBookHtml(
     <header>
       <div class="brand"><span class="seal">EA</span> <span>English Academy · Offline Grammar Guide</span></div>
       <h1>${escapeHtml(title)}</h1>
-      <p class="subtitle">${rules.length} Grammar Rules · English · اردو · سنڌي · Exported on ${new Date().toLocaleDateString()}</p>
+      <p class="subtitle">${rules.length} Grammar Rules · English &amp; Roman Urdu · Exported on ${new Date().toLocaleDateString()}</p>
     </header>
     ${cardsHtml}
   </div>
@@ -511,7 +506,7 @@ export async function downloadProgramPackageZip(
     "- css/studio.css                  : All English Academy theme & component styles",
     "- js/studio.js                    : All interactive grammar, quiz, flashcards, reading & listening logic + data",
     "- english-academy-offline.html    : Single-file portable interactive app (open in any browser)",
-    "- english-academy-grammar-book.html : Printable IELTS A1–C3 grammar reference (English, Urdu, Sindhi)",
+    "- english-academy-grammar-book.html : Printable IELTS A1–C3 grammar reference (English & Roman Urdu)",
     "- english-academy-backup.json     : Full structured grammar rules & your study progress",
     "- subapps/bunpou-studio.html      : Standalone Grammar Studio sub-app",
     "- subapps/core2000.html           : Standalone Vocabulary 5000 Lexicon sub-app",

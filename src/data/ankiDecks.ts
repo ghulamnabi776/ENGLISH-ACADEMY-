@@ -74,6 +74,7 @@ function buildCore2000Cards(): AnkiCard[] {
       reading: parsed.ipa || meta || word,
       romaji: `${parsed.pos} · ${parsed.cefr}`,
       meaning: meaning || dictHit?.meaning || word,
+      romanUrduMeaning: dictHit?.meaningUrRo,
       urduMeaning: dictHit?.urduMeaning,
       sindhiMeaning: dictHit?.sindhiMeaning,
       pos: `${parsed.pos} · #${num}`,
@@ -102,6 +103,7 @@ function buildAcademicLexiconCards(): AnkiCard[] {
       reading: parsed.ipa || meta,
       romaji: `${parsed.pos} · ${parsed.cefr}`,
       meaning,
+      romanUrduMeaning: dictHit?.meaningUrRo,
       urduMeaning: dictHit?.urduMeaning,
       sindhiMeaning: dictHit?.sindhiMeaning,
       pos: `${parsed.pos} · ${parsed.cefr}`,
@@ -133,8 +135,21 @@ function buildGrammarCards(tier: "foundation" | "advanced", deckId: string): Ank
       reading: rule.kana,
       romaji: rule.romaji,
       meaning: rule.meaning,
-      urduMeaning: rule.meaningUr || rule.explanationUr,
-      sindhiMeaning: rule.meaningSd || rule.explanationSd,
+      explanation: [
+        rule.meaningUrRo ? `Roman Urdu: ${rule.meaningUrRo}` : "",
+        rule.explanation,
+        rule.explanationUrRo ? `Rule Explanation (Roman Urdu): ${rule.explanationUrRo}` : "",
+        rule.tipUrRo
+          ? `Tip (Roman Urdu): ${rule.tipUrRo}`
+          : rule.tip
+            ? `Note: ${rule.tip}`
+            : "",
+      ]
+        .filter(Boolean)
+        .join("\n\n"),
+      romanUrduMeaning: rule.meaningUrRo,
+      urduMeaning: undefined,
+      sindhiMeaning: undefined,
       formation: rule.formation || rule.verbForm,
       exampleJp: ex ? stripFuriganaBrackets(ex.jp) : undefined,
       exampleRomaji: ex?.romaji,
@@ -155,6 +170,7 @@ function buildReadingVocabCards(): AnkiCard[] {
     if (seen.has(key)) continue;
     seen.add(key);
 
+    const dictHit = lookupBuiltInWord(item.w);
     cards.push({
       id: `reading-vocab-${i}`,
       deckId: "n4-vocab",
@@ -162,6 +178,7 @@ function buildReadingVocabCards(): AnkiCard[] {
       reading: item.r,
       romaji: item.pos || "IELTS Reading",
       meaning: item.en,
+      romanUrduMeaning: dictHit?.meaningUrRo,
       urduMeaning: item.ur,
       sindhiMeaning: item.sd,
       pos: item.pos || "Vocabulary",

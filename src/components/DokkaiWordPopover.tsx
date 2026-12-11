@@ -414,6 +414,21 @@ export function DokkaiWordPopover({
               <div className="text-sm font-bold leading-snug">
                 {entry.meaning}
               </div>
+              {(explanationLang === "all" || explanationLang === "ur") &&
+                entry.meaningUrRo && (
+                  <div
+                    className="text-xs font-medium leading-relaxed"
+                    style={{ color: "var(--lj-text)" }}
+                  >
+                    <span
+                      className="text-[10px] font-bold uppercase tracking-wider mr-1.5"
+                      style={{ color: "var(--lj-accent)" }}
+                    >
+                      Roman Urdu:
+                    </span>
+                    {entry.meaningUrRo}
+                  </div>
+                )}
               {showUrdu && entry.urduMeaning && (
                 <div
                   dir="rtl"
@@ -438,14 +453,6 @@ export function DokkaiWordPopover({
                   }}
                 >
                   سنڌي: {entry.sindhiMeaning}
-                </div>
-              )}
-              {entry.meaningUrRo && (
-                <div
-                  className="text-[11px]"
-                  style={{ color: "var(--lj-muted)" }}
-                >
-                  Roman Urdu: {entry.meaningUrRo}
                 </div>
               )}
             </>

@@ -50,11 +50,10 @@ function buildCompactDataset(payload: OfflineStudioPayload) {
       kana: r.kana,
       romaji: r.romaji,
       meaning: r.meaning,
-      meaningUr: r.meaningUr || "",
-      meaningSd: r.meaningSd || "",
+      meaningUrRo: r.meaningUrRo || "",
       explanation: r.explanation,
-      explanationUr: r.explanationUr || "",
-      explanationSd: r.explanationSd || "",
+      explanationUrRo: r.explanationUrRo || "",
+      tipUrRo: r.tipUrRo || "",
       formation: r.formation,
       verbForm: r.verbForm || "",
       formLabel: r.formLabel || "Form of Verb",
@@ -938,8 +937,7 @@ const OFFLINE_STUDIO_JS_BODY = `
     var mastered = isMastered(r.id);
     var selected = isPracticeSelected(r.id);
     var showEn = state.lang === "all" || state.lang === "en";
-    var showUr = state.lang === "all" || state.lang === "ur";
-    var showSd = state.lang === "all" || state.lang === "sd";
+    var showRo = state.lang !== "en";
 
     var exHtml = (r.examples || []).map(function (ex) {
       return (
@@ -950,8 +948,6 @@ const OFFLINE_STUDIO_JS_BODY = `
           '</div>' +
           (ex.romaji ? '<div class="ns-sub">' + esc(ex.romaji) + '</div>' : '') +
           (showEn && ex.en ? '<div style="font-size:13px;margin-top:2px;">' + esc(ex.en) + '</div>' : '') +
-          (showUr && ex.ur ? '<div class="ns-rtl" dir="rtl" lang="ur">' + esc(ex.ur) + '</div>' : '') +
-          (showSd && ex.sd ? '<div class="ns-rtl" dir="rtl" lang="sd">' + esc(ex.sd) + '</div>' : '') +
         '</div>'
       );
     }).join("");
@@ -972,8 +968,6 @@ const OFFLINE_STUDIO_JS_BODY = `
               '</div>' +
               (ex.romaji ? '<div class="ns-sub">' + esc(ex.romaji) + '</div>' : '') +
               (showEn && ex.en ? '<div style="font-size:13px;margin-top:2px;">' + esc(ex.en) + '</div>' : '') +
-              (showUr && ex.ur ? '<div class="ns-rtl" dir="rtl" lang="ur">' + esc(ex.ur) + '</div>' : '') +
-              (showSd && ex.sd ? '<div class="ns-rtl" dir="rtl" lang="sd">' + esc(ex.sd) + '</div>' : '') +
             '</div>'
           );
         }).join("")
@@ -990,19 +984,18 @@ const OFFLINE_STUDIO_JS_BODY = `
         '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">' +
           '<div>' +
             '<h3 class="ns-pattern">' + esc(cleanPat) + '</h3>' +
-            '<div class="ns-sub">' + esc(r.kana) + ' · ' + esc(r.romaji) + '</div>' +
+            '<div class="ns-sub">' + esc(r.kana) + '</div>' +
           '</div>' +
           '<button type="button" class="ns-btn-sm" data-speak="' + esc(cleanPat) + '">Listen</button>' +
         '</div>' +
         (showEn ? '<div class="ns-meaning">' + esc(r.meaning) + '</div>' : '') +
-        (showUr && r.meaningUr ? '<div class="ns-rtl" dir="rtl" lang="ur">' + esc(r.meaningUr) + '</div>' : '') +
-        (showSd && r.meaningSd ? '<div class="ns-rtl" dir="rtl" lang="sd">' + esc(r.meaningSd) + '</div>' : '') +
+        (showRo && r.meaningUrRo ? '<div style="font-size:13px;font-weight:600;margin-top:4px;">Roman Urdu: ' + esc(r.meaningUrRo) + '</div>' : '') +
         '<div class="ns-box">' +
           '<div class="ns-pre"><strong>' + esc(formLbl) + ':</strong>\n' + esc(r.verbForm || r.formation) + '</div>' +
           '<div class="ns-pre" style="margin-top:6px;"><strong>Grammar Pattern:</strong>\n' + esc(r.formation) + '</div>' +
           (showEn ? '<p style="margin:6px 0 0;white-space:pre-line;">' + esc(r.explanation) + '</p>' : '') +
-          (showUr && r.explanationUr ? '<p class="ns-rtl" dir="rtl" lang="ur" style="margin:4px 0 0;white-space:pre-line;">' + esc(r.explanationUr) + '</p>' : '') +
-          (showSd && r.explanationSd ? '<p class="ns-rtl" dir="rtl" lang="sd" style="margin:4px 0 0;white-space:pre-line;">' + esc(r.explanationSd) + '</p>' : '') +
+          (showRo && r.explanationUrRo ? '<p style="margin:8px 0 0;white-space:pre-line;"><strong>Roman Urdu:</strong> ' + esc(r.explanationUrRo) + '</p>' : '') +
+          (showRo && r.tipUrRo ? '<p style="margin:6px 0 0;font-size:12px;"><strong>Tip:</strong> ' + esc(r.tipUrRo) + '</p>' : '') +
         '</div>' +
         '<div><div class="ns-ex-sec-title">Examples (' + (r.examples ? r.examples.length : 0) + ')</div>' + exHtml + exerHtml + '</div>' +
         '<div class="ns-actions">' +

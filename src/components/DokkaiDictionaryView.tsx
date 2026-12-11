@@ -456,6 +456,15 @@ export function DokkaiDictionaryView({
                     </div>
                     <div className="text-xs font-semibold">{resEntry.meaning}</div>
                     {(explanationLang === "all" || explanationLang === "ur") &&
+                      resEntry.meaningUrRo && (
+                        <div className="text-xs font-medium" style={{ color: "var(--lj-text)" }}>
+                          <span style={{ color: "var(--lj-accent)" }} className="font-semibold">
+                            Roman Urdu:{" "}
+                          </span>
+                          {resEntry.meaningUrRo}
+                        </div>
+                      )}
+                    {(explanationLang === "all" || explanationLang === "ur") &&
                       resEntry.urduMeaning && (
                         <div
                           dir="rtl"
@@ -555,6 +564,13 @@ export function DokkaiDictionaryView({
                   <div className="text-xs truncate" style={{ color: "var(--lj-muted)" }}>
                     {entry.meaning}
                   </div>
+                  {(explanationLang === "all" || explanationLang === "ur") &&
+                    entry.meaningUrRo && (
+                      <div className="text-[11px] truncate font-medium" style={{ color: "var(--lj-text)" }}>
+                        <span style={{ color: "var(--lj-accent)" }}>Roman: </span>
+                        {entry.meaningUrRo}
+                      </div>
+                    )}
                 </div>
                 <button
                   type="button"
@@ -796,6 +812,18 @@ export function DokkaiDictionaryView({
                           {entry.meaning}
                         </div>
                       )}
+                      {(explanationLang === "all" || explanationLang === "ur") &&
+                        entry.meaningUrRo && (
+                          <div
+                            className="text-xs font-medium leading-relaxed"
+                            style={{ color: "var(--lj-text)" }}
+                          >
+                            <span style={{ color: "var(--lj-accent)" }} className="font-semibold">
+                              Roman Urdu:{" "}
+                            </span>
+                            {entry.meaningUrRo}
+                          </div>
+                        )}
                       {showUrdu && entry.urduMeaning && (
                         <div
                           dir="rtl"
@@ -820,14 +848,6 @@ export function DokkaiDictionaryView({
                           }}
                         >
                           سنڌي: {entry.sindhiMeaning}
-                        </div>
-                      )}
-                      {entry.meaningUrRo && (
-                        <div
-                          className="text-[11px]"
-                          style={{ color: "var(--lj-muted)" }}
-                        >
-                          Roman Urdu: {entry.meaningUrRo}
                         </div>
                       )}
                       {!showEnglish && !showUrdu && !showSindhi && (

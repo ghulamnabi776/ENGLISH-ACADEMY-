@@ -8,6 +8,7 @@ export interface GrammarExample {
   romaji: string;
   en: string;
   ur?: string;
+  urRo?: string;
   sd?: string;
 }
 
@@ -74,11 +75,14 @@ export interface PureDefinitionEntry {
 
 export interface EnrichedGrammarRule extends RawGrammarRule {
   meaningUr?: string;
+  meaningUrRo?: string;
   explanationUr?: string;
+  explanationUrRo?: string;
   meaningSd?: string;
   explanationSd?: string;
   tip?: string;
   tipUr?: string;
+  tipUrRo?: string;
   tipSd?: string;
   verbForm: string;
   formLabel?: string;

@@ -2,6 +2,10 @@ import {
   lookupBuiltInWord,
   type PassageDictEntry,
 } from "../data/dokkaiDictionary";
+import {
+  VOCAB_ROMAN_URDU_BY_ID,
+  VOCAB_ROMAN_URDU_BY_WORD,
+} from "../data/vocabRomanUrduMap";
 import type { DokkaiKanjiInfo } from "../data/dokkaiKanjiBank";
 import { stripFuriganaBrackets } from "./speech";
 import {
@@ -154,6 +158,12 @@ export async function lookupWordOnline(
           reading: cached.reading,
           romaji: cached.romaji,
           meaning: cached.meaning,
+          meaningUrRo:
+            builtIn?.meaningUrRo ||
+            (typeof builtIn?.coreId === "number"
+              ? VOCAB_ROMAN_URDU_BY_ID[builtIn.coreId]
+              : undefined) ||
+            VOCAB_ROMAN_URDU_BY_WORD[cached.word.toLowerCase()],
           urduMeaning: cached.urduMeaning,
           sindhiMeaning: cached.sindhiMeaning,
           scriptType: builtIn?.cefr || "Online",
@@ -233,6 +243,12 @@ export async function lookupWordOnline(
           reading: ipaOut,
           romaji: romajiLabel,
           meaning: finalMeaning,
+          meaningUrRo:
+            builtIn?.meaningUrRo ||
+            (typeof builtIn?.coreId === "number"
+              ? VOCAB_ROMAN_URDU_BY_ID[builtIn.coreId]
+              : undefined) ||
+            VOCAB_ROMAN_URDU_BY_WORD[wordOut.toLowerCase()],
           urduMeaning,
           sindhiMeaning,
           scriptType: builtIn?.cefr || "Online",

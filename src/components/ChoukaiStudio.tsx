@@ -4414,6 +4414,18 @@ export function ChoukaiStudio({
                               {item.meaning || "Tap word for details / add custom meaning"}
                             </div>
 
+                            {item.meaningUrRo && (
+                              <div
+                                className="text-xs font-medium leading-relaxed"
+                                style={{ color: "var(--lj-text)" }}
+                              >
+                                <span style={{ color: "var(--lj-accent)" }} className="font-semibold">
+                                  Roman Urdu:{" "}
+                                </span>
+                                {item.meaningUrRo}
+                              </div>
+                            )}
+
                             {item.urduMeaning && (
                               <div
                                 dir="rtl"
@@ -4733,6 +4745,14 @@ export function ChoukaiStudio({
                         <div className="text-xs font-semibold">
                           {item.meaning}
                         </div>
+                        {item.meaningUrRo && (
+                          <div className="text-xs font-medium" style={{ color: "var(--lj-text)" }}>
+                            <span style={{ color: "var(--lj-accent)" }} className="font-semibold">
+                              Roman Urdu:{" "}
+                            </span>
+                            {item.meaningUrRo}
+                          </div>
+                        )}
                         {item.urduMeaning && (
                           <div
                             dir="rtl"

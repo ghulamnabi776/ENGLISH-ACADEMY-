@@ -2632,6 +2632,9 @@ export function AnkiStudio({
                   </span>
                 )}
                 {!answerShown &&
+                  !currentCard.id.startsWith("grammar-") &&
+                  currentCard.deckId !== "jlpt-n4-grammar" &&
+                  currentCard.deckId !== "jlpt-n5-grammar" &&
                   currentCard.reading &&
                   currentCard.reading !== currentCard.front && (
                     <button
@@ -2795,30 +2798,41 @@ export function AnkiStudio({
                             className="w-full"
                           />
                         </div>
-                      ) : (
-                        <>
-                          {/* Furigana above headword (matches screenshot: しん above 信じる) */}
-                          {(answerShown || showFrontReading) &&
-                            currentCard.reading &&
-                            currentCard.reading !== currentCard.front && (
-                              <p className="mb-0.5 [font-family:'Noto_Serif_JP','Hiragino_Mincho_ProN','Yu_Mincho','MS_PMincho',Georgia,serif] text-[18px] sm:text-[20px] font-normal tracking-[0.06em] text-[#F3F4F6]">
-                                {currentCard.reading}
+                      ) : (() => {
+                        const isGrammarCard =
+                          currentCard.id.startsWith("grammar-") ||
+                          currentCard.deckId === "jlpt-n4-grammar" ||
+                          currentCard.deckId === "jlpt-n5-grammar";
+                        return (
+                          <>
+                            {!isGrammarCard &&
+                              (answerShown || showFrontReading) &&
+                              currentCard.reading &&
+                              currentCard.reading !== currentCard.front && (
+                                <p className="mb-0.5 [font-family:'Noto_Serif_JP','Hiragino_Mincho_ProN','Yu_Mincho','MS_PMincho',Georgia,serif] text-[18px] sm:text-[20px] font-normal tracking-[0.06em] text-[#F3F4F6]">
+                                  {currentCard.reading}
+                                </p>
+                              )}
+
+                            {/* Clean Front Headword / Grammar Pattern Name */}
+                            <div
+                              className={
+                                isGrammarCard
+                                  ? "text-[26px] sm:text-[32px] font-semibold tracking-[-0.01em] text-white leading-[1.3] break-words whitespace-pre-wrap max-w-xl"
+                                  : "[font-family:'Noto_Serif_JP','Hiragino_Mincho_ProN','Yu_Mincho','MS_PMincho',Georgia,serif] text-[42px] sm:text-[52px] font-normal tracking-[0.01em] text-white leading-[1.2] break-words whitespace-pre-wrap max-w-xl"
+                              }
+                            >
+                              <AnkiRichText text={currentCard.front} />
+                            </div>
+
+                            {!isGrammarCard && posLabel && (
+                              <p className="mt-2.5 text-[14.5px] font-medium text-[#F3F4F6]">
+                                {posLabel}
                               </p>
                             )}
-
-                          {/* Front Headword in Japanese Mincho Serif */}
-                          <div className="[font-family:'Noto_Serif_JP','Hiragino_Mincho_ProN','Yu_Mincho','MS_PMincho',Georgia,serif] text-[42px] sm:text-[52px] font-normal tracking-[0.01em] text-white leading-[1.2] break-words whitespace-pre-wrap max-w-xl">
-                            <AnkiRichText text={currentCard.front} />
-                          </div>
-
-                          {/* Part of speech / formation above divider */}
-                          {posLabel && (
-                            <p className="mt-2.5 text-[14.5px] font-medium text-[#F3F4F6]">
-                              {posLabel}
-                            </p>
-                          )}
-                        </>
-                      )}
+                          </>
+                        );
+                      })()}
 
                       {/* Attached Image / Audio Media (not already rendered inline in template) */}
                       {extraAttachedMedia.length > 0 && (
@@ -2959,9 +2973,24 @@ export function AnkiStudio({
                           {!useTemplateRenderer && (
                             <>
                               {/* Bold White Centered Meaning */}
-                              <div className="text-[26px] sm:text-[30px] font-bold text-white leading-[1.24] tracking-[-0.01em] whitespace-pre-wrap max-w-lg">
+                              <div className="text-[22px] sm:text-[26px] font-bold text-white leading-[1.3] tracking-[-0.01em] whitespace-pre-wrap max-w-lg">
                                 <AnkiRichText text={currentCard.meaning} />
                               </div>
+
+                              {currentCard.explanation && (
+                                <p className="mt-2.5 text-[14px] sm:text-[15px] text-[#D1D5DB] leading-relaxed whitespace-pre-wrap max-w-lg">
+                                  {currentCard.explanation}
+                                </p>
+                              )}
+
+                              {currentCard.formation &&
+                                (currentCard.id.startsWith("grammar-") ||
+                                  currentCard.deckId === "jlpt-n4-grammar" ||
+                                  currentCard.deckId === "jlpt-n5-grammar") && (
+                                  <p className="mt-2 font-[var(--font-mono)] text-[12.5px] text-[#93C5FD] max-w-lg">
+                                    {currentCard.formation}
+                                  </p>
+                                )}
 
                               {(showRomaji || store.settings.showRomaji) &&
                                 currentCard.romaji && (
@@ -2970,6 +2999,12 @@ export function AnkiStudio({
                                   </p>
                                 )}
                             </>
+                          )}
+
+                          {showUrdu && currentCard.romanUrduMeaning && (
+                            <p className="mt-2 text-[15px] font-medium text-[#93C5FD] max-w-lg">
+                              Roman Urdu: {currentCard.romanUrduMeaning}
+                            </p>
                           )}
 
                           {showUrdu && currentCard.urduMeaning && (

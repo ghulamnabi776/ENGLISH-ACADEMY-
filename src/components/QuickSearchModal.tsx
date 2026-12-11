@@ -116,6 +116,11 @@ export function QuickSearchModal({
                   <div className="text-xs" style={{ color: "var(--lj-muted)" }}>
                     {rule.meaning}
                   </div>
+                  {rule.meaningUrRo && (
+                    <div className="text-[11px] font-medium" style={{ color: "var(--lj-accent)" }}>
+                      {rule.meaningUrRo}
+                    </div>
+                  )}
                 </div>
                 <span
                   style={{
