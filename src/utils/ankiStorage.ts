@@ -167,7 +167,7 @@ export const DEFAULT_ANKI_SETTINGS: AnkiSettings = {
 
 export function createDefaultAnkiStore(now: number = Date.now()): AnkiStore {
   return {
-    version: 2,
+    version: 3,
     activeDeckId: "core-2000",
     customDecks: [],
     deletedBuiltInDeckIds: [],
@@ -259,15 +259,19 @@ export function loadAnkiStore(now: number = Date.now()): AnkiStore {
       (m) => m.id === "model-core2000"
     );
     const upgradedSavedTypes = savedNoteTypes.map((m) => {
-      if (
-        m.id === "model-core2000" &&
-        core2000Default &&
-        m.templates[0]?.qfmt.startsWith("{{#Vocabulary-Furigana}}")
-      ) {
+      if (m.id === "model-core2000" && core2000Default) {
+        const shouldUpgradeTemplates = m.templates[0]?.qfmt.startsWith(
+          "{{#Vocabulary-Furigana}}"
+        );
         return {
           ...m,
-          templates: core2000Default.templates.map((t) => ({ ...t })),
-          css: core2000Default.css,
+          name: m.name === "Vocabulary 5000" ? "5000 Core" : m.name,
+          ...(shouldUpgradeTemplates
+            ? {
+                templates: core2000Default.templates.map((t) => ({ ...t })),
+                css: core2000Default.css,
+              }
+            : {}),
         };
       }
       return m;
@@ -281,15 +285,66 @@ export function loadAnkiStore(now: number = Date.now()): AnkiStore {
     }));
     const noteTypes = [...missingBuiltInTypes, ...upgradedSavedTypes];
 
+    const removedLegacyBuiltInIds = new Set([
+      "jlpt-n4",
+      "jlpt-n4-grammar",
+      "jlpt-n5-grammar",
+      "n4-vocab",
+    ]);
+    const needsV3Migration = (parsed.version ?? 0) < 3;
+
+    let deletedBuiltInDeckIds = Array.isArray(parsed.deletedBuiltInDeckIds)
+      ? parsed.deletedBuiltInDeckIds.filter(
+          (id) => !removedLegacyBuiltInIds.has(id)
+        )
+      : [];
+    if (needsV3Migration) {
+      deletedBuiltInDeckIds = deletedBuiltInDeckIds.filter(
+        (id) => id !== "core-2000"
+      );
+    }
+
+    const deckOverrides = { ...(parsed.deckOverrides || {}) };
+    for (const oldId of removedLegacyBuiltInIds) {
+      delete deckOverrides[oldId];
+    }
+    if (needsV3Migration && deckOverrides["core-2000"]) {
+      const ov = { ...deckOverrides["core-2000"] };
+      if (ov.name === "Vocabulary 5000" || ov.name === "Core 2000") {
+        delete ov.name;
+      }
+      if (typeof ov.description === "string") {
+        delete ov.description;
+      }
+      deckOverrides["core-2000"] = ov;
+    }
+
+    const customDecks = Array.isArray(parsed.customDecks)
+      ? parsed.customDecks
+      : [];
+    const pinnedDeckIds = Array.isArray(parsed.pinnedDeckIds)
+      ? parsed.pinnedDeckIds.filter((id) => !removedLegacyBuiltInIds.has(id))
+      : [];
+
+    const validDeckIds = new Set([
+      ...BUILTIN_ANKI_DECKS.map((d) => d.id),
+      ...customDecks.map((d) => d.id),
+    ]);
+    const rawActiveDeckId = parsed.activeDeckId || "core-2000";
+    const activeDeckId =
+      removedLegacyBuiltInIds.has(rawActiveDeckId) ||
+      !validDeckIds.has(rawActiveDeckId)
+        ? "core-2000"
+        : rawActiveDeckId;
+
     const merged: AnkiStore = {
       ...base,
       ...parsed,
-      version: 2,
-      customDecks: Array.isArray(parsed.customDecks) ? parsed.customDecks : [],
-      deletedBuiltInDeckIds: Array.isArray(parsed.deletedBuiltInDeckIds)
-        ? parsed.deletedBuiltInDeckIds
-        : [],
-      deckOverrides: parsed.deckOverrides || {},
+      version: 3,
+      activeDeckId,
+      customDecks,
+      deletedBuiltInDeckIds,
+      deckOverrides,
       presets,
       noteTypes,
       customNotes: Array.isArray(parsed.customNotes) ? parsed.customNotes : [],
@@ -305,9 +360,7 @@ export function loadAnkiStore(now: number = Date.now()): AnkiStore {
       todayReviewLimitByDeck: parsed.todayReviewLimitByDeck || {},
       studyAheadByDeck: parsed.studyAheadByDeck || {},
       backups: Array.isArray(parsed.backups) ? parsed.backups : [],
-      pinnedDeckIds: Array.isArray(parsed.pinnedDeckIds)
-        ? parsed.pinnedDeckIds
-        : [],
+      pinnedDeckIds,
       settings: {
         ...DEFAULT_ANKI_SETTINGS,
         ...(parsed.settings || {}),
@@ -1627,7 +1680,9 @@ export function buildEditableFieldsForCard(
       "Sentence-English": card.exampleEn || "",
       "Sentence-Clozed": "",
       "Sentence-Audio": "",
-      Notes: [card.urduMeaning, card.sindhiMeaning].filter(Boolean).join(" · "),
+      Notes: [card.romanUrduMeaning, card.urduMeaning, card.sindhiMeaning]
+        .filter(Boolean)
+        .join(" · "),
       "Core-Index": coreIdx,
       "Optimized-Sent-Index": coreIdx,
       Frequency: coreIdx,

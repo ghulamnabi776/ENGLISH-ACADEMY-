@@ -15,7 +15,7 @@ export const DEFAULT_ANKI_CARD_CSS = `.card {
 export const BUILTIN_NOTE_TYPES: AnkiNoteType[] = [
   {
     id: "model-core2000",
-    name: "Vocabulary 5000",
+    name: "5000 Core",
     kind: "japanese",
     isBuiltIn: true,
     fields: [

@@ -230,7 +230,7 @@ export interface AnkiSettings {
 }
 
 export interface AnkiStore {
-  version: 2;
+  version: 2 | 3;
   activeDeckId: string;
   customDecks: AnkiDeckMeta[];
   deletedBuiltInDeckIds: string[];

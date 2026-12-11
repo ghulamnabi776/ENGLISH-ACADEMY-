@@ -2633,8 +2633,6 @@ export function AnkiStudio({
                 )}
                 {!answerShown &&
                   !currentCard.id.startsWith("grammar-") &&
-                  currentCard.deckId !== "jlpt-n4-grammar" &&
-                  currentCard.deckId !== "jlpt-n5-grammar" &&
                   currentCard.reading &&
                   currentCard.reading !== currentCard.front && (
                     <button
@@ -2642,7 +2640,13 @@ export function AnkiStudio({
                       onClick={() => setShowFrontReading((v) => !v)}
                       className="text-[11px] text-[#6B7280] hover:text-white cursor-pointer"
                     >
-                      {showFrontReading ? "Hide Furigana" : "Show Furigana"}
+                      {isJapaneseCardText(currentCard.front)
+                        ? showFrontReading
+                          ? "Hide Furigana"
+                          : "Show Furigana"
+                        : showFrontReading
+                          ? "Hide Phonetics"
+                          : "Show Phonetics"}
                     </button>
                   )}
                 <button
@@ -2800,9 +2804,7 @@ export function AnkiStudio({
                         </div>
                       ) : (() => {
                         const isGrammarCard =
-                          currentCard.id.startsWith("grammar-") ||
-                          currentCard.deckId === "jlpt-n4-grammar" ||
-                          currentCard.deckId === "jlpt-n5-grammar";
+                          currentCard.id.startsWith("grammar-");
                         return (
                           <>
                             {!isGrammarCard &&
@@ -2984,9 +2986,7 @@ export function AnkiStudio({
                               )}
 
                               {currentCard.formation &&
-                                (currentCard.id.startsWith("grammar-") ||
-                                  currentCard.deckId === "jlpt-n4-grammar" ||
-                                  currentCard.deckId === "jlpt-n5-grammar") && (
+                                currentCard.id.startsWith("grammar-") && (
                                   <p className="mt-2 font-[var(--font-mono)] text-[12.5px] text-[#93C5FD] max-w-lg">
                                     {currentCard.formation}
                                   </p>
@@ -3027,32 +3027,45 @@ export function AnkiStudio({
 
                           {!useTemplateRenderer && (
                             <>
-                              {/* Large Centered Japanese Mincho Example Sentence */}
-                              {currentCard.exampleJp && (
+                              {/* Example Sentence (bilingual or English) */}
+                              {(currentCard.exampleJp || currentCard.exampleEn) && (
                                 <div className="mt-4 w-full max-w-lg text-center">
-                                  <button
-                                    type="button"
-                                    onClick={(e) => {
-                                      e.stopPropagation();
-                                      speakJapanese(
-                                        currentCard.exampleJp || "",
-                                        speechRate
-                                      );
-                                    }}
-                                    title="Tap to listen to example"
-                                    className="[font-family:'Noto_Serif_JP','Hiragino_Mincho_ProN','Yu_Mincho','MS_PMincho',Georgia,serif] text-[26px] sm:text-[32px] font-normal text-white leading-[1.45] hover:text-[#E5E7EB] transition-colors cursor-pointer"
-                                  >
-                                    {currentCard.exampleJp}
-                                  </button>
+                                  {currentCard.exampleJp && (
+                                    <button
+                                      type="button"
+                                      onClick={(e) => {
+                                        e.stopPropagation();
+                                        speakJapanese(
+                                          currentCard.exampleJp || "",
+                                          speechRate
+                                        );
+                                      }}
+                                      title="Tap to listen to example"
+                                      className="[font-family:'Noto_Serif_JP','Hiragino_Mincho_ProN','Yu_Mincho','MS_PMincho',Georgia,serif] text-[26px] sm:text-[32px] font-normal text-white leading-[1.45] hover:text-[#E5E7EB] transition-colors cursor-pointer"
+                                    >
+                                      {currentCard.exampleJp}
+                                    </button>
+                                  )}
                                   {currentCard.exampleRomaji && (
                                     <p className="mt-1 text-xs text-[#9AA0A6]">
                                       {currentCard.exampleRomaji}
                                     </p>
                                   )}
                                   {currentCard.exampleEn && (
-                                    <p className="mt-2.5 text-[16.5px] sm:text-[18px] font-semibold text-[#F3F4F6] leading-snug">
-                                      {currentCard.exampleEn}
-                                    </p>
+                                    <button
+                                      type="button"
+                                      onClick={(e) => {
+                                        e.stopPropagation();
+                                        speakJapanese(
+                                          currentCard.exampleEn || "",
+                                          speechRate
+                                        );
+                                      }}
+                                      title="Tap to listen to example"
+                                      className="mt-2.5 text-[16px] sm:text-[17.5px] font-medium text-[#E5E7EB] leading-snug hover:text-white transition-colors cursor-pointer"
+                                    >
+                                      “{currentCard.exampleEn}”
+                                    </button>
                                   )}
                                 </div>
                               )}
@@ -4253,7 +4266,7 @@ export function AnkiStudio({
                 required
                 value={filteredQuery}
                 onChange={(e) => setFilteredQuery(e.target.value)}
-                placeholder='e.g. deck:"Vocabulary 5000" is:new'
+                placeholder='e.g. deck:"5000 Core" is:new'
                 className="w-full rounded-xl border border-white/10 bg-[#1A1E26] px-3 py-2 text-sm text-white"
               />
               <div className="mt-2 flex flex-wrap gap-1.5">
@@ -4261,7 +4274,7 @@ export function AnkiStudio({
                   "is:due",
                   "is:new",
                   "prop:lapses>=1",
-                  'deck:"Vocabulary 5000" is:new',
+                  'deck:"5000 Core" is:new',
                   "flag:1",
                 ].map((q) => (
                   <button
@@ -4853,7 +4866,7 @@ export function AnkiStudio({
               autoFocus
               value={editTagsInput}
               onChange={(e) => setEditTagsInput(e.target.value)}
-              placeholder="e.g. jlpt-n4 verb core2000"
+              placeholder="e.g. verb core5000 ielts"
               className="w-full rounded-xl border border-white/15 bg-[#131417] px-3.5 py-2.5 text-sm text-white placeholder-[#6B7280] focus:border-[#4BA3E3] focus:outline-none"
             />
             <p className="text-xs text-[#9AA0A6]">

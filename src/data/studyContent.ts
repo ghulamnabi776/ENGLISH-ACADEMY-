@@ -63,11 +63,11 @@ export const TANGO_SUBAPPS: TangoSubAppMeta[] = [
     id: "anki",
     title: "ANKI",
     jp: "SPACED REPETITION · SRS",
-    subtitle: "Decks · Spaced repetition & card browser",
+    subtitle: "5000 Core deck · Spaced repetition & card browser",
     image: SECTION_MEDIA.ankiFlashcards,
     url: "",
     badgeJp: "ANKI STUDIO",
-    badgeLabel: "AnkiDroid SRS Decks",
+    badgeLabel: "5000 Core Deck",
   },
 ];
 

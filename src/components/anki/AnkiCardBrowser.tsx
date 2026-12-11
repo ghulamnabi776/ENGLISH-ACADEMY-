@@ -907,7 +907,7 @@ export function AnkiCardBrowser({
                   ? `New #${newSeqByCardId[card.id] || rowIdx + 1}`
                   : formatYyyyMmDd(p.dueAt);
 
-          const deckNameText = deckById[card.deckId]?.name || "Core 2000";
+          const deckNameText = deckById[card.deckId]?.name || "5000 Core";
 
           return (
             <button
